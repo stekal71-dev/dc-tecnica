@@ -362,7 +362,7 @@ details summary { cursor: pointer; padding: 10px 12px; font-weight: 600; }
       th.addEventListener("click", function () {
         var id = th.closest("table").getAttribute("data-id"), k = th.getAttribute("data-k");
         var cur = sorts[id];
-        sorts[id] = { k: k, asc: cur && cur.k === k ? !cur.asc : (k === "d" || k === "match") };
+        sorts[id] = { k: k, asc: cur && cur.k === k ? !cur.asc : (k === "d" || k === "o" || k === "match") };
         draw();
       });
     });
@@ -372,7 +372,9 @@ details summary { cursor: pointer; padding: 10px 12px; font-weight: 600; }
   }
 
   var colMatch = { k: "match", t: "Partita", cls: "match", v: function (r) { return r.h; },
-    f: function (r) { return "<b>" + esc(r.h) + " – " + esc(r.a) + "</b><small>" + dmy(r.d) + " · " + esc(r.c) + "</small>"; } };
+    f: function (r) { return "<b>" + esc(r.h) + " – " + esc(r.a) + "</b><small>" + dmy(r.d) + (r.o ? " " + r.o : "") + " · " + esc(r.c) + "</small>"; } };
+  var colOra = { k: "o", t: "Ora", title: "Ora italiana di inizio", v: function (r) { return r.d + " " + (r.o || "99:99"); },
+    f: function (r) { return (r.o ? "<b>" + r.o + "</b>" : '<span class="muted">–</span>') + '<small class="sub">' + dmy(r.d) + "</small>"; } };
   function colSegni() {
     return [
       { k: "s1", t: "1", title: "vc + pf", v: function (r) { return r.s[0]; } },
@@ -386,7 +388,7 @@ details summary { cursor: pointer; padding: 10px 12px; font-weight: 600; }
   // ---------- viste
   function vistaPronostici() {
     var righe = filtra(D.pronostici, { giorno: true });
-    var cols = [colMatch].concat(colSegni(), [
+    var cols = [colOra, colMatch].concat(colSegni(), [
       { k: "d1x", t: "1-X", v: function (r) { return r.s[0] - r.s[1]; } },
       { k: "dx2", t: "X-2", v: function (r) { return r.s[1] - r.s[2]; } },
       { k: "tot", t: "1+X+2", v: function (r) { return r.s[0] + r.s[1] + r.s[2]; } },
@@ -402,7 +404,7 @@ details summary { cursor: pointer; padding: 10px 12px; font-weight: 600; }
     var gioc = righe.filter(function (r) { return r.p !== "No Bet"; }).length;
  var h = avvisoQuota() + '<p class="count">' + righe.length + " partite, " + gioc + " da giocare" +
       (D.pronostici.length ? "" : " — il file del giorno non è ancora stato creato") + "</p>";
-    h += tabella("pron", cols, righe, { sort: { k: "d", asc: true }, limit: 400 });
+    h += tabella("pron", cols, righe, { sort: { k: "o", asc: true }, limit: 400 });
     view.innerHTML = h;
   }
 
