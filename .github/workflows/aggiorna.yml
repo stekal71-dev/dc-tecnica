@@ -11,8 +11,6 @@ on:
 
 permissions:
   contents: write
-  pages: write
-  id-token: write
 
 concurrency:
   group: aggiorna-dc-tecnica
@@ -45,6 +43,7 @@ jobs:
         run: |
           git config user.name "DC Tecnica"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          touch docs/.nojekyll
           git add data docs
           if git diff --cached --quiet; then
             echo "Nessun cambiamento"
@@ -58,24 +57,5 @@ jobs:
           done
           exit 1
 
-  # pubblicazione separata: se fallisce, "Re-run failed jobs" rifa' solo questa (pochi secondi)
-  pubblica:
-    needs: aggiorna
-    runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.pubblica.outputs.page_url }}
-    steps:
-      - uses: actions/checkout@v5
-        with:
-          ref: main
-
-      - uses: actions/configure-pages@v5
-
-      - uses: actions/upload-pages-artifact@v4
-        with:
-          path: docs
-
-      - name: Pubblica la pagina
-        id: pubblica
-        uses: actions/deploy-pages@v4
+  # La pagina la pubblica GitHub da solo dalla cartella docs
+  # (Settings -> Pages -> Deploy from a branch -> main /docs).
