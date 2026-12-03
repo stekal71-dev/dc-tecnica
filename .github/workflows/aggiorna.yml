@@ -22,15 +22,16 @@ jobs:
   aggiorna:
     runs-on: ubuntu-latest
     timeout-minutes: 30
-    environment:
-      name: github-pages
-      url: ${{ steps.pubblica.outputs.page_url }}
     env:
       TZ: Europe/Rome
     steps:
-      - uses: actions/checkout@v4
+      # parte sempre dall'ultima versione salvata (anche quando si fa "Re-run")
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+          fetch-depth: 0
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
 
@@ -47,14 +48,31 @@ jobs:
           git add data docs
           if git diff --cached --quiet; then
             echo "Nessun cambiamento"
-          else
-            git commit -m "Aggiornamento $(date '+%d/%m/%Y %H:%M')"
-            git push
+            exit 0
           fi
+          git commit -m "Aggiornamento $(date '+%d/%m/%Y %H:%M')"
+          for i in 1 2 3; do
+            git pull --rebase -X theirs origin main && git push origin HEAD:main && exit 0
+            echo "Salvataggio non riuscito, riprovo..."
+            sleep 10
+          done
+          exit 1
+
+  # pubblicazione separata: se fallisce, "Re-run failed jobs" rifa' solo questa (pochi secondi)
+  pubblica:
+    needs: aggiorna
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.pubblica.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
 
       - uses: actions/configure-pages@v5
 
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v4
         with:
           path: docs
 
