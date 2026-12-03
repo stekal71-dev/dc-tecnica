@@ -1,0 +1,63 @@
+name: Aggiorna DC Tecnica
+
+on:
+  schedule:
+    # Orari in UTC. Ci sono sia quelli dell'ora solare sia quelli dell'ora legale,
+    # cosi' non bisogna cambiarli due volte l'anno: i giri in piu' aggiungono solo partite nuove.
+    # Ora italiana: 7:35, 9:35, 11:35 e 21:00 (con un giro in piu' un'ora prima).
+    - cron: "35 5,6,7,8,9,10 * * *"
+    - cron: "0 19,20 * * *"
+  workflow_dispatch: {}  # pulsante "Run workflow" per aggiornare a mano
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: aggiorna-dc-tecnica
+  cancel-in-progress: false
+
+jobs:
+  aggiorna:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    environment:
+      name: github-pages
+      url: ${{ steps.pubblica.outputs.page_url }}
+    env:
+      TZ: Europe/Rome
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Installa le librerie
+        run: pip install requests xlsxwriter openpyxl
+
+      - name: Scarica partite, risultati e crea la pagina
+        run: python dc_tecnica.py --dati data --web docs
+
+      - name: Salva i file nel repository
+        run: |
+          git config user.name "DC Tecnica"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data docs
+          if git diff --cached --quiet; then
+            echo "Nessun cambiamento"
+          else
+            git commit -m "Aggiornamento $(date '+%d/%m/%Y %H:%M')"
+            git push
+          fi
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+
+      - name: Pubblica la pagina
+        id: pubblica
+        uses: actions/deploy-pages@v4
