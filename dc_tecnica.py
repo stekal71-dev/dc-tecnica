@@ -630,7 +630,66 @@ def riga_web(p):
             presa = int(str(esito) in pron)
     return dict(d=p["data"].isoformat(), lg=p["codice"], c=p["nome"], n=nazione(p["nome"]), h=p["casa"], a=p["fuori"],
                 s=[s1, sx, s2], p=pron, q=[q1, qx, q2], qdc=qdc, gc=gc, gf=gf, e=str(esito) if esito else None,
-                ok=presa, m=metodi(s1, sx, s2), cl=p["cl_del"].isoformat() if p.get("cl_del") else None)
+                ok=presa, m=metodi(s1, sx, s2), o=p.get("ora"), cl=p["cl_del"].isoformat() if p.get("cl_del") else None)
+
+
+def ora_da_pagina(h, data, casa, fuori):
+    """Orario (ora italiana) della partita casa-fuori del giorno data, dalla pagina di una squadra.
+    La pagina riporta solo la prossima partita della squadra: se e' un'altra, restituisce None."""
+    for nome, inizio in re.findall(r'"name":\s*"([^"]*)".{0,300}?"startDate":\s*"([^"]+)"', h, flags=re.S):
+        m = re.match(r"(\d{4})-(\d\d)-(\d\d)T(\d\d):(\d\d)(?::\d\d)?([+-])(\d\d):?(\d\d)", inizio)
+        if not m:
+            continue
+        a, me, g, hh, mm, segno, oh, om = m.groups()
+        tz = dt.timezone((1 if segno == "+" else -1) * dt.timedelta(hours=int(oh), minutes=int(om)))
+        quando = dt.datetime(int(a), int(me), int(g), int(hh), int(mm), tzinfo=tz)
+        try:
+            from zoneinfo import ZoneInfo
+            quando = quando.astimezone(ZoneInfo("Europe/Rome"))
+        except Exception:
+            pass
+        nome = html.unescape(nome).lower()
+        if abs((quando.date() - data).days) <= 1 and str(casa).lower() in nome and str(fuori).lower() in nome:
+            return quando.strftime("%H:%M")
+    return None
+
+
+def orari_partite(cartella, partite, giorni=3):
+    """Aggiunge p["ora"] alle partite. Gli orari si prendono dalle pagine delle squadre per le partite
+    dei prossimi giorni e si salvano in orari.json, cosi' ogni partita si cerca una volta sola."""
+    import json
+    percorso = os.path.join(cartella, "orari.json")
+    try:
+        with open(percorso, encoding="utf-8") as f:
+            cache = json.load(f)
+    except (OSError, ValueError):
+        cache = {}
+    oggi = dt.date.today()
+    chiave = lambda p: f'{p["data"].isoformat()}|{p.get("link_casa")}|{p.get("link_fuori")}'
+    cercate = trovate = 0
+    for p in partite:
+        if not p.get("link_casa") or not p.get("link_fuori"):
+            p.setdefault("ora", None)
+            continue
+        k = chiave(p)
+        v = cache.get(k)
+        da_cercare = (v is None or (v.startswith("?") and v[1:] < oggi.isoformat()))
+        if da_cercare and p.get("link_casa") and 0 <= (p["data"] - oggi).days < giorni:
+            cercate += 1
+            ora = None
+            for link in (p.get("link_casa"), p.get("link_fuori")):
+                if link and not ora:
+                    ora = ora_da_pagina(scarica(link), p["data"], p["casa"], p["fuori"])
+            cache[k] = ora or "?" + oggi.isoformat()
+            trovate += bool(ora)
+        v = cache.get(k)
+        p["ora"] = v if v and not v.startswith("?") else None
+    limite = (oggi - dt.timedelta(days=40)).isoformat()
+    cache = {k: v for k, v in cache.items() if k[:10] >= limite}
+    with open(percorso, "w", encoding="utf-8") as f:
+        json.dump(cache, f, ensure_ascii=False, indent=0, sort_keys=True)
+    if cercate:
+        print(f"Orari: cercate {cercate} partite, trovati {trovate}")
 
 
 def esporta_web(cartella, cartella_web, righe_archivio):
@@ -641,8 +700,13 @@ def esporta_web(cartella, cartella_web, righe_archivio):
     giornalieri = file_settimanali(cartella)
     pronostici = []
     if giornalieri:
-        pronostici = [riga_web(p) for p in leggi_file_settimanale(giornalieri[-1]) if p["data"] >= oggi]
-        pronostici.sort(key=lambda r: (r["d"], r["lg"], r["h"]))
+        partite = [p for p in leggi_file_settimanale(giornalieri[-1]) if p["data"] >= oggi]
+        try:
+            orari_partite(cartella, partite + list(righe_archivio))
+        except Exception as e:  # l'orario e' un di piu': non deve mai fermare l'aggiornamento
+            print("Orari non disponibili:", e)
+        pronostici = [riga_web(p) for p in partite]
+        pronostici.sort(key=lambda r: (r["d"], r["o"] or "99", r["lg"], r["h"]))
     try:
         from zoneinfo import ZoneInfo
         adesso = dt.datetime.now(ZoneInfo("Europe/Rome"))
