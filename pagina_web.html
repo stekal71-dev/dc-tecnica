@@ -57,6 +57,8 @@ table { border-collapse: separate; border-spacing: 0; width: 100%; font-variant-
 th, td { padding: 6px 8px; border-bottom: 1px solid var(--line); text-align: center; white-space: nowrap; }
 th { position: sticky; top: 0; background: var(--head); font-size: 12px; color: var(--muted); font-weight: 600;
   cursor: pointer; user-select: none; z-index: 1; }
+th small.sub { font-weight: 400; }
+.kpi small.sub { display: block; color: var(--muted); font-size: 12px; }
 th.sorted::after { content: " ▾"; } th.sorted.asc::after { content: " ▴"; }
 td.match, th.match { text-align: left; position: sticky; left: 0; background: var(--panel); z-index: 0; }
 th.match { z-index: 2; background: var(--head); }
@@ -84,7 +86,7 @@ tr.sel td { background: var(--accent-soft); font-weight: 600; }
 .btn { border: 1px solid var(--accent); background: var(--panel); color: var(--accent); border-radius: 6px;
   padding: 3px 10px; font: inherit; font-size: 13px; cursor: pointer; }
 .lnk { border: 0; background: none; color: var(--accent); font: inherit; font-weight: 700; cursor: pointer; padding: 0; text-decoration: underline; }
-td small.sub { display: block; color: var(--muted); font-size: 11px; }
+small.sub { display: block; color: var(--muted); font-size: 11px; }
 .qa { background: var(--accent-soft); color: var(--accent); border-radius: 8px; padding: 8px 12px; margin-bottom: 12px;
   display: flex; flex-wrap: wrap; gap: 6px 12px; align-items: center; }
 input.q { width: 80px; }
@@ -136,6 +138,8 @@ details summary { cursor: pointer; padding: 10px 12px; font-weight: 600; }
   function num(v, d) { return v == null ? "" : Number(v).toLocaleString("it-IT", { minimumFractionDigits: d, maximumFractionDigits: d }); }
   function eur(v) { return v == null ? "" : '<span class="' + (v > 0 ? "pos" : v < 0 ? "neg" : "") + '">' + num(v, 2) + " €</span>"; }
   function pct(v) { return v == null || isNaN(v) ? "" : num(v * 100, 1) + "%"; }
+  function stake() { return num(st.puntata, st.puntata % 1 ? 2 : 0) + " €"; }
+  function thU() { return 'Utile / Perdita<small class="sub">puntata ' + stake() + " a partita</small>"; }
   function pill(p) { var c = p === "No Bet" ? "pNB" : "p" + p; return '<span class="pill ' + c + '">' + esc(p) + "</span>"; }
   function mtags(m) { return (m || []).map(function (x) { return '<span class="m">M' + x + "</span>"; }).join(""); }
   function addDays(iso, n) { var d = new Date(iso + "T12:00:00"); d.setDate(d.getDate() + n); return d.toISOString().slice(0, 10); }
@@ -403,7 +407,7 @@ details summary { cursor: pointer; padding: 10px 12px; font-weight: 600; }
   }
 
   function tabResa(gruppi) {
-    var h = '<div class="wrap short"><table><thead><tr><th class="match"></th><th>Giocate</th><th>Prese</th><th>% Resa</th><th>Quota media</th><th>Puntato</th><th>Utile / Perdita</th><th>ROI</th></tr></thead><tbody>';
+    var h = '<div class="wrap short"><table><thead><tr><th class="match"></th><th>Giocate</th><th>Prese</th><th>% Resa</th><th>Quota media</th><th>Puntato</th><th>' + thU() + '</th><th>ROI</th></tr></thead><tbody>';
     gruppi.forEach(function (g) {
       var x = resa(g[1]);
       h += '<tr><td class="match"><b>' + g[0] + "</b></td><td>" + x.g + "</td><td>" + x.p + "</td><td>" + pct(x.resa) + "</td><td>" + num(x.qm, 2) +
@@ -421,6 +425,7 @@ details summary { cursor: pointer; padding: 10px 12px; font-weight: 600; }
       '<div class="kpi"><span>Giocate con risultato</span><b>' + tot.g + "</b></div>" +
       '<div class="kpi"><span>% Resa</span><b>' + (pct(tot.resa) || "–") + "</b></div>" +
       '<div class="kpi"><span>Quota media</span><b>' + (num(tot.qm, 2) || "–") + "</b></div>" +
+      '<div class="kpi"><span>Puntata a partita</span><b>' + stake() + '</b><small class="sub">totale puntato ' + num(tot.punt, 2) + " €</small></div>" +
       '<div class="kpi"><span>Utile / Perdita</span><b>' + eur(tot.u) + "</b></div>" +
       '<div class="kpi"><span>ROI</span><b>' + (pct(tot.roi) || "–") + "</b></div></div>";
     h += '<div class="card"><h2>Resa per pronostico</h2>' + tabResa([
@@ -439,13 +444,13 @@ details summary { cursor: pointer; padding: 10px 12px; font-weight: 600; }
       var inUtile = fm.best.roi > 0;
       h += '<span>' + (inUtile ? "Fascia più redditizia con questi filtri: <b>" : "Nessuna fascia in utile con questi filtri; la meno negativa è <b>") +
         nomeFascia(fm.best.lo, fm.best.hi) + "</b> — " + fm.best.g + " giocate, resa " +
-        pct(fm.best.resa) + ', ROI <b class="' + (inUtile ? "pos" : "neg") + '">' + pct(fm.best.roi) + "</b>, " + (inUtile ? "utile " : "perdita ") + eur(fm.best.u) + "</span>" +
+        pct(fm.best.resa) + ', ROI <b class="' + (inUtile ? "pos" : "neg") + '">' + pct(fm.best.roi) + "</b>, " + (inUtile ? "utile " : "perdita ") + eur(fm.best.u) + " puntando " + stake() + " a partita</span>" +
         '<button class="btn"' + attr(fm.best.lo, fm.best.hi) + ">Applica come filtro</button>";
     } else {
       h += '<span class="muted">' + (fm.tot ? "Troppo poche partite per indicare una fascia." : "Nessuna partita con risultato.") + "</span>";
     }
     h += '</div><div class="wrap short"><table><thead><tr><th class="match">Quota DC</th><th>Giocate</th><th>Prese</th><th>% Resa</th>' +
-      '<th title="Resa minima per andare in pari con la quota media della fascia">Resa di pareggio</th><th>Utile / Perdita</th><th>ROI</th></tr></thead><tbody>';
+      '<th title="Resa minima per andare in pari con la quota media della fascia">Resa di pareggio</th><th>' + thU() + '</th><th>ROI</th></tr></thead><tbody>';
     FASCE.forEach(function (f) {
       var x = resa(senzaQ.filter(function (r) { return inFascia(r, f[0], f[1]); }));
       if (!x.g) return;
@@ -467,7 +472,7 @@ details summary { cursor: pointer; padding: 10px 12px; font-weight: 600; }
         { k: "g", t: "Giocate", v: function (x) { return x.g; } },
         { k: "p", t: "Prese", v: function (x) { return x.p; } },
         { k: "resa", t: "% Resa", v: function (x) { return x.resa; }, f: function (x) { return pct(x.resa); } },
-        { k: "u", t: "Utile / Perdita", v: function (x) { return x.u; }, f: function (x) { return eur(x.u); } },
+        { k: "u", t: thU(), v: function (x) { return x.u; }, f: function (x) { return eur(x.u); } },
         { k: "roi", t: "ROI", v: function (x) { return x.roi; }, f: function (x) { return pct(x.roi); } },
         { k: "nb", t: "No Bet", v: function (x) { return x.nb; } }
       ], leghe, { sort: { k: "g", asc: false } }) + "</details></div>";
@@ -508,7 +513,7 @@ details summary { cursor: pointer; padding: 10px 12px; font-weight: 600; }
       { k: "g", t: "Giocate", v: function (x) { return x.g; } },
       { k: "p", t: "Prese", v: function (x) { return x.p; } },
       { k: "resa", t: "% Resa", v: function (x) { return x.resa; }, f: function (x) { return pct(x.resa); } },
-      { k: "u", t: "Utile / Perdita", v: function (x) { return x.u; }, f: function (x) { return eur(x.u); } },
+      { k: "u", t: thU(), v: function (x) { return x.u; }, f: function (x) { return eur(x.u); } },
       { k: "roi", t: "ROI", v: function (x) { return x.roi; }, f: function (x) { return pct(x.roi); } },
       { k: "fm", t: "Fascia quota migliore", title: "Fascia di quota DC con il ROI più alto per questo metodo", v: function (x) { return x.fm ? x.fm.roi : null; },
         f: function (x) {
