@@ -1,5 +1,5 @@
 {
-"scaricato": "2026-12-04T10:00:55",
+"scaricato": "2026-12-04T13:15:32",
 "partite": [
 {
 "casa": "Broki",
@@ -77,6 +77,246 @@
 "paese": "World",
 "lega": "Friendlies Women",
 "gc": 1,
+"gf": 1,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Persibangga Purbalingga",
+"fuori": "Persika Karanganyar",
+"paese": "Indonesia",
+"lega": "Liga Nusantara",
+"gc": 3,
+"gf": 2,
+"htc": 1,
+"htf": 1
+},
+{
+"casa": "Bali United",
+"fuori": "PSM Makassar",
+"paese": "Indonesia",
+"lega": "Liga 1",
+"gc": 1,
+"gf": 1,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Persik Kediri",
+"fuori": "Isenmulang Kalteng",
+"paese": "Indonesia",
+"lega": "Liga 1",
+"gc": 4,
+"gf": 2,
+"htc": 3,
+"htf": 0
+},
+{
+"casa": "Mohammedan Dhaka",
+"fuori": "Bangladesh Police",
+"paese": "Bangladesh",
+"lega": "Premier League",
+"gc": 0,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Pekanbaru",
+"fuori": "Persekat",
+"paese": "Indonesia",
+"lega": "Liga Nusantara",
+"gc": 2,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Persibo",
+"fuori": "Persiba Bantul",
+"paese": "Indonesia",
+"lega": "Liga Nusantara",
+"gc": 2,
+"gf": 1,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Persikota Tangerang",
+"fuori": "Batavia",
+"paese": "Indonesia",
+"lega": "Liga Nusantara",
+"gc": 1,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Persipa Pati",
+"fuori": "Pesinga Ngawi",
+"paese": "Indonesia",
+"lega": "Liga Nusantara",
+"gc": 1,
+"gf": 1,
+"htc": 0,
+"htf": 1
+},
+{
+"casa": "Persitara",
+"fuori": "Nusantara United",
+"paese": "Indonesia",
+"lega": "Liga Nusantara",
+"gc": 1,
+"gf": 6,
+"htc": 0,
+"htf": 4
+},
+{
+"casa": "Putra Sang Fajar",
+"fuori": "Persegres Gresik United",
+"paese": "Indonesia",
+"lega": "Liga Nusantara",
+"gc": 0,
+"gf": 1,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Preston Lions",
+"fuori": "Sydney United",
+"paese": "Australia",
+"lega": "Australian Championship",
+"gc": 1,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Aragvi Dusheti",
+"fuori": "Sioni",
+"paese": "Georgia",
+"lega": "Erovnuli Liga 2",
+"gc": 0,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Gareji",
+"fuori": "Shturmi",
+"paese": "Georgia",
+"lega": "Erovnuli Liga 2",
+"gc": 2,
+"gf": 1,
+"htc": 1,
+"htf": 1
+},
+{
+"casa": "Kolkheti Poti",
+"fuori": "Gori",
+"paese": "Georgia",
+"lega": "Erovnuli Liga 2",
+"gc": 2,
+"gf": 1,
+"htc": 2,
+"htf": 0
+},
+{
+"casa": "Merani Martvili",
+"fuori": "Samtredia",
+"paese": "Georgia",
+"lega": "Erovnuli Liga 2",
+"gc": 3,
+"gf": 1,
+"htc": 2,
+"htf": 0
+},
+{
+"casa": "Telavi",
+"fuori": "Odishi 1919",
+"paese": "Georgia",
+"lega": "Erovnuli Liga 2",
+"gc": 4,
+"gf": 0,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Dila",
+"fuori": "Spaeri",
+"paese": "Georgia",
+"lega": "Erovnuli Liga",
+"gc": 2,
+"gf": 2,
+"htc": 1,
+"htf": 1
+},
+{
+"casa": "Meshakhte",
+"fuori": "Gagra",
+"paese": "Georgia",
+"lega": "Erovnuli Liga",
+"gc": 2,
+"gf": 1,
+"htc": 1,
+"htf": 1
+},
+{
+"casa": "FC Tokyo",
+"fuori": "Kawasaki Frontale",
+"paese": "Japan",
+"lega": "J1 League",
+"gc": 1,
+"gf": 0,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Metal Kharkiv",
+"fuori": "Kulykiv",
+"paese": "Ukraine",
+"lega": "Persha Liga",
+"gc": 1,
+"gf": 1,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Hapoel Ironi Arraba",
+"fuori": "Hapoel Beit Shean",
+"paese": "Israel",
+"lega": "Liga Alef",
+"gc": 0,
+"gf": 3,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Hapoel Hadera",
+"fuori": "Dimona",
+"paese": "Israel",
+"lega": "Liga Alef",
+"gc": 3,
+"gf": 1,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Nordia Jerusalem",
+"fuori": "Maccabi Yavne",
+"paese": "Israel",
+"lega": "Liga Alef",
+"gc": 1,
+"gf": 1,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Galatasaray U19",
+"fuori": "Rizespor U19",
+"paese": "Turkey",
+"lega": "U19 league",
+"gc": 2,
 "gf": 1,
 "htc": 1,
 "htf": 0
