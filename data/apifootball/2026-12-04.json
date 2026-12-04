@@ -1,0 +1,85 @@
+{
+"scaricato": "2026-12-04T10:00:55",
+"partite": [
+{
+"casa": "Broki",
+"fuori": "Inter Moengotapoe",
+"paese": "Suriname",
+"lega": "Eerste Divisie",
+"gc": 1,
+"gf": 1,
+"htc": 0,
+"htf": 1
+},
+{
+"casa": "Liverpool Montevideo",
+"fuori": "Penarol",
+"paese": "Uruguay",
+"lega": "Primera División",
+"gc": 1,
+"gf": 1,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Aurora",
+"fuori": "Independiente Petrolero",
+"paese": "Bolivia",
+"lega": "Primera División",
+"gc": 1,
+"gf": 1,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Talleres Córdoba Res.",
+"fuori": "River Plate Res.",
+"paese": "Argentina",
+"lega": "Reserve League",
+"gc": 4,
+"gf": 1,
+"htc": 2,
+"htf": 1
+},
+{
+"casa": "Estrella Roja",
+"fuori": "Real Espana",
+"paese": "Honduras",
+"lega": "Liga Nacional",
+"gc": 2,
+"gf": 1,
+"htc": 1,
+"htf": 1
+},
+{
+"casa": "Monterrey",
+"fuori": "Guadalajara Chivas",
+"paese": "Mexico",
+"lega": "Liga MX",
+"gc": 0,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "New Zealand W",
+"fuori": "Philippines W",
+"paese": "World",
+"lega": "Friendlies Women",
+"gc": 3,
+"gf": 0,
+"htc": 2,
+"htf": 0
+},
+{
+"casa": "Albania W",
+"fuori": "Thailand W",
+"paese": "World",
+"lega": "Friendlies Women",
+"gc": 1,
+"gf": 1,
+"htc": 1,
+"htf": 0
+}
+]
+}
