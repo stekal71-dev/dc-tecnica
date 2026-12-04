@@ -842,7 +842,11 @@ API_MAX_CHIAMATE = 12  # per giro; il piano gratuito ne consente 100 al giorno e
 _api = dict(chiamate=0, giorni={}, avviso=False)
 PAROLE_VUOTE = {"fc", "cf", "sc", "ac", "afc", "cd", "ud", "sd", "fk", "sk", "nk", "bk", "if", "ik", "ks", "sv", "vfl", "vfb",
                 "tsg", "us", "as", "ss", "ssc", "calcio", "club", "de", "la", "the", "and", "1", "fsv", "rcd", "rc", "ca", "cs",
-                "sporting", "real", "athletic", "atletico", "ksc", "kaa", "krc", "kv", "rsc", "osc", "ogc", "aj", "sa", "spa"}
+                "sporting", "real", "athletic", "atletico", "ksc", "kaa", "krc", "kv", "rsc", "osc", "ogc", "aj", "sa", "spa", "tc", "se", "rfc", "afc", "rkav", "vv", "hhc", "sfc"}
+SINONIMI = {"utd": "united", "man": "manchester", "wolves": "wolverhampton", "spurs": "tottenham", "nottm": "nottingham",
+            "cp": "lisboa", "lisbon": "lisboa", "lissabon": "lisboa", "pafos": "paphos", "bucuresti": "bukarest",
+            "munich": "munchen", "milan": "mailand", "rom": "roma", "seresien": "seraing", "tirol": "wattens"}
+GIOVANILI = re.compile(r"\b(u\d\d|w|women|femenino|feminin|frauen|ii|iii|b|reserves?|youth|jong)\b", re.I)
 
 
 def chiave_api():
@@ -859,8 +863,9 @@ def parole(nome):
     import unicodedata
     t = unicodedata.normalize("NFKD", str(nome)).encode("ascii", "ignore").decode().lower()
     t = re.sub(r"[^a-z0-9 ]+", " ", t)
-    w = [x for x in t.split() if x not in PAROLE_VUOTE]
-    return w or t.split()
+    tutte = [SINONIMI.get(x, x) for x in t.split()]
+    w = [x for x in tutte if x not in PAROLE_VUOTE]
+    return w or tutte
 
 
 def somiglianza(a, b):
@@ -869,6 +874,9 @@ def somiglianza(a, b):
     A, B = parole(a), parole(b)
     if not A or not B:
         return 0.0
+    for x, y in ((A, B), (B, A)):  # sigle: QPR = Queens Park Rangers
+        if len(x) == 1 and 2 <= len(x[0]) <= 4 and len(y) == len(x[0]) and "".join(z[0] for z in y) == x[0]:
+            return 1.0
     if len(A) > len(B):
         A, B = B, A
     return sum(max(SequenceMatcher(None, x, y).ratio() for y in B) for x in A) / len(A)
@@ -942,6 +950,9 @@ def risultato_api(cartella, data, casa, fuori, campionato):
         if d > dt.date.today():
             continue
         for x in partite_api(cartella, d) or []:
+            if (GIOVANILI.search(x["casa"] + " " + x["fuori"]) and not GIOVANILI.search(f"{casa} {fuori}")) or \
+                    (GIOVANILI.search(f"{casa} {fuori}") and not GIOVANILI.search(x["casa"] + " " + x["fuori"])):
+                continue  # giovanili, femminili e squadre B solo con squadre dello stesso tipo
             sc, sf = somiglianza(casa, x["casa"]), somiglianza(fuori, x["fuori"])
             if sc < 0.75 or sf < 0.75:
                 continue
