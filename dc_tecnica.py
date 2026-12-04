@@ -836,6 +836,129 @@ def cerca_risultato(data, link_casa, link_fuori):
     return None
 
 
+# ---------- API-Football (facoltativa): punteggi che soccer-rating non pubblica
+API_HOST = "https://v3.football.api-sports.io"
+API_MAX_CHIAMATE = 12  # per giro; il piano gratuito ne consente 100 al giorno e 10 al minuto
+_api = dict(chiamate=0, giorni={}, avviso=False)
+PAROLE_VUOTE = {"fc", "cf", "sc", "ac", "afc", "cd", "ud", "sd", "fk", "sk", "nk", "bk", "if", "ik", "ks", "sv", "vfl", "vfb",
+                "tsg", "us", "as", "ss", "ssc", "calcio", "club", "de", "la", "the", "and", "1", "fsv", "rcd", "rc", "ca", "cs",
+                "sporting", "real", "athletic", "atletico", "ksc", "kaa", "krc", "kv", "rsc", "osc", "ogc", "aj", "sa", "spa"}
+
+
+def chiave_api():
+    k = os.environ.get("API_FOOTBALL_KEY", "").strip()
+    if not k:
+        f = os.path.join(os.path.dirname(os.path.abspath(__file__)), "api_football_key.txt")
+        if os.path.exists(f):
+            with open(f, encoding="utf-8") as fh:
+                k = fh.read().strip()
+    return k
+
+
+def parole(nome):
+    import unicodedata
+    t = unicodedata.normalize("NFKD", str(nome)).encode("ascii", "ignore").decode().lower()
+    t = re.sub(r"[^a-z0-9 ]+", " ", t)
+    w = [x for x in t.split() if x not in PAROLE_VUOTE]
+    return w or t.split()
+
+
+def somiglianza(a, b):
+    """0..1: quanto due nomi di squadra si somigliano (es. 'Juventus Torino' / 'Juventus' -> 1)."""
+    from difflib import SequenceMatcher
+    A, B = parole(a), parole(b)
+    if not A or not B:
+        return 0.0
+    if len(A) > len(B):
+        A, B = B, A
+    return sum(max(SequenceMatcher(None, x, y).ratio() for y in B) for x in A) / len(A)
+
+
+def partite_api(cartella, data):
+    """Partite finite del giorno data secondo API-Football (con cache su disco), o None."""
+    import json
+    if data in _api["giorni"]:
+        return _api["giorni"][data]
+    chiave = chiave_api()
+    if not chiave:
+        return None
+    cache_dir = os.path.join(cartella, "apifootball")
+    f = os.path.join(cache_dir, f"{data.isoformat()}.json")
+    adesso = dt.datetime.now()
+    dati = None
+    if os.path.exists(f):
+        with open(f, encoding="utf-8") as fh:
+            dati = json.load(fh)
+        scaricato = dt.datetime.fromisoformat(dati.get("scaricato", "2000-01-01T00:00:00"))
+        # rifaccio la richiesta solo se la cache e' stata presa prima della fine della giornata (e non piu' di 1 volta ogni 3 ore)
+        completo = scaricato.date() > data + dt.timedelta(days=1)
+        if not completo and adesso - scaricato > dt.timedelta(hours=3) and (dt.date.today() - data).days <= 7:
+            dati = None
+    if dati is None:
+        if _api["chiamate"] >= API_MAX_CHIAMATE:
+            return None
+        if _api["chiamate"]:
+            time.sleep(7)  # piano gratuito: massimo 10 richieste al minuto
+        _api["chiamate"] += 1
+        try:
+            r = requests.get(API_HOST + "/fixtures", params=dict(date=data.isoformat(), timezone="Europe/Rome"),
+                             headers={"x-apisports-key": chiave}, timeout=40)
+            j = r.json()
+        except (requests.RequestException, ValueError) as e:
+            print("  API-Football non raggiungibile:", e)
+            _api["giorni"][data] = None
+            return None
+        err = j.get("errors")
+        if err:
+            if not _api["avviso"]:
+                print("  API-Football ha risposto con un errore:", err)
+                _api["avviso"] = True
+            _api["giorni"][data] = None
+            return None
+        partite = []
+        for x in j.get("response", []):
+            stato = x["fixture"]["status"]["short"]
+            if stato not in ("FT", "AET", "PEN"):
+                continue
+            ft, ht = x["score"].get("fulltime") or {}, x["score"].get("halftime") or {}
+            if ft.get("home") is None:
+                continue
+            partite.append(dict(casa=x["teams"]["home"]["name"], fuori=x["teams"]["away"]["name"],
+                                paese=x["league"].get("country"), lega=x["league"].get("name"),
+                                gc=ft["home"], gf=ft["away"], htc=ht.get("home"), htf=ht.get("away")))
+        dati = dict(scaricato=adesso.isoformat(timespec="seconds"), partite=partite)
+        os.makedirs(cache_dir, exist_ok=True)
+        with open(f, "w", encoding="utf-8") as fh:
+            json.dump(dati, fh, ensure_ascii=False, indent=0)
+    _api["giorni"][data] = dati["partite"]
+    return dati["partite"]
+
+
+def risultato_api(cartella, data, casa, fuori, campionato):
+    """(gc, gf, htc, htf) da API-Football, cercando la partita con i nomi piu' simili; None se incerto."""
+    paese = nazione(campionato).lower()
+    migliore, secondo = None, 0.0
+    for d in (data, data - dt.timedelta(days=1), data + dt.timedelta(days=1)):
+        if d > dt.date.today():
+            continue
+        for x in partite_api(cartella, d) or []:
+            sc, sf = somiglianza(casa, x["casa"]), somiglianza(fuori, x["fuori"])
+            if sc < 0.75 or sf < 0.75:
+                continue
+            punti = sc + sf + (0.15 if paese and paese in str(x["paese"]).lower().replace("-", " ") else 0) - (0.1 if d != data else 0)
+            if not migliore or punti > migliore[0]:
+                secondo = migliore[0] if migliore else secondo
+                migliore = (punti, x)
+            elif punti > secondo:
+                secondo = punti
+        if migliore and migliore[0] >= 1.6:
+            break
+    if not migliore or migliore[0] < 1.6 or migliore[0] - secondo < 0.2:
+        return None
+    x = migliore[1]
+    return x["gc"], x["gf"], x["htc"], x["htf"]
+
+
 def aggiorna_risultati(percorso):
     """Scrive GC/GF nelle partite gia' giocate; dove il sito non ha il punteggio, ricava 1/X/2 dalla classifica."""
     import copy
@@ -865,6 +988,20 @@ def aggiorna_risultati(percorso):
             ws.cell(r, 5).value, ws.cell(r, 6).value = ris
             trovati += 1
             continue
+        if chiave_api() and (data.date() < oggi or (data.date() == oggi and dt.datetime.now().hour >= 20)):
+            try:
+                ris = risultato_api(cartella, data.date(), ws.cell(r, 3).value, ws.cell(r, 4).value,
+                                    ws.cell(r, testate["Campionato"]).value if "Campionato" in testate else "")
+            except Exception as e:  # l'API e' un di piu': non deve mai fermare l'aggiornamento
+                print("  API-Football:", e)
+                ris = None
+            if ris:
+                ws.cell(r, 5).value, ws.cell(r, 6).value = ris[0], ris[1]
+                if ris[2] is not None:
+                    ws.cell(r, 7).value, ws.cell(r, 8).value = ris[2], ris[3]
+                trovati += 1
+                _api["trovati"] = _api.get("trovati", 0) + 1
+                continue
         if c_es and ws.cell(r, c_es).value:
             continue
         segno = esito_da_classifica(cartella, data.date(), ws.cell(r, 2).value, ws.cell(r, 3).value,
@@ -932,6 +1069,10 @@ if __name__ == "__main__":
         t, c, m = aggiorna_risultati(f)
         print(f"  {os.path.basename(f)}: {t} punteggi inseriti, {c} esiti ricavati dalla classifica, "
               f"{m} non ancora disponibili")
+    if chiave_api():
+        print(f"API-Football: {_api['chiamate']} richieste, {_api.get('trovati', 0)} punteggi presi da li'")
+    else:
+        print("API-Football: chiave non impostata (facoltativa)")
     righe_archivio = crea_archivio(cartella)
     if cartella_web:
         esporta_web(cartella, cartella_web, righe_archivio)
