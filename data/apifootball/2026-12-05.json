@@ -1,0 +1,35 @@
+{
+"scaricato": "2026-12-05T02:42:27",
+"partite": [
+{
+"casa": "Club Guarani",
+"fuori": "Sportivo Trinidense",
+"paese": "Paraguay",
+"lega": "Division Profesional - Clausura",
+"gc": 1,
+"gf": 1,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Palmeiras U20",
+"fuori": "Atlético Mineiro U20",
+"paese": "Brazil",
+"lega": "Copa do Brasil U20",
+"gc": 2,
+"gf": 2,
+"htc": 1,
+"htf": 1
+},
+{
+"casa": "Fortuna Mfou",
+"fuori": "Bamboutos",
+"paese": "Cameroon",
+"lega": "Elite Two",
+"gc": 0,
+"gf": 1,
+"htc": null,
+"htf": null
+}
+]
+}
