@@ -1,5 +1,5 @@
 {
-"scaricato": "2026-12-05T02:40:15",
+"scaricato": "2026-12-05T07:42:36",
 "partite": [
 {
 "casa": "Broki",
@@ -680,6 +680,186 @@
 "gf": 0,
 "htc": 0,
 "htf": 0
+},
+{
+"casa": "Aerostar Bacau",
+"fuori": "Odorheiu Secuiesc",
+"paese": "Romania",
+"lega": "Liga III - Serie 1",
+"gc": 5,
+"gf": 1,
+"htc": 4,
+"htf": 0
+},
+{
+"casa": "Paşcani",
+"fuori": "Bradul Putna",
+"paese": "Romania",
+"lega": "Liga III - Serie 1",
+"gc": 0,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Sepsi II",
+"fuori": "Inter Sibiu",
+"paese": "Romania",
+"lega": "Liga III - Serie 2",
+"gc": 3,
+"gf": 3,
+"htc": 3,
+"htf": 1
+},
+{
+"casa": "Blejoi",
+"fuori": "Plopeni",
+"paese": "Romania",
+"lega": "Liga III - Serie 3",
+"gc": 2,
+"gf": 0,
+"htc": 2,
+"htf": 0
+},
+{
+"casa": "Flacăra Moreni",
+"fuori": "Pucioasa",
+"paese": "Romania",
+"lega": "Liga III - Serie 3",
+"gc": 2,
+"gf": 0,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Viitorul Corbeanca",
+"fuori": "Urban Titu",
+"paese": "Romania",
+"lega": "Liga III - Serie 3",
+"gc": 1,
+"gf": 3,
+"htc": 1,
+"htf": 1
+},
+{
+"casa": "Alexandria",
+"fuori": "FCSB II",
+"paese": "Romania",
+"lega": "Liga III - Serie 5",
+"gc": 3,
+"gf": 2,
+"htc": 0,
+"htf": 2
+},
+{
+"casa": "Cetatea",
+"fuori": "Dinamo Bucureşti II",
+"paese": "Romania",
+"lega": "Liga III - Serie 5",
+"gc": 0,
+"gf": 1,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "LPS HD Clinceni",
+"fuori": "Voluntari II",
+"paese": "Romania",
+"lega": "Liga III - Serie 5",
+"gc": 3,
+"gf": 1,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Oltul Curtişoara",
+"fuori": "Păușești",
+"paese": "Romania",
+"lega": "Liga III - Serie 6",
+"gc": 1,
+"gf": 2,
+"htc": 1,
+"htf": 2
+},
+{
+"casa": "Unirea Bascov",
+"fuori": "Petrolul Hartiesti",
+"paese": "Romania",
+"lega": "Liga III - Serie 6",
+"gc": 8,
+"gf": 0,
+"htc": 3,
+"htf": 0
+},
+{
+"casa": "Ghiroda şi Giarmata Vii",
+"fuori": "Viitorul Arad",
+"paese": "Romania",
+"lega": "Liga III - Serie 7",
+"gc": 2,
+"gf": 2,
+"htc": 2,
+"htf": 0
+},
+{
+"casa": "Metalurgistul Cugir",
+"fuori": "Nera Bogodinţi",
+"paese": "Romania",
+"lega": "Liga III - Serie 7",
+"gc": 4,
+"gf": 1,
+"htc": 2,
+"htf": 0
+},
+{
+"casa": "Timişul Şag",
+"fuori": "Unirea Alba Iulia",
+"paese": "Romania",
+"lega": "Liga III - Serie 7",
+"gc": 1,
+"gf": 2,
+"htc": 0,
+"htf": 1
+},
+{
+"casa": "Universitatea Alba Iulia",
+"fuori": "Progresul Pecica",
+"paese": "Romania",
+"lega": "Liga III - Serie 7",
+"gc": 4,
+"gf": 5,
+"htc": 0,
+"htf": 2
+},
+{
+"casa": "Crişul Sântandrei",
+"fuori": "Sânmartin",
+"paese": "Romania",
+"lega": "Liga III - Serie 8",
+"gc": 1,
+"gf": 0,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Unirea Tășnad",
+"fuori": "SCM Zalău",
+"paese": "Romania",
+"lega": "Liga III - Serie 8",
+"gc": 0,
+"gf": 2,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Viitorul Cluj",
+"fuori": "Unirea Dej",
+"paese": "Romania",
+"lega": "Liga III - Serie 8",
+"gc": 2,
+"gf": 2,
+"htc": 2,
+"htf": 2
 },
 {
 "casa": "Al Baten",
@@ -1520,6 +1700,46 @@
 "gf": 0,
 "htc": 0,
 "htf": 0
+},
+{
+"casa": "Nsuopun Fidelity",
+"fuori": "Pro-Sports Academy",
+"paese": "Ghana",
+"lega": "Division One League",
+"gc": 1,
+"gf": 0,
+"htc": null,
+"htf": null
+},
+{
+"casa": "Rospak",
+"fuori": "Future Stars FC",
+"paese": "Ghana",
+"lega": "Division One League",
+"gc": 1,
+"gf": 2,
+"htc": 0,
+"htf": 1
+},
+{
+"casa": "Steadfast",
+"fuori": "Sankara Nationals",
+"paese": "Ghana",
+"lega": "Division One League",
+"gc": 1,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "True Democracy",
+"fuori": "Golden Warriors",
+"paese": "Ghana",
+"lega": "Division One League",
+"gc": 2,
+"gf": 1,
+"htc": null,
+"htf": null
 },
 {
 "casa": "Khalidiya",
@@ -2688,6 +2908,16 @@
 "lega": "FA Cup",
 "gc": 0,
 "gf": 2,
+"htc": 0,
+"htf": 1
+},
+{
+"casa": "Banks O' Dee",
+"fuori": "Buckie Thistle",
+"paese": "Scotland",
+"lega": "Football League - Highland League",
+"gc": 0,
+"gf": 1,
 "htc": 0,
 "htf": 1
 },

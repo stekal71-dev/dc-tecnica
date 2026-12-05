@@ -1,5 +1,5 @@
 {
-"scaricato": "2026-12-05T02:42:27",
+"scaricato": "2026-12-05T07:43:14",
 "partite": [
 {
 "casa": "Club Guarani",
@@ -20,6 +20,56 @@
 "gf": 2,
 "htc": 1,
 "htf": 1
+},
+{
+"casa": "Carolina Ascent W",
+"fuori": "Lexington W",
+"paese": "USA",
+"lega": "USL Super League",
+"gc": 2,
+"gf": 2,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Bubali",
+"fuori": "Nacional",
+"paese": "Aruba",
+"lega": "Division di Honor",
+"gc": 1,
+"gf": 4,
+"htc": 0,
+"htf": 1
+},
+{
+"casa": "Universitario",
+"fuori": "Sport Huancayo",
+"paese": "Peru",
+"lega": "Primera División",
+"gc": 3,
+"gf": 1,
+"htc": 2,
+"htf": 1
+},
+{
+"casa": "JEF United Chiba",
+"fuori": "Kashima",
+"paese": "Japan",
+"lega": "J1 League",
+"gc": 3,
+"gf": 2,
+"htc": 1,
+"htf": 1
+},
+{
+"casa": "Broadmeadow Magic",
+"fuori": "South Melbourne",
+"paese": "Australia",
+"lega": "Australian Championship",
+"gc": 1,
+"gf": 4,
+"htc": 0,
+"htf": 0
 },
 {
 "casa": "Fortuna Mfou",
