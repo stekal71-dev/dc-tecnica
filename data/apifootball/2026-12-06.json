@@ -1,4 +1,235 @@
 {
-"scaricato": "2026-12-06T01:52:56",
-"partite": []
+"scaricato": "2026-12-06T07:39:31",
+"partite": [
+{
+"casa": "Green City",
+"fuori": "Hoppers",
+"paese": "Antigua-And-Barbuda",
+"lega": "Premier Division",
+"gc": 1,
+"gf": 1,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Plaza Amador",
+"fuori": "CD Arabe Unido",
+"paese": "Panama",
+"lega": "Liga Panameña de Fútbol",
+"gc": 1,
+"gf": 1,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Jamaica W",
+"fuori": "Canada W",
+"paese": "World",
+"lega": "World Cup - Women - Qualification Concacaf",
+"gc": 1,
+"gf": 3,
+"htc": 0,
+"htf": 1
+},
+{
+"casa": "Coronie Boys",
+"fuori": "Notch",
+"paese": "Suriname",
+"lega": "Eerste Divisie",
+"gc": 2,
+"gf": 5,
+"htc": 0,
+"htf": 3
+},
+{
+"casa": "Mount Pleasant Academy",
+"fuori": "Portmore United",
+"paese": "World",
+"lega": "CONCACAF Caribbean Club Championship",
+"gc": 3,
+"gf": 1,
+"htc": 1,
+"htf": 1
+},
+{
+"casa": "Inter",
+"fuori": "Firpo",
+"paese": "El-Salvador",
+"lega": "Primera Division",
+"gc": 3,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Bucaramanga",
+"fuori": "Millonarios",
+"paese": "Colombia",
+"lega": "Primera A",
+"gc": 1,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Deportivo Cali",
+"fuori": "America de Cali",
+"paese": "Colombia",
+"lega": "Primera A",
+"gc": 2,
+"gf": 2,
+"htc": 2,
+"htf": 1
+},
+{
+"casa": "Managua",
+"fuori": "UNAN Managua",
+"paese": "Nicaragua",
+"lega": "Primera Division",
+"gc": 2,
+"gf": 0,
+"htc": 2,
+"htf": 0
+},
+{
+"casa": "Club Nacional",
+"fuori": "Juventud",
+"paese": "Uruguay",
+"lega": "Copa Uruguay",
+"gc": 3,
+"gf": 0,
+"htc": 3,
+"htf": 0
+},
+{
+"casa": "Sporting",
+"fuori": "RCA",
+"paese": "Aruba",
+"lega": "Division di Honor",
+"gc": 1,
+"gf": 1,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "New England Revolution",
+"fuori": "Columbus Crew",
+"paese": "USA",
+"lega": "Major League Soccer",
+"gc": 2,
+"gf": 1,
+"htc": 1,
+"htf": 1
+},
+{
+"casa": "Auckland City",
+"fuori": "Ferrymead Bays",
+"paese": "New-Zealand",
+"lega": "National League - National",
+"gc": 5,
+"gf": 0,
+"htc": 3,
+"htf": 0
+},
+{
+"casa": "Eastern Suburbs",
+"fuori": "Auckland FC 2",
+"paese": "New-Zealand",
+"lega": "National League - National",
+"gc": 7,
+"gf": 0,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Miramar",
+"fuori": "Wellington Phoenix II",
+"paese": "New-Zealand",
+"lega": "National League - National",
+"gc": 4,
+"gf": 2,
+"htc": 2,
+"htf": 0
+},
+{
+"casa": "Wellington Olympic",
+"fuori": "Napier City Rovers",
+"paese": "New-Zealand",
+"lega": "National League - National",
+"gc": 3,
+"gf": 0,
+"htc": 2,
+"htf": 0
+},
+{
+"casa": "CD Motagua",
+"fuori": "Lobos Upnfm",
+"paese": "Honduras",
+"lega": "Liga Nacional",
+"gc": 1,
+"gf": 2,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Auckland United",
+"fuori": "Birkenhead United",
+"paese": "New-Zealand",
+"lega": "National League - National",
+"gc": 3,
+"gf": 1,
+"htc": 2,
+"htf": 0
+},
+{
+"casa": "Wellington Phoenix",
+"fuori": "Adelaide United",
+"paese": "Australia",
+"lega": "A-League",
+"gc": 2,
+"gf": 1,
+"htc": 1,
+"htf": 1
+},
+{
+"casa": "FAS",
+"fuori": "Isidro Metapán",
+"paese": "El-Salvador",
+"lega": "Primera Division",
+"gc": 3,
+"gf": 0,
+"htc": 2,
+"htf": 0
+},
+{
+"casa": "Cruz Azul",
+"fuori": "Toluca",
+"paese": "Mexico",
+"lega": "Liga MX",
+"gc": 2,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Parceiro Nagano",
+"fuori": "Kanazawa",
+"paese": "Japan",
+"lega": "J3 League",
+"gc": 0,
+"gf": 2,
+"htc": 0,
+"htf": 1
+},
+{
+"casa": "Montedio Yamagata",
+"fuori": "Iwaki",
+"paese": "Japan",
+"lega": "J2 League",
+"gc": 3,
+"gf": 3,
+"htc": 1,
+"htf": 3
+}
+]
 }

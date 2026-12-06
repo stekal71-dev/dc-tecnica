@@ -1,5 +1,5 @@
 {
-"scaricato": "2026-12-06T01:51:23",
+"scaricato": "2026-12-06T07:39:31",
 "partite": [
 {
 "casa": "Club Guarani",
@@ -1832,6 +1832,36 @@
 "htf": 1
 },
 {
+"casa": "Neftochimic Burgas",
+"fuori": "Gigant Saedinenie",
+"paese": "Bulgaria",
+"lega": "Third League - Southeast",
+"gc": 1,
+"gf": 0,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Botev Plovdiv II",
+"fuori": "Atletik Kuklen",
+"paese": "Bulgaria",
+"lega": "Third League - Southeast",
+"gc": 3,
+"gf": 0,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Lokomotiv Plovdiv II",
+"fuori": "Spartak Plovdiv",
+"paese": "Bulgaria",
+"lega": "Third League - Southeast",
+"gc": 2,
+"gf": 1,
+"htc": 1,
+"htf": 0
+},
+{
 "casa": "West Bromwich Albion U18",
 "fuori": "Reading U18",
 "paese": "England",
@@ -1862,6 +1892,16 @@
 "htf": 0
 },
 {
+"casa": "Olympic Varna",
+"fuori": "Fratria II",
+"paese": "Bulgaria",
+"lega": "Third League - Northeast",
+"gc": 3,
+"gf": 0,
+"htc": 1,
+"htf": 0
+},
+{
 "casa": "Diyala",
 "fuori": "Al Karkh",
 "paese": "Iraq",
@@ -1880,6 +1920,276 @@
 "gf": 3,
 "htc": 0,
 "htf": 1
+},
+{
+"casa": "Ceahlăul Piatra Neamţ",
+"fuori": "FC Bacău II",
+"paese": "Romania",
+"lega": "Liga III - Serie 1",
+"gc": 1,
+"gf": 1,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Târgu Secuiesc",
+"fuori": "CSM FC Vaslui",
+"paese": "Romania",
+"lega": "Liga III - Serie 1",
+"gc": 4,
+"gf": 0,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "USV Iaşi",
+"fuori": "CSM Adjud",
+"paese": "Romania",
+"lega": "Liga III - Serie 1",
+"gc": 3,
+"gf": 1,
+"htc": 2,
+"htf": 0
+},
+{
+"casa": "Viitorul Onesti",
+"fuori": "Gheorgheni",
+"paese": "Romania",
+"lega": "Liga III - Serie 1",
+"gc": 3,
+"gf": 0,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "ACS Mediaş 2022",
+"fuori": "Carpati Covasna",
+"paese": "Romania",
+"lega": "Liga III - Serie 2",
+"gc": 6,
+"gf": 1,
+"htc": 4,
+"htf": 1
+},
+{
+"casa": "Baicoi",
+"fuori": "ARO Muscelul Câmpulung",
+"paese": "Romania",
+"lega": "Liga III - Serie 2",
+"gc": 2,
+"gf": 2,
+"htc": 2,
+"htf": 0
+},
+{
+"casa": "Olimpic Zărneşti",
+"fuori": "Kids Tâmpa Braşov",
+"paese": "Romania",
+"lega": "Liga III - Serie 2",
+"gc": 3,
+"gf": 2,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Valenii de Munte",
+"fuori": "Săcele",
+"paese": "Romania",
+"lega": "Liga III - Serie 2",
+"gc": 1,
+"gf": 1,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Progresul Draganesti",
+"fuori": "Berca",
+"paese": "Romania",
+"lega": "Liga III - Serie 3",
+"gc": 1,
+"gf": 2,
+"htc": 1,
+"htf": 2
+},
+{
+"casa": "Tunari",
+"fuori": "Păuleşti",
+"paese": "Romania",
+"lega": "Liga III - Serie 3",
+"gc": 1,
+"gf": 2,
+"htc": 1,
+"htf": 2
+},
+{
+"casa": "Voința Crevedia",
+"fuori": "Râmnicu Sărat",
+"paese": "Romania",
+"lega": "Liga III - Serie 3",
+"gc": 5,
+"gf": 0,
+"htc": 3,
+"htf": 0
+},
+{
+"casa": "Axiopolis",
+"fuori": "Progresul Fundulea",
+"paese": "Romania",
+"lega": "Liga III - Serie 4",
+"gc": 1,
+"gf": 3,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Gloria Băneasa",
+"fuori": "FC Oţelul II",
+"paese": "Romania",
+"lega": "Liga III - Serie 4",
+"gc": 2,
+"gf": 3,
+"htc": 1,
+"htf": 1
+},
+{
+"casa": "Portul Constanta",
+"fuori": "Înainte Modelu",
+"paese": "Romania",
+"lega": "Liga III - Serie 4",
+"gc": 2,
+"gf": 7,
+"htc": 0,
+"htf": 3
+},
+{
+"casa": "Recolta Gheorghe Doja",
+"fuori": "Agricola Borcea",
+"paese": "Romania",
+"lega": "Liga III - Serie 4",
+"gc": 0,
+"gf": 6,
+"htc": 0,
+"htf": 2
+},
+{
+"casa": "Unirea Braniştea",
+"fuori": "Agigea",
+"paese": "Romania",
+"lega": "Liga III - Serie 4",
+"gc": 1,
+"gf": 3,
+"htc": 1,
+"htf": 2
+},
+{
+"casa": "Progresul Mogosoaia",
+"fuori": "Omega Sport",
+"paese": "Romania",
+"lega": "Liga III - Serie 5",
+"gc": 2,
+"gf": 0,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Oxigen Bucuresti",
+"fuori": "Axi Adunații-Copăceni",
+"paese": "Romania",
+"lega": "Liga III - Serie 5",
+"gc": 1,
+"gf": 0,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Progresul Spartac",
+"fuori": "Dunărea 2020 Giurgiu",
+"paese": "Romania",
+"lega": "Liga III - Serie 5",
+"gc": 0,
+"gf": 1,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "CS U Craiova II",
+"fuori": "Filiaşi",
+"paese": "Romania",
+"lega": "Liga III - Serie 6",
+"gc": 6,
+"gf": 0,
+"htc": 4,
+"htf": 0
+},
+{
+"casa": "Vulturii Fărcăşeşti",
+"fuori": "CS Drobeta-Turnu Severin",
+"paese": "Romania",
+"lega": "Liga III - Serie 6",
+"gc": 0,
+"gf": 3,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Jiul Petroşani",
+"fuori": "Academica Balș",
+"paese": "Romania",
+"lega": "Liga III - Serie 6",
+"gc": 0,
+"gf": 3,
+"htc": 0,
+"htf": 3
+},
+{
+"casa": "CIL Blaj",
+"fuori": "Poli Timisoara 2",
+"paese": "Romania",
+"lega": "Liga III - Serie 7",
+"gc": 3,
+"gf": 1,
+"htc": 2,
+"htf": 0
+},
+{
+"casa": "Unirea Sântana",
+"fuori": "Cetate Deva",
+"paese": "Romania",
+"lega": "Liga III - Serie 7",
+"gc": 2,
+"gf": 1,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Minaur Baia Mare",
+"fuori": "Sănătatea Cluj",
+"paese": "Romania",
+"lega": "Liga III - Serie 8",
+"gc": 0,
+"gf": 2,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Sighetu Marmaţiei",
+"fuori": "Bihorul Beiuş",
+"paese": "Romania",
+"lega": "Liga III - Serie 8",
+"gc": 2,
+"gf": 1,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Transilvania Sport Academy",
+"fuori": "Academica Recea",
+"paese": "Romania",
+"lega": "Liga III - Serie 8",
+"gc": 0,
+"gf": 3,
+"htc": 0,
+"htf": 2
 },
 {
 "casa": "Adama Kenema",
@@ -4182,6 +4492,26 @@
 "htf": 0
 },
 {
+"casa": "Largs Thistle",
+"fuori": "Caledonian Braves",
+"paese": "Scotland",
+"lega": "Football League - Lowland League",
+"gc": 1,
+"gf": 0,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Musselburgh Athletic",
+"fuori": "Civil Service Strollers",
+"paese": "Scotland",
+"lega": "Football League - Lowland League",
+"gc": 2,
+"gf": 1,
+"htc": 1,
+"htf": 0
+},
+{
 "casa": "Barendrecht",
 "fuori": "ROHDA Raalte",
 "paese": "Netherlands",
@@ -5022,6 +5352,86 @@
 "htf": 1
 },
 {
+"casa": "Brora Rangers",
+"fuori": "Formartine United",
+"paese": "Scotland",
+"lega": "Football League - Highland League",
+"gc": 1,
+"gf": 1,
+"htc": 1,
+"htf": 1
+},
+{
+"casa": "Clachnacuddin",
+"fuori": "Huntly",
+"paese": "Scotland",
+"lega": "Football League - Highland League",
+"gc": 0,
+"gf": 2,
+"htc": 0,
+"htf": 1
+},
+{
+"casa": "Forres Mechanics",
+"fuori": "Inverurie Loco Works",
+"paese": "Scotland",
+"lega": "Football League - Highland League",
+"gc": 6,
+"gf": 7,
+"htc": 2,
+"htf": 0
+},
+{
+"casa": "Fraserburgh",
+"fuori": "Rothes",
+"paese": "Scotland",
+"lega": "Football League - Highland League",
+"gc": 4,
+"gf": 0,
+"htc": 2,
+"htf": 0
+},
+{
+"casa": "Lossiemouth",
+"fuori": "Invergordon",
+"paese": "Scotland",
+"lega": "Football League - Highland League",
+"gc": 0,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Nairn County",
+"fuori": "Keith",
+"paese": "Scotland",
+"lega": "Football League - Highland League",
+"gc": 1,
+"gf": 1,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Strathspey Thistle",
+"fuori": "Wick Academy",
+"paese": "Scotland",
+"lega": "Football League - Highland League",
+"gc": 3,
+"gf": 0,
+"htc": 2,
+"htf": 0
+},
+{
+"casa": "Turriff United",
+"fuori": "Deveronvale",
+"paese": "Scotland",
+"lega": "Football League - Highland League",
+"gc": 2,
+"gf": 4,
+"htc": 1,
+"htf": 1
+},
+{
 "casa": "FK Crvena Zvezda",
 "fuori": "Železničar Pančevo",
 "paese": "Serbia",
@@ -5469,6 +5879,136 @@
 "gc": 3,
 "gf": 1,
 "htc": 0,
+"htf": 0
+},
+{
+"casa": "Beith",
+"fuori": "Dalbeattie Star",
+"paese": "Scotland",
+"lega": "Football League - Lowland League",
+"gc": 5,
+"gf": 2,
+"htc": 4,
+"htf": 0
+},
+{
+"casa": "Berwick Rangers",
+"fuori": "Dunipace",
+"paese": "Scotland",
+"lega": "Football League - Lowland League",
+"gc": 2,
+"gf": 3,
+"htc": 1,
+"htf": 1
+},
+{
+"casa": "Broxburn Athletic",
+"fuori": "Bonnyrigg Rose Athletic",
+"paese": "Scotland",
+"lega": "Football League - Lowland League",
+"gc": 0,
+"gf": 2,
+"htc": 0,
+"htf": 1
+},
+{
+"casa": "Clydebank",
+"fuori": "Cumnock Juniors",
+"paese": "Scotland",
+"lega": "Football League - Lowland League",
+"gc": 3,
+"gf": 0,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Cowdenbeath",
+"fuori": "Bo'ness United",
+"paese": "Scotland",
+"lega": "Football League - Lowland League",
+"gc": 4,
+"gf": 0,
+"htc": 2,
+"htf": 0
+},
+{
+"casa": "Cumbernauld Colts",
+"fuori": "Celtic II",
+"paese": "Scotland",
+"lega": "Football League - Lowland League",
+"gc": 0,
+"gf": 2,
+"htc": 0,
+"htf": 1
+},
+{
+"casa": "Gala Fairydean Rovers",
+"fuori": "Stirling University",
+"paese": "Scotland",
+"lega": "Football League - Lowland League",
+"gc": 1,
+"gf": 1,
+"htc": 0,
+"htf": 1
+},
+{
+"casa": " Johnstone Burgh",
+"fuori": "Auchinleck Talbot",
+"paese": "Scotland",
+"lega": "Football League - Lowland League",
+"gc": 2,
+"gf": 1,
+"htc": 0,
+"htf": 1
+},
+{
+"casa": "Linlithgow Rose",
+"fuori": "Brechin",
+"paese": "Scotland",
+"lega": "Football League - Lowland League",
+"gc": 4,
+"gf": 2,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Lochee United",
+"fuori": "East Stirlingshire",
+"paese": "Scotland",
+"lega": "Football League - Lowland League",
+"gc": 2,
+"gf": 1,
+"htc": 2,
+"htf": 0
+},
+{
+"casa": "Pollok",
+"fuori": "Kilwinning Rangers",
+"paese": "Scotland",
+"lega": "Football League - Lowland League",
+"gc": 4,
+"gf": 3,
+"htc": 2,
+"htf": 1
+},
+{
+"casa": "Renfrew",
+"fuori": "Gretna 2008",
+"paese": "Scotland",
+"lega": "Football League - Lowland League",
+"gc": 6,
+"gf": 1,
+"htc": 3,
+"htf": 1
+},
+{
+"casa": "Tranent Juniors",
+"fuori": "Hill Of Beath Hawthorn",
+"paese": "Scotland",
+"lega": "Football League - Lowland League",
+"gc": 4,
+"gf": 0,
+"htc": 3,
 "htf": 0
 },
 {
@@ -6442,6 +6982,56 @@
 "htf": null
 },
 {
+"casa": "AS Sobemap",
+"fuori": "Djeffa",
+"paese": "Benin",
+"lega": "Championnat National",
+"gc": 1,
+"gf": 1,
+"htc": null,
+"htf": null
+},
+{
+"casa": "Cavaliers",
+"fuori": "Loto Popo",
+"paese": "Benin",
+"lega": "Championnat National",
+"gc": 2,
+"gf": 0,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Coton Sport Ouidah",
+"fuori": "ASPAC",
+"paese": "Benin",
+"lega": "Championnat National",
+"gc": 1,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Kraké",
+"fuori": "Dynamo Abomey",
+"paese": "Benin",
+"lega": "Championnat National",
+"gc": 0,
+"gf": 1,
+"htc": null,
+"htf": null
+},
+{
+"casa": "Panthères",
+"fuori": "AS Cotonou",
+"paese": "Benin",
+"lega": "Championnat National",
+"gc": 2,
+"gf": 2,
+"htc": null,
+"htf": null
+},
+{
 "casa": "Interclube",
 "fuori": "Recreativo da Caála",
 "paese": "Angola",
@@ -6469,6 +7059,46 @@
 "gc": 2,
 "gf": 1,
 "htc": 1,
+"htf": 0
+},
+{
+"casa": "Inter Allies",
+"fuori": "Attram de Visser",
+"paese": "Ghana",
+"lega": "Division One League",
+"gc": 4,
+"gf": 2,
+"htc": null,
+"htf": null
+},
+{
+"casa": "New Edubiase",
+"fuori": "Nations",
+"paese": "Ghana",
+"lega": "Division One League",
+"gc": 0,
+"gf": 1,
+"htc": null,
+"htf": null
+},
+{
+"casa": "Northern City",
+"fuori": "Kalibi SC",
+"paese": "Ghana",
+"lega": "Division One League",
+"gc": 3,
+"gf": 1,
+"htc": null,
+"htf": null
+},
+{
+"casa": "CSM Targu Jiu",
+"fuori": "Minerul Lupeni",
+"paese": "Romania",
+"lega": "Liga III - Serie 6",
+"gc": 0,
+"gf": 3,
+"htc": 0,
 "htf": 0
 },
 {
@@ -8122,6 +8752,16 @@
 "htf": null
 },
 {
+"casa": "Corona Braşov",
+"fuori": "Tricolorul Breaza",
+"paese": "Romania",
+"lega": "Liga III - Serie 2",
+"gc": 5,
+"gf": 0,
+"htc": 2,
+"htf": 0
+},
+{
 "casa": "Chinese Taipei W",
 "fuori": "Ecuador W",
 "paese": "World",
@@ -8772,6 +9412,16 @@
 "htf": 0
 },
 {
+"casa": "Union Namur",
+"fuori": "Aywaille",
+"paese": "Belgium",
+"lega": "Second Amateur Division - ACFF",
+"gc": 2,
+"gf": 0,
+"htc": 1,
+"htf": 0
+},
+{
 "casa": "Braine",
 "fuori": "Entité Manageoise",
 "paese": "Belgium",
@@ -8780,6 +9430,16 @@
 "gf": 1,
 "htc": 0,
 "htf": 1
+},
+{
+"casa": "Acren-Lessines",
+"fuori": "Huy",
+"paese": "Belgium",
+"lega": "Second Amateur Division - ACFF",
+"gc": 2,
+"gf": 0,
+"htc": null,
+"htf": null
 },
 {
 "casa": "Manta FC",
@@ -9232,6 +9892,16 @@
 "htf": 1
 },
 {
+"casa": "PVV",
+"fuori": "Flora",
+"paese": "Suriname",
+"lega": "Eerste Divisie",
+"gc": 1,
+"gf": 1,
+"htc": 1,
+"htf": 1
+},
+{
 "casa": "Deportivo Tachira FC",
 "fuori": "Carabobo FC",
 "paese": "Venezuela",
@@ -9240,6 +9910,16 @@
 "gf": 1,
 "htc": 0,
 "htf": 1
+},
+{
+"casa": "Estrella",
+"fuori": "Dakota",
+"paese": "Aruba",
+"lega": "Division di Honor",
+"gc": 0,
+"gf": 8,
+"htc": 0,
+"htf": 4
 }
 ]
 }
