@@ -1,5 +1,5 @@
 {
-"scaricato": "2026-12-06T07:39:31",
+"scaricato": "2026-12-06T11:39:49",
 "partite": [
 {
 "casa": "Club Guarani",
@@ -3768,8 +3768,8 @@
 "lega": "Ligue 2",
 "gc": 0,
 "gf": 0,
-"htc": null,
-"htf": null
+"htc": 0,
+"htf": 0
 },
 {
 "casa": "RC Kouba",

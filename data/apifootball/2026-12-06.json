@@ -1,5 +1,5 @@
 {
-"scaricato": "2026-12-06T07:39:31",
+"scaricato": "2026-12-06T11:39:49",
 "partite": [
 {
 "casa": "Green City",
@@ -230,6 +230,256 @@
 "gf": 3,
 "htc": 1,
 "htf": 3
+},
+{
+"casa": "Gainare Tottori",
+"fuori": "Kagoshima United",
+"paese": "Japan",
+"lega": "J3 League",
+"gc": 1,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Nara Club",
+"fuori": "Osaka",
+"paese": "Japan",
+"lega": "J3 League",
+"gc": 2,
+"gf": 2,
+"htc": 1,
+"htf": 1
+},
+{
+"casa": "Sanfrecce Hiroshima",
+"fuori": "Vissel Kobe",
+"paese": "Japan",
+"lega": "J1 League",
+"gc": 0,
+"gf": 1,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Kataller Toyama",
+"fuori": "Omiya Ardija",
+"paese": "Japan",
+"lega": "J2 League",
+"gc": 3,
+"gf": 3,
+"htc": 2,
+"htf": 1
+},
+{
+"casa": "Vegalta Sendai",
+"fuori": "Shonan Bellmare",
+"paese": "Japan",
+"lega": "J2 League",
+"gc": 3,
+"gf": 1,
+"htc": 2,
+"htf": 0
+},
+{
+"casa": "Daejeon Citizen",
+"fuori": "Ulsan Hyundai FC",
+"paese": "South-Korea",
+"lega": "K League 1",
+"gc": 3,
+"gf": 1,
+"htc": 3,
+"htf": 1
+},
+{
+"casa": "Gangwon FC",
+"fuori": "FC Seoul",
+"paese": "South-Korea",
+"lega": "K League 1",
+"gc": 1,
+"gf": 1,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Jeonbuk Motors",
+"fuori": "Incheon United",
+"paese": "South-Korea",
+"lega": "K League 1",
+"gc": 2,
+"gf": 1,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Gamba Osaka",
+"fuori": "Yokohama F. Marinos",
+"paese": "Japan",
+"lega": "J1 League",
+"gc": 0,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Sydney",
+"fuori": "Melbourne Victory",
+"paese": "Australia",
+"lega": "A-League",
+"gc": 2,
+"gf": 2,
+"htc": 0,
+"htf": 2
+},
+{
+"casa": "Kashiwa Reysol",
+"fuori": "Avispa Fukuoka",
+"paese": "Japan",
+"lega": "J1 League",
+"gc": 1,
+"gf": 0,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Machida Zelvia",
+"fuori": "Fagiano Okayama",
+"paese": "Japan",
+"lega": "J1 League",
+"gc": 1,
+"gf": 1,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Hang Yuen",
+"fuori": "Tatung",
+"paese": "Chinese-Taipei",
+"lega": "Taiwan Football Premier League",
+"gc": 3,
+"gf": 2,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Hong Kong FC",
+"fuori": "BC Rangers",
+"paese": "Hong-Kong",
+"lega": "League Cup",
+"gc": 3,
+"gf": 1,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Taipower",
+"fuori": "Taichung Rock FC",
+"paese": "Chinese-Taipei",
+"lega": "Taiwan Football Premier League",
+"gc": 1,
+"gf": 0,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Richards Bay U23",
+"fuori": "Siwelele U23",
+"paese": "South-Africa",
+"lega": "Diski Challenge",
+"gc": 1,
+"gf": 1,
+"htc": 0,
+"htf": 1
+},
+{
+"casa": "Sekhukhune United U23",
+"fuori": "TS Galaxy U23",
+"paese": "South-Africa",
+"lega": "Diski Challenge",
+"gc": 0,
+"gf": 1,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Master 7",
+"fuori": "Luangprabang FC",
+"paese": "Laos",
+"lega": "Lao League",
+"gc": 2,
+"gf": 1,
+"htc": 0,
+"htf": 1
+},
+{
+"casa": "Champasak United",
+"fuori": "Lao Toyota",
+"paese": "Laos",
+"lega": "Lao League",
+"gc": 3,
+"gf": 2,
+"htc": 1,
+"htf": 1
+},
+{
+"casa": "Lao Army",
+"fuori": "Oudomxay Entremets",
+"paese": "Laos",
+"lega": "Lao League",
+"gc": 4,
+"gf": 1,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Persebaya Surabaya",
+"fuori": "Persib Bandung",
+"paese": "Indonesia",
+"lega": "Liga 1",
+"gc": 1,
+"gf": 3,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Deltras",
+"fuori": "Persipura Jayapura",
+"paese": "Indonesia",
+"lega": "Liga 2",
+"gc": 0,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "PSMS Medan",
+"fuori": "Bekasi City",
+"paese": "Indonesia",
+"lega": "Liga 2",
+"gc": 2,
+"gf": 1,
+"htc": 2,
+"htf": 0
+},
+{
+"casa": "Semen Padang",
+"fuori": "Persikad Depok FC",
+"paese": "Indonesia",
+"lega": "Liga 2",
+"gc": 2,
+"gf": 1,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Maya",
+"fuori": "Majestic",
+"paese": "Burkina-Faso",
+"lega": "Ligue 1",
+"gc": 0,
+"gf": 1,
+"htc": null,
+"htf": null
 }
 ]
 }
