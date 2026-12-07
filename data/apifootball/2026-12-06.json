@@ -1,5 +1,5 @@
 {
-"scaricato": "2026-12-06T21:03:53",
+"scaricato": "2026-12-07T02:03:24",
 "partite": [
 {
 "casa": "Green City",
@@ -1836,10 +1836,10 @@
 "fuori": "Cavese",
 "paese": "Italy",
 "lega": "Serie C - Girone C",
-"gc": 1,
+"gc": 0,
 "gf": 0,
-"htc": 0,
-"htf": 0
+"htc": null,
+"htf": null
 },
 {
 "casa": "Constància",
@@ -7372,6 +7372,16 @@
 "htf": 0
 },
 {
+"casa": "Torreense",
+"fuori": "Sporting CP B",
+"paese": "Portugal",
+"lega": "Segunda Liga",
+"gc": 3,
+"gf": 2,
+"htc": 1,
+"htf": 1
+},
+{
 "casa": "JS Kabylie",
 "fuori": "Ben Aknoun",
 "paese": "Algeria",
@@ -7390,6 +7400,436 @@
 "gf": 3,
 "htc": 0,
 "htf": 0
+},
+{
+"casa": "Olympique Safi",
+"fuori": "Riadi Salmi",
+"paese": "Morocco",
+"lega": "Botola 2",
+"gc": 1,
+"gf": 2,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Moghreb Tetouan",
+"fuori": "UTS Rabat",
+"paese": "Morocco",
+"lega": "Botola Pro",
+"gc": 1,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Ham-Kam",
+"fuori": "Sandefjord",
+"paese": "Norway",
+"lega": "Eliteserien",
+"gc": 3,
+"gf": 3,
+"htc": 1,
+"htf": 2
+},
+{
+"casa": "RSC Anderlecht II",
+"fuori": "Dender",
+"paese": "Belgium",
+"lega": "Challenger Pro League",
+"gc": 1,
+"gf": 2,
+"htc": 1,
+"htf": 1
+},
+{
+"casa": "Beitar Jerusalem",
+"fuori": "Hapoel Beer Sheva",
+"paese": "Israel",
+"lega": "Ligat Ha'al",
+"gc": 0,
+"gf": 2,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Alemannia Aachen",
+"fuori": "Havelse",
+"paese": "Germany",
+"lega": "3. Liga",
+"gc": 5,
+"gf": 1,
+"htc": 1,
+"htf": 1
+},
+{
+"casa": "Virtus Entella",
+"fuori": "Empoli",
+"paese": "Italy",
+"lega": "Serie B",
+"gc": 1,
+"gf": 1,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Lions Gibraltar",
+"fuori": "College 1975",
+"paese": "Gibraltar",
+"lega": "Premier Division",
+"gc": 6,
+"gf": 1,
+"htc": null,
+"htf": null
+},
+{
+"casa": "Ordino",
+"fuori": "Carroi",
+"paese": "Andorra",
+"lega": "1a Divisió",
+"gc": 2,
+"gf": 0,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Deportivo Cuenca",
+"fuori": "Delfin SC",
+"paese": "Ecuador",
+"lega": "Liga Pro",
+"gc": 1,
+"gf": 0,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Tecnico Universitario",
+"fuori": "Orense SC",
+"paese": "Ecuador",
+"lega": "Liga Pro",
+"gc": 1,
+"gf": 0,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Nouadhibou",
+"fuori": "ES Tunis",
+"paese": "World",
+"lega": "CAF Champions League",
+"gc": 1,
+"gf": 3,
+"htc": 0,
+"htf": 2
+},
+{
+"casa": "Gremio",
+"fuori": "Palmeiras",
+"paese": "Brazil",
+"lega": "Copa Do Brasil",
+"gc": 1,
+"gf": 2,
+"htc": 0,
+"htf": 2
+},
+{
+"casa": "Pontevedra",
+"fuori": "Unionistas de Salamanca",
+"paese": "Spain",
+"lega": "Primera División RFEF - Group 1",
+"gc": 1,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Ibiza",
+"fuori": "Gimnastic",
+"paese": "Spain",
+"lega": "Primera División RFEF - Group 2",
+"gc": 2,
+"gf": 0,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Leo Victor",
+"fuori": "Inter Moengotapoe",
+"paese": "Suriname",
+"lega": "Eerste Divisie",
+"gc": 2,
+"gf": 1,
+"htc": 1,
+"htf": 1
+},
+{
+"casa": "AC Milan",
+"fuori": "Parma",
+"paese": "Italy",
+"lega": "Serie A",
+"gc": 1,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Marseille",
+"fuori": "Nice",
+"paese": "France",
+"lega": "Ligue 1",
+"gc": 1,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Girona",
+"fuori": "Valladolid",
+"paese": "Spain",
+"lega": "Segunda División",
+"gc": 2,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Atletico Madrid",
+"fuori": "Real Betis",
+"paese": "Spain",
+"lega": "La Liga",
+"gc": 5,
+"gf": 6,
+"htc": 2,
+"htf": 1
+},
+{
+"casa": "Mafra",
+"fuori": "Atlético CP",
+"paese": "Portugal",
+"lega": "Liga 3",
+"gc": 2,
+"gf": 1,
+"htc": 0,
+"htf": 1
+},
+{
+"casa": "Arsenal Sarandi",
+"fuori": "Deportivo Armenio",
+"paese": "Argentina",
+"lega": "Primera B Metropolitana",
+"gc": 0,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "FUS Rabat",
+"fuori": "Ittihad Tanger",
+"paese": "Morocco",
+"lega": "Botola Pro",
+"gc": 0,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Always Ready",
+"fuori": "Gualberto Villarroel SJ",
+"paese": "Bolivia",
+"lega": "Primera División",
+"gc": 5,
+"gf": 0,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Bolívar",
+"fuori": "Aurora",
+"paese": "Bolivia",
+"lega": "Primera División",
+"gc": 2,
+"gf": 1,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Guabirá",
+"fuori": "ABB",
+"paese": "Bolivia",
+"lega": "Primera División",
+"gc": 2,
+"gf": 0,
+"htc": 2,
+"htf": 0
+},
+{
+"casa": "Estrella Del Sur",
+"fuori": "Berazategui",
+"paese": "Argentina",
+"lega": "Primera C",
+"gc": 0,
+"gf": 1,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Montego Bay United",
+"fuori": "Treasure Beach",
+"paese": "Jamaica",
+"lega": "Premier League",
+"gc": 9,
+"gf": 0,
+"htc": 4,
+"htf": 0
+},
+{
+"casa": "Tivoli Gardens",
+"fuori": "Waterhouse",
+"paese": "Jamaica",
+"lega": "Premier League",
+"gc": 1,
+"gf": 1,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Tru-Juice",
+"fuori": "Arnett Gardens",
+"paese": "Jamaica",
+"lega": "Premier League",
+"gc": 2,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Famalicao",
+"fuori": "Academico Viseu",
+"paese": "Portugal",
+"lega": "Primeira Liga",
+"gc": 3,
+"gf": 1,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "FC Dallas",
+"fuori": "St. Louis City",
+"paese": "USA",
+"lega": "Major League Soccer",
+"gc": 0,
+"gf": 2,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Cobresal",
+"fuori": "Colo Colo",
+"paese": "Chile",
+"lega": "Primera División",
+"gc": 1,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "O'Higgins",
+"fuori": "Coquimbo Unido",
+"paese": "Chile",
+"lega": "Primera División",
+"gc": 2,
+"gf": 1,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Universidad de Chile",
+"fuori": "Union La Calera",
+"paese": "Chile",
+"lega": "Primera División",
+"gc": 0,
+"gf": 1,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Barcelona SC",
+"fuori": "Macara",
+"paese": "Ecuador",
+"lega": "Liga Pro",
+"gc": 2,
+"gf": 1,
+"htc": 2,
+"htf": 0
+},
+{
+"casa": "Robin Hood",
+"fuori": "Transvaal",
+"paese": "Suriname",
+"lega": "Eerste Divisie",
+"gc": 4,
+"gf": 1,
+"htc": 2,
+"htf": 0
+},
+{
+"casa": "SOL DE America",
+"fuori": "Deportivo Recoleta",
+"paese": "Paraguay",
+"lega": "Copa Paraguay",
+"gc": 3,
+"gf": 1,
+"htc": 2,
+"htf": 0
+},
+{
+"casa": "Fundación Lara Deportiva",
+"fuori": "Deportivo Lara",
+"paese": "Venezuela",
+"lega": "Segunda División",
+"gc": 1,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Atlanta",
+"fuori": "Deportivo Madryn",
+"paese": "Argentina",
+"lega": "Primera Nacional",
+"gc": 1,
+"gf": 1,
+"htc": 0,
+"htf": 1
+},
+{
+"casa": "Penarol",
+"fuori": "Liverpool Montevideo",
+"paese": "Uruguay",
+"lega": "Primera División",
+"gc": 1,
+"gf": 0,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "River Plate",
+"fuori": "Independiente",
+"paese": "Argentina",
+"lega": "Liga Profesional Argentina",
+"gc": 6,
+"gf": 1,
+"htc": 2,
+"htf": 0
+},
+{
+"casa": "Moca",
+"fuori": "Vega Real",
+"paese": "Dominican-Republic",
+"lega": "Liga Mayor",
+"gc": 1,
+"gf": 1,
+"htc": 0,
+"htf": 1
 }
 ]
 }
