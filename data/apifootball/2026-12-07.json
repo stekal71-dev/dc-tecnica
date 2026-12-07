@@ -1,5 +1,5 @@
 {
-"scaricato": "2026-12-07T07:38:51",
+"scaricato": "2026-12-07T11:38:50",
 "partite": [
 {
 "casa": "Old Road",
@@ -140,6 +140,26 @@
 "gf": 1,
 "htc": 1,
 "htf": 1
+},
+{
+"casa": "Persiku Kudus",
+"fuori": "Sumsel United",
+"paese": "Indonesia",
+"lega": "Liga 2",
+"gc": 0,
+"gf": 2,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "RANS Nusantara",
+"fuori": "Barito Putera",
+"paese": "Indonesia",
+"lega": "Liga 2",
+"gc": 3,
+"gf": 2,
+"htc": 3,
+"htf": 0
 }
 ]
 }
