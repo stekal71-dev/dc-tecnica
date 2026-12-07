@@ -1,4 +1,145 @@
 {
-"scaricato": "2026-12-07T02:03:32",
-"partite": []
+"scaricato": "2026-12-07T07:38:51",
+"partite": [
+{
+"casa": "Old Road",
+"fuori": "Aston Villa",
+"paese": "Antigua-And-Barbuda",
+"lega": "Premier Division",
+"gc": 0,
+"gf": 1,
+"htc": 0,
+"htf": 1
+},
+{
+"casa": "Real Espana",
+"fuori": "Estrella Roja",
+"paese": "Honduras",
+"lega": "Liga Nacional",
+"gc": 2,
+"gf": 1,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Antofagasta",
+"fuori": "San Marcos de Arica",
+"paese": "Chile",
+"lega": "Primera B",
+"gc": 1,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "San Luis",
+"fuori": "Recoleta",
+"paese": "Chile",
+"lega": "Primera B",
+"gc": 1,
+"gf": 1,
+"htc": 1,
+"htf": 1
+},
+{
+"casa": "Olimpo Bahia Blanca",
+"fuori": "Cipolletti",
+"paese": "Argentina",
+"lega": "Torneo Federal A",
+"gc": 0,
+"gf": 1,
+"htc": 0,
+"htf": 1
+},
+{
+"casa": "Independiente Medellin",
+"fuori": "Atletico Nacional",
+"paese": "Colombia",
+"lega": "Primera A",
+"gc": 2,
+"gf": 0,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Once Caldas",
+"fuori": "Santa Fe",
+"paese": "Colombia",
+"lega": "Primera A",
+"gc": 0,
+"gf": 1,
+"htc": 0,
+"htf": 1
+},
+{
+"casa": "Vancouver Whitecaps",
+"fuori": "San Jose Earthquakes",
+"paese": "USA",
+"lega": "Major League Soccer",
+"gc": 4,
+"gf": 2,
+"htc": 1,
+"htf": 2
+},
+{
+"casa": "Caiquetio",
+"fuori": "River Plate",
+"paese": "Aruba",
+"lega": "Division di Honor",
+"gc": 1,
+"gf": 1,
+"htc": null,
+"htf": null
+},
+{
+"casa": "LD Alajuelense",
+"fuori": "CS Cartagines",
+"paese": "World",
+"lega": "CONCACAF Central American Cup",
+"gc": 3,
+"gf": 1,
+"htc": 0,
+"htf": 1
+},
+{
+"casa": "Tristan Suarez",
+"fuori": "Colon Santa Fe",
+"paese": "Argentina",
+"lega": "Primera Nacional",
+"gc": 1,
+"gf": 1,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Diriangén",
+"fuori": "Real Estelí",
+"paese": "Nicaragua",
+"lega": "Primera Division",
+"gc": 1,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Rosario Central",
+"fuori": "Boca Juniors",
+"paese": "Argentina",
+"lega": "Liga Profesional Argentina",
+"gc": 2,
+"gf": 0,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Guadalajara Chivas",
+"fuori": "Monterrey",
+"paese": "Mexico",
+"lega": "Liga MX",
+"gc": 1,
+"gf": 1,
+"htc": 1,
+"htf": 1
+}
+]
 }

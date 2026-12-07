@@ -1,5 +1,5 @@
 {
-"scaricato": "2026-12-07T02:03:24",
+"scaricato": "2026-12-07T07:38:51",
 "partite": [
 {
 "casa": "Green City",
@@ -1352,6 +1352,16 @@
 "htf": 0
 },
 {
+"casa": "Septemvri Sofia II",
+"fuori": "Strumska Slava",
+"paese": "Bulgaria",
+"lega": "Third League - Southwest",
+"gc": 2,
+"gf": 1,
+"htc": 1,
+"htf": 0
+},
+{
 "casa": "Aljustrelense",
 "fuori": "Lajense",
 "paese": "Portugal",
@@ -2212,6 +2222,26 @@
 "htf": 2
 },
 {
+"casa": "Botev Novi Pazar",
+"fuori": "Dorostol",
+"paese": "Bulgaria",
+"lega": "Third League - Northeast",
+"gc": 3,
+"gf": 0,
+"htc": 2,
+"htf": 0
+},
+{
+"casa": "Chernomorets Balchik",
+"fuori": "Ludogorets III",
+"paese": "Bulgaria",
+"lega": "Third League - Northeast",
+"gc": 1,
+"gf": 0,
+"htc": 1,
+"htf": 0
+},
+{
 "casa": "APS Bomet",
 "fuori": "Posta Rangers FC",
 "paese": "Kenya",
@@ -2256,6 +2286,16 @@
 "fuori": "Mombasa Elite",
 "paese": "Kenya",
 "lega": "FKF Premier League",
+"gc": 2,
+"gf": 0,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Sporting Lieşti",
+"fuori": "Dunarea Calarasi",
+"paese": "Romania",
+"lega": "Liga III - Serie 4",
 "gc": 2,
 "gf": 0,
 "htc": 1,
@@ -5992,6 +6032,46 @@
 "htf": 1
 },
 {
+"casa": "ASVO",
+"fuori": "Bani Gansè",
+"paese": "Benin",
+"lega": "Championnat National",
+"gc": 1,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Buffles",
+"fuori": "Hodio",
+"paese": "Benin",
+"lega": "Championnat National",
+"gc": 1,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Damissa",
+"fuori": "Espoir Savalou",
+"paese": "Benin",
+"lega": "Championnat National",
+"gc": 1,
+"gf": 1,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Dragons",
+"fuori": "Ayema",
+"paese": "Benin",
+"lega": "Championnat National",
+"gc": 0,
+"gf": 2,
+"htc": 0,
+"htf": 2
+},
+{
 "casa": "Flamurtari",
 "fuori": "Kastrioti Krujë",
 "paese": "Albania",
@@ -6066,6 +6146,156 @@
 "fuori": "1º Dezembro",
 "paese": "Portugal",
 "lega": "Campeonato de Portugal Prio - Group D",
+"gc": 0,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Bectero Sasana",
+"fuori": "Eleven Wonders",
+"paese": "Ghana",
+"lega": "Division One League",
+"gc": 5,
+"gf": 1,
+"htc": 3,
+"htf": 1
+},
+{
+"casa": "Ebony FC",
+"fuori": "Elmina Sharks",
+"paese": "Ghana",
+"lega": "Division One League",
+"gc": 3,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Ebusua Dwarfs",
+"fuori": "PAC Academy",
+"paese": "Ghana",
+"lega": "Division One League",
+"gc": 4,
+"gf": 2,
+"htc": 2,
+"htf": 0
+},
+{
+"casa": "Fettehman United",
+"fuori": "Ebiemo FC",
+"paese": "Ghana",
+"lega": "Division One League",
+"gc": 2,
+"gf": 1,
+"htc": null,
+"htf": null
+},
+{
+"casa": "Great Olympics",
+"fuori": "Okwawu",
+"paese": "Ghana",
+"lega": "Division One League",
+"gc": 3,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Home Stars",
+"fuori": "Nukunu",
+"paese": "Ghana",
+"lega": "Division One League",
+"gc": 1,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "King Faisal",
+"fuori": "Soccer Intellectuals",
+"paese": "Ghana",
+"lega": "Division One League",
+"gc": 1,
+"gf": 0,
+"htc": null,
+"htf": null
+},
+{
+"casa": "Kotoku Royals",
+"fuori": "Nania",
+"paese": "Ghana",
+"lega": "Division One League",
+"gc": 1,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Mighty Royals",
+"fuori": "KAC Soccer",
+"paese": "Ghana",
+"lega": "Division One League",
+"gc": 2,
+"gf": 1,
+"htc": 0,
+"htf": 1
+},
+{
+"casa": "Real Tamale",
+"fuori": "Berekum City",
+"paese": "Ghana",
+"lega": "Division One League",
+"gc": 3,
+"gf": 0,
+"htc": 3,
+"htf": 0
+},
+{
+"casa": "Skyy",
+"fuori": "Sefwi All Stars",
+"paese": "Ghana",
+"lega": "Division One League",
+"gc": 0,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Techiman Liberty",
+"fuori": "Yapei",
+"paese": "Ghana",
+"lega": "Division One League",
+"gc": 1,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "VC Warriors",
+"fuori": "Dormaa",
+"paese": "Ghana",
+"lega": "Division One League",
+"gc": 3,
+"gf": 1,
+"htc": 2,
+"htf": 1
+},
+{
+"casa": "WAFA",
+"fuori": "Accra Lions",
+"paese": "Ghana",
+"lega": "Division One League",
+"gc": 1,
+"gf": 1,
+"htc": 1,
+"htf": 1
+},
+{
+"casa": "Wa Power",
+"fuori": "Tamale City",
+"paese": "Ghana",
+"lega": "Division One League",
 "gc": 0,
 "gf": 0,
 "htc": 0,
@@ -7746,6 +7976,16 @@
 "fuori": "Union La Calera",
 "paese": "Chile",
 "lega": "Primera División",
+"gc": 0,
+"gf": 1,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Garden Stars",
+"fuori": "Freemansville",
+"paese": "Antigua-And-Barbuda",
+"lega": "Premier Division",
 "gc": 0,
 "gf": 1,
 "htc": 0,
