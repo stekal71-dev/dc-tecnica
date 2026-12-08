@@ -1,0 +1,65 @@
+{
+"scaricato": "2026-12-08T09:39:49",
+"partite": [
+{
+"casa": "Potters Tigers",
+"fuori": "All Saints United",
+"paese": "Antigua-And-Barbuda",
+"lega": "Premier Division",
+"gc": 2,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Blooming",
+"fuori": "Real Potosí",
+"paese": "Bolivia",
+"lega": "Primera División",
+"gc": 0,
+"gf": 2,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Independiente Petrolero",
+"fuori": "The Strongest",
+"paese": "Bolivia",
+"lega": "Primera División",
+"gc": 3,
+"gf": 5,
+"htc": 1,
+"htf": 1
+},
+{
+"casa": "Nacional Potosí",
+"fuori": "San Antonio Bulo Bulo",
+"paese": "Bolivia",
+"lega": "Primera División",
+"gc": 3,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "La Fama",
+"fuori": "Britannia",
+"paese": "Aruba",
+"lega": "Division di Honor",
+"gc": 0,
+"gf": 2,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Racing United",
+"fuori": "Cavalier",
+"paese": "Jamaica",
+"lega": "Premier League",
+"gc": 0,
+"gf": 0,
+"htc": 0,
+"htf": 0
+}
+]
+}

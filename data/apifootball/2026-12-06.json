@@ -1,5 +1,5 @@
 {
-"scaricato": "2026-12-07T18:33:08",
+"scaricato": "2026-12-08T09:38:58",
 "partite": [
 {
 "casa": "Green City",
@@ -1848,8 +1848,8 @@
 "lega": "Serie C - Girone C",
 "gc": 0,
 "gf": 0,
-"htc": null,
-"htf": null
+"htc": 0,
+"htf": 0
 },
 {
 "casa": "Constància",
@@ -4008,8 +4008,8 @@
 "lega": "Second Amateur Division - ACFF",
 "gc": 2,
 "gf": 1,
-"htc": null,
-"htf": null
+"htc": 2,
+"htf": 1
 },
 {
 "casa": "TS Galaxy",
@@ -4178,8 +4178,8 @@
 "lega": "Serie D - Girone B",
 "gc": 1,
 "gf": 1,
-"htc": null,
-"htf": null
+"htc": 1,
+"htf": 1
 },
 {
 "casa": "Fiorenzuola",
@@ -4218,8 +4218,8 @@
 "lega": "Serie D - Girone B",
 "gc": 1,
 "gf": 2,
-"htc": 1,
-"htf": 0
+"htc": 0,
+"htf": 1
 },
 {
 "casa": "Villa Valle",
@@ -4536,6 +4536,16 @@
 "fuori": "Gladiator",
 "paese": "Italy",
 "lega": "Serie D - Girone H",
+"gc": 1,
+"gf": 0,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Ancona",
+"fuori": "Santegidiese",
+"paese": "Italy",
+"lega": "Serie D - Girone F",
 "gc": 1,
 "gf": 0,
 "htc": 1,
@@ -4878,8 +4888,8 @@
 "lega": "Second Amateur Division - VFV B",
 "gc": 1,
 "gf": 0,
-"htc": null,
-"htf": null
+"htc": 0,
+"htf": 0
 },
 {
 "casa": "Sint-Truiden II",
@@ -4938,8 +4948,8 @@
 "lega": "Second Amateur Division - ACFF",
 "gc": 1,
 "gf": 0,
-"htc": null,
-"htf": null
+"htc": 1,
+"htf": 0
 },
 {
 "casa": "Crossing Schaerbeek",
@@ -5016,10 +5026,10 @@
 "fuori": "Wuppertaler SV",
 "paese": "Germany",
 "lega": "Oberliga - Niederrhein",
-"gc": 0,
-"gf": 0,
-"htc": null,
-"htf": null
+"gc": 2,
+"gf": 1,
+"htc": 0,
+"htf": 0
 },
 {
 "casa": "Asteras Tripolis",
@@ -5228,6 +5238,16 @@
 "lega": "Girabola",
 "gc": 1,
 "gf": 1,
+"htc": 1,
+"htf": 1
+},
+{
+"casa": "Matebele",
+"fuori": "Morupule Wanderers",
+"paese": "Botswana",
+"lega": "Premier League",
+"gc": 2,
+"gf": 2,
 "htc": 1,
 "htf": 1
 },
@@ -5500,6 +5520,16 @@
 "gf": 4,
 "htc": 1,
 "htf": 2
+},
+{
+"casa": "Andes",
+"fuori": "Lealtad",
+"paese": "Spain",
+"lega": "Tercera División RFEF - Group 2",
+"gc": 0,
+"gf": 2,
+"htc": 0,
+"htf": 1
 },
 {
 "casa": "Universidad de Concepcion",
@@ -5878,8 +5908,8 @@
 "lega": "Campeonato de Portugal Prio - Group C",
 "gc": 0,
 "gf": 0,
-"htc": null,
-"htf": null
+"htc": 0,
+"htf": 0
 },
 {
 "casa": "Fazendense",
@@ -6238,8 +6268,8 @@
 "lega": "Division One League",
 "gc": 2,
 "gf": 1,
-"htc": 0,
-"htf": 1
+"htc": 1,
+"htf": 0
 },
 {
 "casa": "Real Tamale",
