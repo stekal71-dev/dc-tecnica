@@ -1,5 +1,5 @@
 {
-"scaricato": "2026-12-09T09:39:45",
+"scaricato": "2026-12-09T20:27:52",
 "partite": [
 {
 "casa": "Potters Tigers",
@@ -1147,6 +1147,16 @@
 "paese": "Spain",
 "lega": "Tercera División RFEF - Group 10",
 "gc": 2,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Enesia",
+"fuori": "Nico United",
+"paese": "Botswana",
+"lega": "Premier League",
+"gc": 1,
 "gf": 0,
 "htc": 0,
 "htf": 0
