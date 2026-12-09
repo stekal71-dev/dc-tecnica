@@ -1,5 +1,5 @@
 {
-"scaricato": "2026-12-09T05:04:54",
+"scaricato": "2026-12-09T09:39:45",
 "partite": [
 {
 "casa": "Potters Tigers",
@@ -1517,6 +1517,26 @@
 "paese": "England",
 "lega": "Championship",
 "gc": 2,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Albion Rovers",
+"fuori": "Beith",
+"paese": "Scotland",
+"lega": "Football League - Lowland League",
+"gc": 2,
+"gf": 0,
+"htc": 2,
+"htf": 0
+},
+{
+"casa": "Caledonian Braves",
+"fuori": "Auchinleck Talbot",
+"paese": "Scotland",
+"lega": "Football League - Lowland League",
+"gc": 1,
 "gf": 0,
 "htc": 0,
 "htf": 0
