@@ -1,5 +1,5 @@
 {
-"scaricato": "2026-12-08T18:11:38",
+"scaricato": "2026-12-09T05:04:29",
 "partite": [
 {
 "casa": "Old Road",
@@ -198,8 +198,8 @@
 "lega": "LFA First Division",
 "gc": 3,
 "gf": 4,
-"htc": 1,
-"htf": 0
+"htc": 0,
+"htf": 1
 },
 {
 "casa": "Araz",
