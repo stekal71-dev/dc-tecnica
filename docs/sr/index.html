@@ -72,6 +72,7 @@ th { background: var(--head); font-size: 11px; color: var(--muted); font-weight:
 td.l, th.l { text-align: left; }
 td.match b { font-weight: 600; } td.match small, small.sub { color: var(--muted); display: block; font-size: 12px; }
 tr:last-child td { border-bottom: 0; }
+tr.tot td { background: var(--head); }
 tr.x td { background: var(--xrow); }
 tr.toky td { background: var(--toky); }
 .muted { color: var(--muted); }
@@ -125,6 +126,8 @@ tr.toky td { background: var(--toky); }
   var $ = function (id) { return document.getElementById(id); };
   var esc = function (s) { return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); };
   var f2 = function (x) { return x == null ? "" : Number(x).toFixed(2).replace(".", ","); };
+  var eur = function (x, segno) { if (x == null) return ""; var v = Number(x).toFixed(2).replace(".", ","); return (segno && x > 0 ? "+" : "") + v + " €"; };
+  var sgn = function (x) { return x > 0 ? "pos" : x < 0 ? "neg" : ""; };
   var giorno = function (iso) { var p = iso.split("-"); return p[2] + "/" + p[1] + "/" + p[0]; };
   var nomeGiorno = function (iso) {
     var g = ["dom", "lun", "mar", "mer", "gio", "ven", "sab"][new Date(iso + "T12:00:00").getDay()];
@@ -174,8 +177,10 @@ tr.toky td { background: var(--toky); }
     });
     $("t-partite").textContent = (g === "prossimi" ? "Oggi e prossimi giorni" : nomeGiorno(g)) + " · " + lst.length + " partite";
     if (!lst.length) { $("tb-partite").innerHTML = '<tbody><tr><td class="empty">Nessuna partita</td></tr></tbody>'; return; }
-    var h = "<thead><tr><th>Data</th><th>Ora</th><th class='l'>Partita</th><th>Strategia</th><th>Cons.</th>" +
-      "<th>1</th><th>X</th><th>2</th><th>Ris.</th><th class='l'>Regola X</th></tr></thead><tbody>";
+    var h = "<thead><tr><th>Data</th><th>Ora</th><th>Cat.</th><th class='l'>Partita</th><th>Strategia</th><th>Cons.</th>" +
+      "<th>1</th><th>X</th><th>2</th><th>Ris.</th><th>Stake</th><th>Profitto<small class='sub'>segno SR</small></th>" +
+      "<th>Profitto<small class='sub'>sulla X</small></th><th class='l'>Regola X</th></tr></thead><tbody>";
+    var tot = { st: 0, pp: 0, px: 0, n: 0 };
     lst.forEach(function (p) {
       var cls = p.x ? (p.s === "Toky2" ? "toky" : "x") : "";
       var q = p.q || [null, null, null];
@@ -183,12 +188,18 @@ tr.toky td { background: var(--toky); }
       var ris = e ? '<span class="' + (p.x ? (e === "X" ? "res-w" : "res-l") : "") + '">' + p.gh + "-" + p.ga + "</span>" : "";
       var regola = p.x ? '<span class="pill gioca">GIOCA X' + (p.s === "Toky2" ? " (Toky2)" : "") + "</span>"
         : '<span class="no">' + esc(p.m) + (p.e && !p.q ? " · " + esc(p.e) : "") + "</span>";
-      h += '<tr class="' + cls + '"><td>' + giorno(p.d).slice(0, 5) + "</td><td>" + esc(p.o || "") + "</td>" +
-        '<td class="l match"><b>' + esc(p.h) + " – " + esc(p.a) + "</b><small>" + esc(p.lg) + (p.bk ? " · " + esc(p.bk) : "") + "</small></td>" +
+      h += '<tr class="' + cls + '"><td>' + giorno(p.d).slice(0, 5) + "</td><td>" + esc(p.o || "") + "</td><td>" + esc(p.lg) + "</td>" +
+        '<td class="l match"><b>' + esc(p.h) + " – " + esc(p.a) + "</b>" + (p.bk ? "<small>" + esc(p.bk) + "</small>" : "") + "</td>" +
         "<td>" + esc(p.s) + "</td><td><b>" + esc(p.p) + "</b></td>" +
         "<td>" + f2(q[0]) + "</td><td>" + f2(q[1]) + "</td><td>" + f2(q[2]) + "</td><td>" + ris + "</td>" +
+        "<td>" + (p.q ? eur(p.st) : "") + '</td><td class="' + sgn(p.pp) + '">' + eur(p.pp, true) +
+        '</td><td class="' + sgn(p.px) + '">' + eur(p.px, true) + "</td>" +
         '<td class="l">' + regola + "</td></tr>";
+      if (p.pp != null) { tot.n++; tot.st += p.st; tot.pp += p.pp; tot.px += (p.px || 0); }
     });
+    if (tot.n) h += '<tr class="tot"><td colspan="10" class="l"><b>Totale partite concluse (' + tot.n + ")</b></td><td><b>" + eur(tot.st) +
+      '</b></td><td class="' + sgn(tot.pp) + '"><b>' + eur(tot.pp, true) + '</b></td><td class="' + sgn(tot.px) + '"><b>' + eur(tot.px, true) +
+      "</b></td><td></td></tr>";
     $("tb-partite").innerHTML = h + "</tbody>";
   }
   ["f-giorno", "f-strat", "f-x"].forEach(function (id) { $(id).onchange = disegnaPartite; });
@@ -206,7 +217,6 @@ tr.toky td { background: var(--toky); }
     return c;
   }
   var pct = function (x) { return x == null ? "" : (x > 0 ? "+" : "") + x.toFixed(1).replace(".", ",") + "%"; };
-  var sgn = function (x) { return x > 0 ? "pos" : x < 0 ? "neg" : ""; };
   var S = D.segnali || [];
 
   var toky = conti(S.filter(function (x) { return x.strategy === "Toky2"; }));
@@ -237,12 +247,12 @@ tr.toky td { background: var(--toky); }
 
   var lista = S.slice().reverse();
   $("tb-segnali").innerHTML = !lista.length ? '<tbody><tr><td class="empty">Ancora nessun segnale</td></tr></tbody>' :
-    "<thead><tr><th>Data</th><th>Ora</th><th class='l'>Partita</th><th>Strategia</th><th>Quota 1</th><th>Quota X</th><th>Ris.</th><th>Profitto</th></tr></thead><tbody>" +
+    "<thead><tr><th>Data</th><th>Ora</th><th>Cat.</th><th class='l'>Partita</th><th>Strategia</th><th>Quota 1</th><th>Quota X</th><th>Ris.</th><th>Profitto</th></tr></thead><tbody>" +
     lista.map(function (x) {
       var fatto = x.h != null && x.a != null, par = fatto && x.h === x.a;
       var pr = fatto ? (par ? x.qx - 1 : -1) : null;
-      return '<tr class="' + (x.strategy === "Toky2" ? "toky" : "") + '"><td>' + giorno(x.day) + "</td><td>" + esc(x.ora || "") +
-        '</td><td class="l match"><b>' + esc(x.home) + " – " + esc(x.away) + "</b><small>" + esc(x.league || "") + "</small></td><td>" + esc(x.strategy) +
+      return '<tr class="' + (x.strategy === "Toky2" ? "toky" : "") + '"><td>' + giorno(x.day) + "</td><td>" + esc(x.ora || "") + "</td><td>" + esc(x.league || "") +
+        '</td><td class="l match"><b>' + esc(x.home) + " – " + esc(x.away) + "</b></td><td>" + esc(x.strategy) +
         "</td><td>" + f2(x.q1) + "</td><td>" + f2(x.qx) + '</td><td class="' + (fatto ? (par ? "res-w" : "res-l") : "muted") + '">' +
         (fatto ? x.h + "-" + x.a : "da giocare") + '</td><td class="' + (pr == null ? "" : sgn(pr)) + '">' +
         (pr == null ? "" : (pr > 0 ? "+" : "") + pr.toFixed(2).replace(".", ",")) + "</td></tr>";
