@@ -1,5 +1,5 @@
 {
-"scaricato": "2026-12-09T20:27:52",
+"scaricato": "2026-12-10T07:39:55",
 "partite": [
 {
 "casa": "Universitario",
@@ -928,8 +928,8 @@
 "lega": "Coppa Italia Serie D",
 "gc": 0,
 "gf": 7,
-"htc": null,
-"htf": null
+"htc": 0,
+"htf": 4
 },
 {
 "casa": "Arkadag",
@@ -1310,6 +1310,546 @@
 "gf": 1,
 "htc": 0,
 "htf": 1
+},
+{
+"casa": "Real Betis",
+"fuori": "Como",
+"paese": "World",
+"lega": "UEFA Champions League",
+"gc": 0,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Slovan Bratislava",
+"fuori": "Shakhtar Donetsk",
+"paese": "World",
+"lega": "UEFA Champions League",
+"gc": 0,
+"gf": 3,
+"htc": 0,
+"htf": 1
+},
+{
+"casa": "Eibar W",
+"fuori": "Edf Logrono W",
+"paese": "Spain",
+"lega": "Primera División Femenina",
+"gc": 0,
+"gf": 1,
+"htc": 0,
+"htf": 1
+},
+{
+"casa": "Budissa Bautzen",
+"fuori": "Dresden II",
+"paese": "Germany",
+"lega": "Oberliga - Nordost-Süd",
+"gc": 0,
+"gf": 3,
+"htc": 0,
+"htf": 1
+},
+{
+"casa": "Køge W",
+"fuori": "FC Copenhagen W",
+"paese": "Denmark",
+"lega": "Kvindeliga",
+"gc": 2,
+"gf": 0,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Nordsjælland W",
+"fuori": "Brøndby W",
+"paese": "Denmark",
+"lega": "Kvindeliga",
+"gc": 1,
+"gf": 2,
+"htc": 1,
+"htf": 1
+},
+{
+"casa": "Hellas Verona",
+"fuori": "Avellino",
+"paese": "Italy",
+"lega": "Serie B",
+"gc": 1,
+"gf": 0,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Future FC",
+"fuori": "Olympic El Qanah",
+"paese": "Egypt",
+"lega": "Premier League",
+"gc": 0,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Zamalek SC",
+"fuori": "AL Masry",
+"paese": "Egypt",
+"lega": "Premier League",
+"gc": 1,
+"gf": 1,
+"htc": 1,
+"htf": 1
+},
+{
+"casa": "Bembibre",
+"fuori": "Cultural Leonesa II",
+"paese": "Spain",
+"lega": "Tercera División RFEF - Group 8",
+"gc": 0,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Schonnebeck",
+"fuori": "KFC Uerdingen 05",
+"paese": "Germany",
+"lega": "Oberliga - Niederrhein",
+"gc": 2,
+"gf": 2,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Rayo Vallecano",
+"fuori": "Athletic Club",
+"paese": "Spain",
+"lega": "La Liga",
+"gc": 0,
+"gf": 5,
+"htc": 0,
+"htf": 2
+},
+{
+"casa": "Sevilla W",
+"fuori": "Granada",
+"paese": "Spain",
+"lega": "Primera División Femenina",
+"gc": 1,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Atert Bissen",
+"fuori": "FC Differdange 03",
+"paese": "Luxembourg",
+"lega": "National Division",
+"gc": 2,
+"gf": 3,
+"htc": 1,
+"htf": 1
+},
+{
+"casa": "Holzheimer SG",
+"fuori": "Scherpenberg",
+"paese": "Germany",
+"lega": "Oberliga - Niederrhein",
+"gc": 3,
+"gf": 0,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Felgueiras U23",
+"fuori": "Penafiel U23",
+"paese": "Portugal",
+"lega": "Liga Revelação U23",
+"gc": 4,
+"gf": 0,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Arezzo",
+"fuori": "Cesena",
+"paese": "Italy",
+"lega": "Serie B",
+"gc": 2,
+"gf": 1,
+"htc": 1,
+"htf": 1
+},
+{
+"casa": "Catanzaro",
+"fuori": "Virtus Entella",
+"paese": "Italy",
+"lega": "Serie B",
+"gc": 3,
+"gf": 1,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Empoli",
+"fuori": "Sudtirol",
+"paese": "Italy",
+"lega": "Serie B",
+"gc": 0,
+"gf": 2,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Palermo",
+"fuori": "Cremonese",
+"paese": "Italy",
+"lega": "Serie B",
+"gc": 2,
+"gf": 2,
+"htc": 1,
+"htf": 1
+},
+{
+"casa": "West Ham United U21",
+"fuori": "Genk U21",
+"paese": "World",
+"lega": "Premier League International Cup",
+"gc": 4,
+"gf": 1,
+"htc": 2,
+"htf": 1
+},
+{
+"casa": "Huddersfield Town U21",
+"fuori": "Birmingham City U21",
+"paese": "England",
+"lega": "Premier League Cup",
+"gc": 2,
+"gf": 0,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Gillingham FC U21",
+"fuori": "Swansea City U21",
+"paese": "England",
+"lega": "Premier League Cup",
+"gc": 1,
+"gf": 3,
+"htc": 0,
+"htf": 1
+},
+{
+"casa": "Plymouth",
+"fuori": "Peterborough",
+"paese": "England",
+"lega": "EFL Trophy",
+"gc": 3,
+"gf": 3,
+"htc": 1,
+"htf": 1
+},
+{
+"casa": "St Patrick's U19",
+"fuori": "Flora III",
+"paese": "World",
+"lega": "UEFA Youth League",
+"gc": 0,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Derby",
+"fuori": "Bristol City",
+"paese": "England",
+"lega": "Championship",
+"gc": 3,
+"gf": 0,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Lincoln",
+"fuori": "Stoke City",
+"paese": "England",
+"lega": "Championship",
+"gc": 2,
+"gf": 0,
+"htc": 2,
+"htf": 0
+},
+{
+"casa": "Preston",
+"fuori": "Portsmouth",
+"paese": "England",
+"lega": "Championship",
+"gc": 0,
+"gf": 1,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Holywell",
+"fuori": "Llandudno",
+"paese": "Wales",
+"lega": "Premier League",
+"gc": 1,
+"gf": 1,
+"htc": 1,
+"htf": 1
+},
+{
+"casa": "Cumnock Juniors",
+"fuori": "Dalbeattie Star",
+"paese": "Scotland",
+"lega": "Football League - Lowland League",
+"gc": 1,
+"gf": 1,
+"htc": 0,
+"htf": 1
+},
+{
+"casa": " Johnstone Burgh",
+"fuori": "Cumbernauld Colts",
+"paese": "Scotland",
+"lega": "Football League - Lowland League",
+"gc": 2,
+"gf": 3,
+"htc": 1,
+"htf": 1
+},
+{
+"casa": "Largs Thistle",
+"fuori": "Clydebank",
+"paese": "Scotland",
+"lega": "Football League - Lowland League",
+"gc": 0,
+"gf": 2,
+"htc": 0,
+"htf": 1
+},
+{
+"casa": "Pollok",
+"fuori": "Gretna 2008",
+"paese": "Scotland",
+"lega": "Football League - Lowland League",
+"gc": 3,
+"gf": 3,
+"htc": 0,
+"htf": 1
+},
+{
+"casa": "Scunthorpe",
+"fuori": "AFC Fylde",
+"paese": "England",
+"lega": "National League",
+"gc": 4,
+"gf": 5,
+"htc": 1,
+"htf": 1
+},
+{
+"casa": "Barrow",
+"fuori": "Tamworth",
+"paese": "England",
+"lega": "National League",
+"gc": 3,
+"gf": 0,
+"htc": 2,
+"htf": 0
+},
+{
+"casa": "Gateshead",
+"fuori": "FC Halifax Town",
+"paese": "England",
+"lega": "National League",
+"gc": 1,
+"gf": 1,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Yeovil Town",
+"fuori": "Wealdstone",
+"paese": "England",
+"lega": "National League",
+"gc": 1,
+"gf": 1,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Domagnano",
+"fuori": "Tre Fiori",
+"paese": "San-Marino",
+"lega": "Coppa Titano",
+"gc": 2,
+"gf": 1,
+"htc": 2,
+"htf": 1
+},
+{
+"casa": "Cosmos",
+"fuori": "La Fiorita",
+"paese": "San-Marino",
+"lega": "Coppa Titano",
+"gc": 3,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Pennarossa",
+"fuori": "Tre Penne",
+"paese": "San-Marino",
+"lega": "Coppa Titano",
+"gc": 4,
+"gf": 1,
+"htc": 2,
+"htf": 0
+},
+{
+"casa": "Virtus",
+"fuori": "Folgore",
+"paese": "San-Marino",
+"lega": "Coppa Titano",
+"gc": 2,
+"gf": 1,
+"htc": 2,
+"htf": 0
+},
+{
+"casa": "Southampton",
+"fuori": "Burnley",
+"paese": "England",
+"lega": "Championship",
+"gc": 1,
+"gf": 1,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "FC Andorra",
+"fuori": "Mallorca",
+"paese": "Spain",
+"lega": "Segunda División",
+"gc": 1,
+"gf": 0,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Castellón",
+"fuori": "Eibar",
+"paese": "Spain",
+"lega": "Segunda División",
+"gc": 2,
+"gf": 0,
+"htc": 2,
+"htf": 0
+},
+{
+"casa": "Granada CF",
+"fuori": "Tenerife",
+"paese": "Spain",
+"lega": "Segunda División",
+"gc": 0,
+"gf": 2,
+"htc": 0,
+"htf": 1
+},
+{
+"casa": "Arsenal",
+"fuori": "Real Madrid",
+"paese": "World",
+"lega": "UEFA Champions League",
+"gc": 2,
+"gf": 4,
+"htc": 2,
+"htf": 4
+},
+{
+"casa": "Borussia Dortmund",
+"fuori": "Inter",
+"paese": "World",
+"lega": "UEFA Champions League",
+"gc": 2,
+"gf": 1,
+"htc": 0,
+"htf": 1
+},
+{
+"casa": "Lask Linz",
+"fuori": "Fenerbahçe",
+"paese": "World",
+"lega": "UEFA Champions League",
+"gc": 2,
+"gf": 2,
+"htc": 0,
+"htf": 1
+},
+{
+"casa": "Lens",
+"fuori": "Bodo/Glimt",
+"paese": "World",
+"lega": "UEFA Champions League",
+"gc": 4,
+"gf": 0,
+"htc": 2,
+"htf": 0
+},
+{
+"casa": "Liverpool",
+"fuori": "FC Porto",
+"paese": "World",
+"lega": "UEFA Champions League",
+"gc": 1,
+"gf": 2,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "PSV Eindhoven",
+"fuori": "Atletico Madrid",
+"paese": "World",
+"lega": "UEFA Champions League",
+"gc": 1,
+"gf": 1,
+"htc": 0,
+"htf": 1
+},
+{
+"casa": "VfB Stuttgart",
+"fuori": "Lille",
+"paese": "World",
+"lega": "UEFA Champions League",
+"gc": 0,
+"gf": 1,
+"htc": 0,
+"htf": 1
+},
+{
+"casa": "Mount Pleasant Academy",
+"fuori": "Portmore United",
+"paese": "Jamaica",
+"lega": "Premier League",
+"gc": 1,
+"gf": 2,
+"htc": 0,
+"htf": 1
+},
+{
+"casa": "Renaissance Berkane",
+"fuori": "FAR Rabat",
+"paese": "Morocco",
+"lega": "Botola Pro",
+"gc": 1,
+"gf": 0,
+"htc": 0,
+"htf": 0
 }
 ]
 }
