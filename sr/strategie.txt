@@ -1,0 +1,15 @@
+# Strategie lette da SR Partite: una per riga, "Nome | link".
+# Il nome finisce nella colonna I (Strategia) del Google Sheet.
+50Percent | https://www.soccer-rating.com/tips/50percent/7140/?all=1
+ClarencitoStrategy | https://www.soccer-rating.com/tips/Clarencito/7201/?all=1
+Ghiaccio Pareggi | https://www.soccer-rating.com/tips/Ghiaccio-Pareggi/12600/?all=1
+Koala | https://www.soccer-rating.com/tips/Koala/10973/?all=1
+Tre | https://www.soccer-rating.com/tips/Tre/12615/?all=1
+2020 | https://www.soccer-rating.com/tips/2020/15766/?all=1
+Vincente | https://www.soccer-rating.com/tips/Vincente/16319/?all=1
+CLR | https://www.soccer-rating.com/widget_bets.php?lid=256&hash=3cff35f306d174907a78b8adf7abec80&sid=3971&all=1
+Mat | https://www.soccer-rating.com/widget_bets.php?lid=393&hash=8d02d4613fe08c6a9cb551ec39959437&sid=1274&all=1
+World | https://www.soccer-rating.com/widget_bets.php?lid=1033&hash=489177ebf59d36cbe1367c3d5453aa15&sid=3389&all=1
+VIPTurkey | https://www.soccer-rating.com/widget_bets.php?lid=2393&hash=20361c3928b2ff4b109551653c058447&sid=5426&all=1
+Baba Altay | https://www.soccer-rating.com/widget_bets.php?lid=819&hash=e826ec16c26d2e85a795478fb6dd2fe6&sid=2941&all=1
+Toky2 | https://www.soccer-rating.com/tips/Toky-2/1668/?all=1
