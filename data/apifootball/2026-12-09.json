@@ -1,5 +1,5 @@
 {
-"scaricato": "2026-12-10T07:39:55",
+"scaricato": "2026-12-10T21:05:17",
 "partite": [
 {
 "casa": "Universitario",
@@ -552,16 +552,6 @@
 "htf": 0
 },
 {
-"casa": "FC Renaissance",
-"fuori": "Novakin",
-"paese": "Congo-DR",
-"lega": "Ligue 1",
-"gc": 0,
-"gf": 1,
-"htc": 0,
-"htf": 0
-},
-{
 "casa": "Crvena Zvezda U18",
 "fuori": "Salzburg U19",
 "paese": "World",
@@ -979,16 +969,6 @@
 "gc": 0,
 "gf": 1,
 "htc": 0,
-"htf": 1
-},
-{
-"casa": "JSK",
-"fuori": "New Jack",
-"paese": "Congo-DR",
-"lega": "Ligue 1",
-"gc": 4,
-"gf": 1,
-"htc": 1,
 "htf": 1
 },
 {
