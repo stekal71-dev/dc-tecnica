@@ -598,7 +598,7 @@ def scrivi_pagina(cartella, st, stake, nomi=()):
         br = h.get("br") or {}
         partite.append({"d": h["day"], "o": c[9], "lg": c[1], "h": c[2], "a": c[3], "sr": h.get("sr"), "p": c[7],
                         "s": c[8], "q": [trunc2(x) for x in br["odds"]] if br.get("odds") else None,
-                        "bk": c[14], "gh": c[11], "ga": c[12], "x": ok, "m": motivo, "e": h.get("error", "")})
+                        "bk": c[14], "gh": c[11], "ga": c[12], "st": c[13], "pp": c[15], "px": c[17], "x": ok, "m": motivo, "e": h.get("error", "")})
     partite.sort(key=lambda r: (r["d"], r["o"] or "99:99", r["h"].lower(), r["s"]))
     segnali = sorted(st.get("segnali", {}).values(), key=lambda r: (r["day"], r["ora"] or "99:99", r["home"].lower()))
     dati = {"aggiornato": now().strftime("%d/%m/%Y %H:%M"), "oggi": today,
