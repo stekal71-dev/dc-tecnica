@@ -32,14 +32,29 @@
 "strategy": "50Percent"
 },
 "50Percent|2026-12-10|olympique marseille|celta vigo": {
+"apifTriedAt": 1796943720627,
 "away": "Celta de Vigo",
+"br": {
+"book": "Bet365",
+"name": "Marseille - Celta Vigo",
+"odds": [
+2.3,
+3.5,
+2.9
+],
+"start": 1796924700000
+},
 "day": "2026-12-10",
-"error": "non trovata",
 "firstSeen": 1796942317331,
 "hk": "50Percent|2026-12-10|olympique marseille|celta vigo",
 "home": "Olympique Marseille",
 "league": "ELCUP",
 "pick": "1",
+"res": {
+"a": 1,
+"h": 1,
+"src": "API-Football"
+},
 "sr": [
 2.2,
 3.7,
@@ -120,7 +135,7 @@
 },
 "sent": {
 "50Percent|2026-12-10|anderlecht|hoffenheim": "[\"10/12/2026\", \"ELCUP\", \"RSC Anderlecht\", \"1899 Hoffenheim\", 2.6, 3.8, 2.5, \"2\", \"50Percent\", \"18:45\", 2.55, 1, 4, 250.0, \"Bet365\", 387.5, 3.75, -250.0]",
-"50Percent|2026-12-10|olympique marseille|celta vigo": "[\"10/12/2026\", \"ELCUP\", \"Olympique Marseille\", \"Celta de Vigo\", 2.2, 3.7, 3.1, \"1\", \"50Percent\", \"\", null, null, null, 250.0, \"\", null, null, null]",
+"50Percent|2026-12-10|olympique marseille|celta vigo": "[\"10/12/2026\", \"ELCUP\", \"Olympique Marseille\", \"Celta de Vigo\", 2.2, 3.7, 3.1, \"1\", \"50Percent\", \"18:45\", 2.3, 1, 1, 250.0, \"Bet365\", -250.0, 3.5, 625.0]",
 "ClarencitoStrategy|2026-12-10|hajduk split|nordsjalland": "[\"10/12/2026\", \"ECLCU\", \"HNK Hajduk Split\", \"FC Nordsjälland\", 2.35, 3.4, 2.9, \"2\", \"ClarencitoStrategy\", \"\", null, null, null, 250.0, \"\", null, null, null]",
 "VIPTurkey|2026-12-11|antalyaspor|manisa bbsk": "[\"11/12/2026\", \"TU2\", \"Antalyaspor\", \"Manisa BBSK\", 1.78, 3.6, 4.0, \"2\", \"VIPTurkey\", \"18:00\", 3.8, null, null, 250.0, \"Betrebels\", null, 3.4, null]",
 "VIPTurkey|2026-12-11|crotone|scafatese": "[\"11/12/2026\", \"IT3C\", \"FC Crotone\", \"Scafatese Calcio 1922\", 2.15, 3.2, 2.9, \"1\", \"VIPTurkey\", \"20:30\", 2.16, null, null, 250.0, \"Betrebels\", null, 3.25, null]"
