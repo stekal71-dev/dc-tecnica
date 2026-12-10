@@ -1,0 +1,57 @@
+name: SR Partite
+
+on:
+  schedule:
+    # Ogni 2 ore, giorno e notte (orari in UTC). GitHub a volte parte con qualche minuto di ritardo.
+    - cron: "17 */2 * * *"
+  workflow_dispatch: {}  # pulsante "Run workflow" per un giro a mano
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sr-partite
+  cancel-in-progress: false
+
+jobs:
+  aggiorna:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      TZ: Europe/Rome
+      SR_GSHEET_URL: ${{ secrets.SR_GSHEET_URL }}        # indirizzo della web app del Google Sheet (.../exec)
+      API_FOOTBALL_KEY: ${{ secrets.API_FOOTBALL_KEY }}  # la stessa chiave della DC Tecnica
+      SR_API_MAX: "2"                                     # chiamate API-Football per giro: poche, la chiave e' condivisa
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Installa le librerie
+        run: pip install requests
+
+      - name: Partite delle strategie, quote BetRebels e invio al Google Sheet
+        run: python sr_partite.py --strategie sr/strategie.txt --stato sr/stato.json
+
+      - name: Salva la memoria delle partite nel repository
+        if: always()
+        run: |
+          git config user.name "SR Partite"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add sr
+          if git diff --cached --quiet; then
+            echo "Nessun cambiamento"
+            exit 0
+          fi
+          git commit -m "SR Partite $(date '+%d/%m/%Y %H:%M')"
+          for i in 1 2 3; do
+            git pull --rebase -X theirs origin main && git push origin HEAD:main && exit 0
+            echo "Salvataggio non riuscito, riprovo..."
+            sleep 10
+          done
+          exit 1
