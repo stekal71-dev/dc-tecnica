@@ -7,7 +7,8 @@ A ogni giro:
      e i risultati dallo storico "Last 250 Matches";
   2. cerca le quote 1X2 su BetRebels (finche' la partita non e' iniziata);
   3. per le partite che BetRebels non ha, prova API-Football (poche chiamate, la chiave e' condivisa con la DC Tecnica);
-  4. manda al Google Sheet (stessa web app di Tampermonkey) le righe nuove o cambiate.
+  4. manda al Google Sheet (stessa web app di Tampermonkey) le righe nuove o cambiate;
+  5. con --web docs/sr scrive la pagina web (modello sr_pagina.html) con le partite e i segnali X.
 
 Le righe hanno lo stesso formato e lo stesso codice (colonna S) di Tampermonkey:
 la stessa partita non viene mai duplicata nel foglio.
@@ -535,6 +536,84 @@ def to_row(h, stake):
 
 
 # ---------------------------------------------------------------------------
+# Regola X (la stessa del foglio "Monitor X")
+# ---------------------------------------------------------------------------
+Q1_MIN, Q1_MAX, QX_MAX = 2.20, 4.00, 2.90
+
+
+def fmt2(x):
+    return f"{x:.2f}".replace(".", ",")
+
+
+def regola_x(cells):
+    """Restituisce (segnale, motivo): stessa logica di valuta_ e motivo_ in MonitorX.gs."""
+    pick, q1, qx = cells[7], cells[10], cells[16]
+    if pick != "1":
+        return False, f"no: consigliato {pick or '?'}"
+    if q1 is None:
+        return False, "no: manca quota 1"
+    if q1 < Q1_MIN or q1 > Q1_MAX:
+        return False, f"no: quota 1 {fmt2(q1)} fuori da {fmt2(Q1_MIN)}–{fmt2(Q1_MAX)}"
+    if qx is None or qx <= 1:
+        return False, "no: manca quota X"
+    if qx > QX_MAX:
+        return False, f"no: quota X {fmt2(qx)} sopra {fmt2(QX_MAX)}"
+    return True, ""
+
+
+# Segnali registrati prima che esistesse la pagina (dal foglio Monitor X)
+SEGNALI_INIZIALI = {
+    "ClarencitoStrategy|2026-11-17|ethiopia|mozambique": {
+        "day": "2026-11-17", "ora": "", "league": "", "home": "Ethiopia", "away": "Mozambique",
+        "strategy": "ClarencitoStrategy", "q1": 2.75, "qx": 2.90, "h": 0, "a": 1},
+}
+
+
+def aggiorna_segnali(st, hist, stake):
+    """I segnali X restano in memoria per sempre (le altre partite solo 45 giorni)."""
+    seg = st.setdefault("segnali", {})
+    for k, v in SEGNALI_INIZIALI.items():
+        seg.setdefault(k, dict(v))
+    for h in hist.values():
+        cells = to_row(h, stake)
+        ok, _ = regola_x(cells)
+        old = seg.get(h["hk"])
+        if not ok:
+            # se le quote sono cambiate prima del via e non e' piu' un segnale, lo tolgo
+            if old and h["day"] >= iso_day(now()) and old.get("h") is None:
+                seg.pop(h["hk"], None)
+            continue
+        seg[h["hk"]] = {"day": h["day"], "ora": cells[9], "league": cells[1], "home": cells[2], "away": cells[3],
+                        "strategy": cells[8], "q1": cells[10], "qx": cells[16], "h": cells[11], "a": cells[12]}
+    return seg
+
+
+def scrivi_pagina(cartella, st, stake):
+    """Scrive la pagina web: index.html (dal modello sr_pagina.html) e dati.js."""
+    today = iso_day(now())
+    partite = []
+    for h in st["hist"].values():
+        c = to_row(h, stake)
+        ok, motivo = regola_x(c)
+        br = h.get("br") or {}
+        partite.append({"d": h["day"], "o": c[9], "lg": c[1], "h": c[2], "a": c[3], "sr": h.get("sr"), "p": c[7],
+                        "s": c[8], "q": [trunc2(x) for x in br["odds"]] if br.get("odds") else None,
+                        "bk": c[14], "gh": c[11], "ga": c[12], "x": ok, "m": motivo, "e": h.get("error", "")})
+    partite.sort(key=lambda r: (r["d"], r["o"] or "99:99", r["h"].lower(), r["s"]))
+    segnali = sorted(st.get("segnali", {}).values(), key=lambda r: (r["day"], r["ora"] or "99:99", r["home"].lower()))
+    dati = {"aggiornato": now().strftime("%d/%m/%Y %H:%M"), "oggi": today,
+            "regola": {"q1min": Q1_MIN, "q1max": Q1_MAX, "qxmax": QX_MAX},
+            "partite": partite, "segnali": segnali}
+    os.makedirs(cartella, exist_ok=True)
+    with open(os.path.join(cartella, "dati.js"), "w", encoding="utf-8") as f:
+        f.write("window.DATI = " + json.dumps(dati, ensure_ascii=False, separators=(",", ":")) + ";\n")
+    modello = os.path.join(os.path.dirname(os.path.abspath(__file__)), "sr_pagina.html")
+    with open(modello, encoding="utf-8") as f, open(os.path.join(cartella, "index.html"), "w", encoding="utf-8") as g:
+        g.write(f.read())
+    print(f"Pagina web: {len(partite)} partite, {len(segnali)} segnali X")
+
+
+# ---------------------------------------------------------------------------
 # Giro completo
 # ---------------------------------------------------------------------------
 def load_state(path):
@@ -705,6 +784,7 @@ def run(args):
             out.append({"id": h["hk"], "day": h["day"], "cells": cells})
     out.sort(key=lambda r: (r["day"], r["cells"][9] or "99:99", r["cells"][2].lower()))
     url = os.environ.get("SR_GSHEET_URL", "").strip()
+    errore_foglio = False
     if args.prova:
         print(f"[prova] righe da inviare: {len(out)}")
         for r in out[:40]:
@@ -726,10 +806,19 @@ def run(args):
             print(f"Google Sheet: {j.get('added')} nuove, {j.get('updated')} aggiornate, {j.get('removed')} doppioni tolti")
         else:
             print(f"Google Sheet: errore - {j.get('error')}")
-            save_state(args.stato, st)
-            sys.exit(1)
+            errore_foglio = True
+
+    # 5) pagina web (anche se il Google Sheet non ha risposto)
+    aggiorna_segnali(st, hist, stake)
+    if args.web:
+        try:
+            scrivi_pagina(args.web, st, stake)
+        except Exception as e:  # noqa: BLE001
+            print(f"Pagina web: errore - {e}")
 
     save_state(args.stato, st)
+    if errore_foglio:
+        sys.exit(1)
     print(f"Fatto in {time.time() - t0:.0f} secondi. Partite in memoria: {len(hist)}")
 
 
@@ -738,4 +827,5 @@ if __name__ == "__main__":
     ap.add_argument("--strategie", default="sr/strategie.txt")
     ap.add_argument("--stato", default="sr/stato.json")
     ap.add_argument("--prova", action="store_true", help="non invia al Google Sheet, stampa le righe")
+    ap.add_argument("--web", default="", help="cartella della pagina web (es. docs/sr)")
     run(ap.parse_args())
