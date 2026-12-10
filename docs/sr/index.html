@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="it" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0a0f1e">
+<title>SR Partite</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script>try { if (localStorage.getItem("dc_tema") === '"light"') document.documentElement.setAttribute("data-theme", "light"); } catch (e) {}</script>
+<style>
+:root, :root[data-theme="dark"] {
+  --bg: #0a0f1e; --panel: #121a30; --panel2: #18223d; --head: #141e38; --line: #223053;
+  --text: #e9eefa; --muted: #8c99b8; --accent: #ff7a1a; --accent-soft: rgba(255, 122, 26, .12);
+  --blue: #3d8bff; --good: #3be08f; --good-soft: rgba(47, 227, 154, .12); --bad: #ff5f6d; --bad-soft: rgba(255, 95, 109, .12);
+  --xrow: rgba(255, 122, 26, .10); --toky: rgba(255, 122, 26, .20);
+  --shadow: 0 8px 28px rgba(0, 0, 0, .35);
+  --hdr: radial-gradient(1200px 300px at 85% -60%, rgba(255, 122, 26, .28), transparent 60%),
+         radial-gradient(900px 260px at 0% -40%, rgba(61, 139, 255, .30), transparent 60%),
+         linear-gradient(180deg, #0f1a38 0%, #0a0f1e 100%);
+}
+:root[data-theme="light"] {
+  --bg: #eef2f9; --panel: #ffffff; --panel2: #f5f7fc; --head: #f1f4fa; --line: #dde3ef;
+  --text: #121a2e; --muted: #5d6987; --accent: #e8650a; --accent-soft: rgba(232, 101, 10, .10);
+  --blue: #2463d6; --good: #0c8f57; --good-soft: rgba(12, 143, 87, .10); --bad: #d02f3f; --bad-soft: rgba(208, 47, 63, .08);
+  --xrow: rgba(232, 101, 10, .07); --toky: rgba(232, 101, 10, .16);
+  --shadow: 0 6px 20px rgba(20, 30, 60, .08);
+  --hdr: radial-gradient(1200px 300px at 85% -60%, rgba(255, 122, 26, .35), transparent 60%),
+         radial-gradient(900px 260px at 0% -40%, rgba(61, 139, 255, .45), transparent 60%),
+         linear-gradient(180deg, #0f1a38 0%, #17264d 100%);
+}
+* { box-sizing: border-box; }
+html { background: var(--bg); }
+body { margin: 0; background: var(--bg); color: var(--text); font: 14px/1.45 Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased; }
+td, th, .kpi b { font-variant-numeric: tabular-nums; }
+header { background: var(--hdr); color: #fff; position: sticky; top: 0; z-index: 20; border-bottom: 1px solid rgba(255,255,255,.08);
+  box-shadow: 0 6px 24px rgba(0,0,0,.25); }
+.top { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; max-width: 1400px; margin: 0 auto; padding: 12px 16px 0; }
+.logo { display: flex; align-items: center; gap: 10px; }
+.badge { width: 38px; height: 38px; border-radius: 10px; display: grid; place-items: center; font: 700 18px/1 "Barlow Condensed", sans-serif;
+  color: #1a0b00; background: linear-gradient(135deg, #ff7a1a, #ffb21a); box-shadow: 0 0 20px rgba(255,122,26,.45); }
+h1 { font: 700 26px/1 "Barlow Condensed", sans-serif; margin: 0; letter-spacing: .5px; text-transform: uppercase; }
+h1 span { color: #ff7a1a; }
+.upd { color: rgba(255,255,255,.7); font-size: 12px; }
+.tools { margin-left: auto; display: flex; gap: 8px; flex-wrap: wrap; }
+.tools a, .tema { color: #fff; text-decoration: none; font: 600 12px Inter, sans-serif; padding: 6px 10px; border-radius: 999px;
+  background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.14); cursor: pointer; }
+.tools a:hover, .tema:hover { background: rgba(255,255,255,.16); }
+nav { display: flex; gap: 6px; max-width: 1400px; margin: 0 auto; padding: 12px 16px; overflow-x: auto; scrollbar-width: none; }
+nav button { border: 1px solid rgba(255,255,255,.12); background: rgba(255,255,255,.06); color: rgba(255,255,255,.8);
+  font: 600 13px/1 Inter, sans-serif; padding: 10px 16px; border-radius: 999px; cursor: pointer; white-space: nowrap; }
+nav button.on { background: #ff7a1a; color: #1a0b00; border-color: #ff7a1a; box-shadow: 0 0 18px rgba(255,122,26,.45); }
+main { max-width: 1400px; margin: 0 auto; padding: 16px 16px 48px; }
+.filters { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 16px; padding: 12px; background: var(--panel);
+  border: 1px solid var(--line); border-radius: 14px; box-shadow: var(--shadow); align-items: flex-end; }
+.filters label { display: flex; flex-direction: column; font-size: 11px; color: var(--muted); gap: 4px; font-weight: 600;
+  text-transform: uppercase; letter-spacing: .4px; }
+.filters label.chk { flex-direction: row; align-items: center; gap: 6px; padding-bottom: 9px; }
+select { font: 500 14px Inter, sans-serif; color: var(--text); background: var(--panel2); border: 1px solid var(--line);
+  border-radius: 10px; padding: 8px 10px; }
+.card { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; margin-bottom: 16px; box-shadow: var(--shadow); overflow: hidden; }
+.card h2 { font: 700 18px/1.2 "Barlow Condensed", sans-serif; letter-spacing: .4px; text-transform: uppercase; margin: 0; padding: 14px 16px;
+  border-bottom: 1px solid var(--line); display: flex; align-items: center; gap: 8px; }
+.card h2::before { content: ""; width: 4px; height: 18px; border-radius: 2px; background: linear-gradient(var(--accent), var(--blue)); }
+.note { color: var(--muted); font-size: 12px; padding: 10px 16px; margin: 0; }
+.wrap { overflow: auto; }
+table { border-collapse: separate; border-spacing: 0; width: 100%; }
+th, td { padding: 9px 10px; border-bottom: 1px solid var(--line); text-align: center; white-space: nowrap; }
+th { background: var(--head); font-size: 11px; color: var(--muted); font-weight: 700; text-transform: uppercase; letter-spacing: .4px; }
+td.l, th.l { text-align: left; }
+td.match b { font-weight: 600; } td.match small, small.sub { color: var(--muted); display: block; font-size: 12px; }
+tr:last-child td { border-bottom: 0; }
+tr.x td { background: var(--xrow); }
+tr.toky td { background: var(--toky); }
+.muted { color: var(--muted); }
+.pill { display: inline-block; padding: 3px 9px; border-radius: 999px; font: 700 13px/1.2 "Barlow Condensed", sans-serif; letter-spacing: .5px; }
+.gioca { color: #1a0b00; background: var(--accent); }
+.no { color: var(--muted); font-size: 12px; white-space: normal; min-width: 150px; text-align: left; }
+.res-w { color: var(--good); font-weight: 700; } .res-l { color: var(--bad); font-weight: 700; }
+.pos { color: var(--good); font-weight: 600; } .neg { color: var(--bad); font-weight: 600; }
+.kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; padding: 14px 16px; }
+.kpi { background: var(--panel2); border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; }
+.kpi span { display: block; font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: .4px; font-weight: 600; }
+.kpi b { font: 700 24px/1.2 "Barlow Condensed", sans-serif; }
+.steps { padding: 4px 16px 14px; display: grid; gap: 10px; }
+.step { display: grid; grid-template-columns: 120px 1fr auto; gap: 10px; align-items: center; font-size: 13px; }
+.bar { height: 10px; background: var(--panel2); border: 1px solid var(--line); border-radius: 999px; overflow: hidden; }
+.bar i { display: block; height: 100%; background: linear-gradient(90deg, var(--blue), var(--accent)); }
+.empty { padding: 24px 16px; text-align: center; color: var(--muted); }
+@media (max-width: 640px) { .step { grid-template-columns: 1fr; gap: 4px; } h1 { font-size: 22px; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="top">
+    <div class="logo"><div class="badge">SR</div><div><h1>SR <span>Partite</span></h1><div class="upd" id="upd"></div></div></div>
+    <div class="tools"><a href="../">DC Tecnica</a><button class="tema" id="tema" type="button">Tema</button></div>
+  </div>
+  <nav><button class="on" data-tab="partite" type="button">Partite</button><button data-tab="segnali" type="button">Segnali X</button></nav>
+</header>
+<main>
+  <section id="tab-partite">
+    <div class="filters">
+      <label>Giorno <select id="f-giorno"></select></label>
+      <label>Strategia <select id="f-strat"></select></label>
+      <label class="chk"><input type="checkbox" id="f-x"> solo GIOCA X</label>
+    </div>
+    <div class="card"><h2 id="t-partite">Partite</h2><div class="wrap"><table id="tb-partite"></table></div>
+      <p class="note" id="n-regola"></p></div>
+  </section>
+  <section id="tab-segnali" hidden>
+    <div class="card"><h2>Toky2: controlli</h2><div class="kpis" id="k-toky"></div><div class="steps" id="s-toky"></div>
+      <p class="note">Monitoraggio su carta. A 80 giocate X di Toky2 si ferma se il ROI e' sotto −15%; a 160 se e' sotto −5%; a 250 si decide.</p></div>
+    <div class="card"><h2>Riepilogo per strategia</h2><div class="wrap"><table id="tb-riep"></table></div>
+      <p class="note">Profitto in unita': puntata 1 sulla X, quota X di BetRebels (o del bookmaker trovato).</p></div>
+    <div class="card"><h2>Tutti i segnali X</h2><div class="wrap"><table id="tb-segnali"></table></div></div>
+  </section>
+</main>
+<script src="dati.js"></script>
+<script>
+(function () {
+  var D = window.DATI || { partite: [], segnali: [], regola: {} };
+  var $ = function (id) { return document.getElementById(id); };
+  var esc = function (s) { return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); };
+  var f2 = function (x) { return x == null ? "" : Number(x).toFixed(2).replace(".", ","); };
+  var giorno = function (iso) { var p = iso.split("-"); return p[2] + "/" + p[1] + "/" + p[0]; };
+  var nomeGiorno = function (iso) {
+    var g = ["dom", "lun", "mar", "mer", "gio", "ven", "sab"][new Date(iso + "T12:00:00").getDay()];
+    var dd = Math.round((new Date(iso + "T12:00:00") - new Date(D.oggi + "T12:00:00")) / 864e5);
+    var rel = dd === 0 ? "Oggi" : dd === 1 ? "Domani" : dd === -1 ? "Ieri" : "";
+    return (rel ? rel + " · " : "") + g + " " + giorno(iso);
+  };
+  var leggi = function (k, d) { try { var v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } };
+  var salva = function (k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} };
+
+  $("upd").textContent = "Aggiornato " + (D.aggiornato || "-");
+  var R = D.regola || {};
+  $("n-regola").textContent = "Regola X: consigliato 1, quota 1 da " + f2(R.q1min) + " a " + f2(R.q1max) +
+    ", quota X fino a " + f2(R.qxmax) + ". Toky2 in arancione pieno, le altre strategie in arancione chiaro.";
+
+  // tema
+  $("tema").onclick = function () {
+    var light = document.documentElement.getAttribute("data-theme") !== "light";
+    document.documentElement.setAttribute("data-theme", light ? "light" : "dark");
+    salva("dc_tema", light ? "light" : "dark");
+  };
+
+  // schede
+  var tabs = document.querySelectorAll("nav button");
+  function apri(t) {
+    tabs.forEach(function (b) { b.classList.toggle("on", b.dataset.tab === t); });
+    $("tab-partite").hidden = t !== "partite"; $("tab-segnali").hidden = t !== "segnali";
+    salva("sr_tab", t);
+  }
+  tabs.forEach(function (b) { b.onclick = function () { apri(b.dataset.tab); }; });
+  apri(leggi("sr_tab", "partite") === "segnali" ? "segnali" : "partite");
+
+  // filtri
+  var giorni = Array.from(new Set(D.partite.map(function (p) { return p.d; }))).sort().reverse();
+  if (giorni.indexOf(D.oggi) < 0) giorni.push(D.oggi), giorni.sort().reverse();
+  $("f-giorno").innerHTML = '<option value="prossimi">Oggi e prossimi</option>' + giorni.map(function (g) {
+    return '<option value="' + g + '">' + esc(nomeGiorno(g)) + "</option>"; }).join("");
+  var strat = Array.from(new Set(D.partite.map(function (p) { return p.s; }))).sort(function (a, b) { return a.localeCompare(b); });
+  $("f-strat").innerHTML = '<option value="">Tutte</option>' + strat.map(function (s) { return "<option>" + esc(s) + "</option>"; }).join("");
+
+  function esito(gh, ga) { return gh == null || ga == null ? "" : gh > ga ? "1" : gh < ga ? "2" : "X"; }
+
+  function disegnaPartite() {
+    var g = $("f-giorno").value, s = $("f-strat").value, sx = $("f-x").checked;
+    var lst = D.partite.filter(function (p) {
+      return (g === "prossimi" ? p.d >= D.oggi : p.d === g) && (!s || p.s === s) && (!sx || p.x);
+    });
+    $("t-partite").textContent = (g === "prossimi" ? "Oggi e prossimi giorni" : nomeGiorno(g)) + " · " + lst.length + " partite";
+    if (!lst.length) { $("tb-partite").innerHTML = '<tbody><tr><td class="empty">Nessuna partita</td></tr></tbody>'; return; }
+    var h = "<thead><tr><th>Data</th><th>Ora</th><th class='l'>Partita</th><th>Strategia</th><th>Cons.</th>" +
+      "<th>1</th><th>X</th><th>2</th><th>Ris.</th><th class='l'>Regola X</th></tr></thead><tbody>";
+    lst.forEach(function (p) {
+      var cls = p.x ? (p.s === "Toky2" ? "toky" : "x") : "";
+      var q = p.q || [null, null, null];
+      var e = esito(p.gh, p.ga);
+      var ris = e ? '<span class="' + (p.x ? (e === "X" ? "res-w" : "res-l") : "") + '">' + p.gh + "-" + p.ga + "</span>" : "";
+      var regola = p.x ? '<span class="pill gioca">GIOCA X' + (p.s === "Toky2" ? " (Toky2)" : "") + "</span>"
+        : '<span class="no">' + esc(p.m) + (p.e && !p.q ? " · " + esc(p.e) : "") + "</span>";
+      h += '<tr class="' + cls + '"><td>' + giorno(p.d).slice(0, 5) + "</td><td>" + esc(p.o || "") + "</td>" +
+        '<td class="l match"><b>' + esc(p.h) + " – " + esc(p.a) + "</b><small>" + esc(p.lg) + (p.bk ? " · " + esc(p.bk) : "") + "</small></td>" +
+        "<td>" + esc(p.s) + "</td><td><b>" + esc(p.p) + "</b></td>" +
+        "<td>" + f2(q[0]) + "</td><td>" + f2(q[1]) + "</td><td>" + f2(q[2]) + "</td><td>" + ris + "</td>" +
+        '<td class="l">' + regola + "</td></tr>";
+    });
+    $("tb-partite").innerHTML = h + "</tbody>";
+  }
+  ["f-giorno", "f-strat", "f-x"].forEach(function (id) { $(id).onchange = disegnaPartite; });
+  disegnaPartite();
+
+  // segnali X
+  function conti(lst) {
+    var c = { n: lst.length, fatte: 0, par: 0, prof: 0 };
+    lst.forEach(function (x) {
+      if (x.h == null || x.a == null) return;
+      c.fatte++;
+      if (x.h === x.a) { c.par++; c.prof += x.qx - 1; } else c.prof -= 1;
+    });
+    c.roi = c.fatte ? c.prof / c.fatte * 100 : null;
+    return c;
+  }
+  var pct = function (x) { return x == null ? "" : (x > 0 ? "+" : "") + x.toFixed(1).replace(".", ",") + "%"; };
+  var sgn = function (x) { return x > 0 ? "pos" : x < 0 ? "neg" : ""; };
+  var S = D.segnali || [];
+
+  var toky = conti(S.filter(function (x) { return x.strategy === "Toky2"; }));
+  $("k-toky").innerHTML = [["Segnali", toky.n], ["Concluse", toky.fatte], ["Pareggi", toky.par],
+    ["Profitto (unita')", (toky.prof > 0 ? "+" : "") + toky.prof.toFixed(2).replace(".", ",")], ["ROI", toky.roi == null ? "–" : pct(toky.roi)]]
+    .map(function (k) { return '<div class="kpi"><span>' + k[0] + "</span><b>" + k[1] + "</b></div>"; }).join("");
+  $("s-toky").innerHTML = [[80, -15], [160, -5], [250, null]].map(function (c) {
+    var w = Math.min(100, toky.fatte / c[0] * 100);
+    var esito = toky.fatte < c[0] ? toky.fatte + " / " + c[0] :
+      c[1] == null ? "decisione finale" : (toky.roi < c[1] ? "STOP: ROI sotto " + c[1] + "%" : "superato");
+    return '<div class="step"><span>Controllo a ' + c[0] + '</span><div class="bar"><i style="width:' + w + '%"></i></div><b>' + esito + "</b></div>";
+  }).join("");
+
+  var gruppi = {};
+  S.forEach(function (x) { (gruppi[x.strategy] = gruppi[x.strategy] || []).push(x); });
+  var distinte = {};
+  S.forEach(function (x) { distinte[x.day + "|" + x.home + "|" + x.away] = x; });
+  var righe = Object.keys(gruppi).sort().map(function (k) { return [k, conti(gruppi[k])]; });
+  righe.push(["Partite distinte", conti(Object.keys(distinte).map(function (k) { return distinte[k]; }))]);
+  $("tb-riep").innerHTML = "<thead><tr><th class='l'>Strategia</th><th>Segnali</th><th>Concluse</th><th>Pareggi</th><th>% pareggi</th><th>Profitto</th><th>ROI</th></tr></thead><tbody>" +
+    righe.map(function (r) {
+      var c = r[1];
+      return '<tr class="' + (r[0] === "Toky2" ? "toky" : "") + '"><td class="l"><b>' + esc(r[0]) + "</b></td><td>" + c.n + "</td><td>" + c.fatte +
+        "</td><td>" + c.par + "</td><td>" + (c.fatte ? (c.par / c.fatte * 100).toFixed(0) + "%" : "") +
+        '</td><td class="' + sgn(c.prof) + '">' + (c.fatte ? (c.prof > 0 ? "+" : "") + c.prof.toFixed(2).replace(".", ",") : "") +
+        '</td><td class="' + sgn(c.roi) + '">' + pct(c.roi) + "</td></tr>";
+    }).join("") + "</tbody>";
+
+  var lista = S.slice().reverse();
+  $("tb-segnali").innerHTML = !lista.length ? '<tbody><tr><td class="empty">Ancora nessun segnale</td></tr></tbody>' :
+    "<thead><tr><th>Data</th><th>Ora</th><th class='l'>Partita</th><th>Strategia</th><th>Quota 1</th><th>Quota X</th><th>Ris.</th><th>Profitto</th></tr></thead><tbody>" +
+    lista.map(function (x) {
+      var fatto = x.h != null && x.a != null, par = fatto && x.h === x.a;
+      var pr = fatto ? (par ? x.qx - 1 : -1) : null;
+      return '<tr class="' + (x.strategy === "Toky2" ? "toky" : "") + '"><td>' + giorno(x.day) + "</td><td>" + esc(x.ora || "") +
+        '</td><td class="l match"><b>' + esc(x.home) + " – " + esc(x.away) + "</b><small>" + esc(x.league || "") + "</small></td><td>" + esc(x.strategy) +
+        "</td><td>" + f2(x.q1) + "</td><td>" + f2(x.qx) + '</td><td class="' + (fatto ? (par ? "res-w" : "res-l") : "muted") + '">' +
+        (fatto ? x.h + "-" + x.a : "da giocare") + '</td><td class="' + (pr == null ? "" : sgn(pr)) + '">' +
+        (pr == null ? "" : (pr > 0 ? "+" : "") + pr.toFixed(2).replace(".", ",")) + "</td></tr>";
+    }).join("") + "</tbody>";
+})();
+</script>
+</body>
+</html>

@@ -148,6 +148,20 @@
 "strategy": "VIPTurkey"
 }
 },
+"segnali": {
+"ClarencitoStrategy|2026-11-17|ethiopia|mozambique": {
+"a": 1,
+"away": "Mozambique",
+"day": "2026-11-17",
+"h": 0,
+"home": "Ethiopia",
+"league": "",
+"ora": "",
+"q1": 2.75,
+"qx": 2.9,
+"strategy": "ClarencitoStrategy"
+}
+},
 "sent": {
 "50Percent|2026-12-10|anderlecht|hoffenheim": "[\"10/12/2026\", \"ELCUP\", \"RSC Anderlecht\", \"1899 Hoffenheim\", 2.6, 3.8, 2.5, \"2\", \"50Percent\", \"18:45\", 2.55, 1, 4, 250.0, \"Bet365\", 387.5, 3.75, -250.0]",
 "50Percent|2026-12-10|olympique marseille|celta vigo": "[\"10/12/2026\", \"ELCUP\", \"Olympique Marseille\", \"Celta de Vigo\", 2.2, 3.7, 3.1, \"1\", \"50Percent\", \"18:45\", 2.3, 1, 1, 250.0, \"Bet365\", -250.0, 3.5, 625.0]",
