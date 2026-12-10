@@ -162,7 +162,7 @@ tr.toky td { background: var(--toky); }
   if (giorni.indexOf(D.oggi) < 0) giorni.push(D.oggi), giorni.sort().reverse();
   $("f-giorno").innerHTML = '<option value="prossimi">Oggi e prossimi</option>' + giorni.map(function (g) {
     return '<option value="' + g + '">' + esc(nomeGiorno(g)) + "</option>"; }).join("");
-  var strat = Array.from(new Set(D.partite.map(function (p) { return p.s; }))).sort(function (a, b) { return a.localeCompare(b); });
+  var strat = Array.from(new Set((D.strategie || []).concat(D.partite.map(function (p) { return p.s; }))));
   $("f-strat").innerHTML = '<option value="">Tutte</option>' + strat.map(function (s) { return "<option>" + esc(s) + "</option>"; }).join("");
 
   function esito(gh, ga) { return gh == null || ga == null ? "" : gh > ga ? "1" : gh < ga ? "2" : "X"; }

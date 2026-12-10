@@ -588,7 +588,7 @@ def aggiorna_segnali(st, hist, stake):
     return seg
 
 
-def scrivi_pagina(cartella, st, stake):
+def scrivi_pagina(cartella, st, stake, nomi=()):
     """Scrive la pagina web: index.html (dal modello sr_pagina.html) e dati.js."""
     today = iso_day(now())
     partite = []
@@ -602,7 +602,7 @@ def scrivi_pagina(cartella, st, stake):
     partite.sort(key=lambda r: (r["d"], r["o"] or "99:99", r["h"].lower(), r["s"]))
     segnali = sorted(st.get("segnali", {}).values(), key=lambda r: (r["day"], r["ora"] or "99:99", r["home"].lower()))
     dati = {"aggiornato": now().strftime("%d/%m/%Y %H:%M"), "oggi": today,
-            "regola": {"q1min": Q1_MIN, "q1max": Q1_MAX, "qxmax": QX_MAX},
+            "regola": {"q1min": Q1_MIN, "q1max": Q1_MAX, "qxmax": QX_MAX}, "strategie": list(nomi),
             "partite": partite, "segnali": segnali}
     os.makedirs(cartella, exist_ok=True)
     with open(os.path.join(cartella, "dati.js"), "w", encoding="utf-8") as f:
@@ -649,8 +649,10 @@ def run(args):
     t0 = time.time()
 
     # 1) strategie
-    all_picks, results = [], []
+    all_picks, results, nomi = [], [], []
     for s in load_strategies(args.strategie):
+        if s["name"]:
+            nomi.append(s["name"].replace("%", "Percent"))
         try:
             page = get(s["url"], timeout=60).text
         except Exception as e:  # noqa: BLE001
@@ -812,7 +814,7 @@ def run(args):
     aggiorna_segnali(st, hist, stake)
     if args.web:
         try:
-            scrivi_pagina(args.web, st, stake)
+            scrivi_pagina(args.web, st, stake, nomi)
         except Exception as e:  # noqa: BLE001
             print(f"Pagina web: errore - {e}")
 
