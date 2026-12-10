@@ -1,9 +1,7 @@
 name: SR Partite
 
 on:
-  schedule:
-    # Ogni 2 ore, giorno e notte (orari in UTC). GitHub a volte parte con qualche minuto di ritardo.
-    - cron: "17 */2 * * *"
+  # Lo avvia cron-job.org ogni 2 ore (task "SR Partite"); il pulsante serve per un giro a mano.
   workflow_dispatch: {}  # pulsante "Run workflow" per un giro a mano
 
 permissions:
