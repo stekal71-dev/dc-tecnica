@@ -63,14 +63,29 @@
 "strategy": "50Percent"
 },
 "ClarencitoStrategy|2026-12-10|hajduk split|nordsjalland": {
+"apifTriedAt": 1796944706499,
 "away": "FC Nordsjälland",
+"br": {
+"book": "Bet365",
+"name": "HNK Hajduk Split - FC Nordsjaelland",
+"odds": [
+2.55,
+3.3,
+2.7
+],
+"start": 1796932800000
+},
 "day": "2026-12-10",
-"error": "non trovata",
 "firstSeen": 1796942317331,
 "hk": "ClarencitoStrategy|2026-12-10|hajduk split|nordsjalland",
 "home": "HNK Hajduk Split",
 "league": "ECLCU",
 "pick": "2",
+"res": {
+"a": 4,
+"h": 0,
+"src": "API-Football"
+},
 "sr": [
 2.35,
 3.4,
@@ -136,7 +151,7 @@
 "sent": {
 "50Percent|2026-12-10|anderlecht|hoffenheim": "[\"10/12/2026\", \"ELCUP\", \"RSC Anderlecht\", \"1899 Hoffenheim\", 2.6, 3.8, 2.5, \"2\", \"50Percent\", \"18:45\", 2.55, 1, 4, 250.0, \"Bet365\", 387.5, 3.75, -250.0]",
 "50Percent|2026-12-10|olympique marseille|celta vigo": "[\"10/12/2026\", \"ELCUP\", \"Olympique Marseille\", \"Celta de Vigo\", 2.2, 3.7, 3.1, \"1\", \"50Percent\", \"18:45\", 2.3, 1, 1, 250.0, \"Bet365\", -250.0, 3.5, 625.0]",
-"ClarencitoStrategy|2026-12-10|hajduk split|nordsjalland": "[\"10/12/2026\", \"ECLCU\", \"HNK Hajduk Split\", \"FC Nordsjälland\", 2.35, 3.4, 2.9, \"2\", \"ClarencitoStrategy\", \"\", null, null, null, 250.0, \"\", null, null, null]",
+"ClarencitoStrategy|2026-12-10|hajduk split|nordsjalland": "[\"10/12/2026\", \"ECLCU\", \"HNK Hajduk Split\", \"FC Nordsjälland\", 2.35, 3.4, 2.9, \"2\", \"ClarencitoStrategy\", \"21:00\", 2.7, 0, 4, 250.0, \"Bet365\", 425.0, 3.3, -250.0]",
 "VIPTurkey|2026-12-11|antalyaspor|manisa bbsk": "[\"11/12/2026\", \"TU2\", \"Antalyaspor\", \"Manisa BBSK\", 1.78, 3.6, 4.0, \"2\", \"VIPTurkey\", \"18:00\", 3.8, null, null, 250.0, \"Betrebels\", null, 3.4, null]",
 "VIPTurkey|2026-12-11|crotone|scafatese": "[\"11/12/2026\", \"IT3C\", \"FC Crotone\", \"Scafatese Calcio 1922\", 2.15, 3.2, 2.9, \"1\", \"VIPTurkey\", \"20:30\", 2.16, null, null, 250.0, \"Betrebels\", null, 3.25, null]"
 }
