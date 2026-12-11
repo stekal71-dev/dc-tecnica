@@ -588,17 +588,22 @@ def aggiorna_segnali(st, hist, stake):
     return seg
 
 
+def riga_pagina(h, stake):
+    """Una partita come la mostra la pagina web (stesse colonne del foglio)."""
+    c = to_row(h, stake)
+    ok, motivo = regola_x(c)
+    return {"d": h["day"], "o": c[9], "lg": c[1], "h": c[2], "a": c[3], "sr": h.get("sr"), "p": c[7], "s": c[8],
+            "bk": c[14], "gh": c[11], "ga": c[12], "st": c[13], "k": c[10], "qx": c[16], "pp": c[15], "px": c[17],
+            "x": ok, "m": motivo, "e": h.get("error", "")}
+
+
 def scrivi_pagina(cartella, st, stake, nomi=()):
     """Scrive la pagina web: index.html (dal modello sr_pagina.html) e dati.js."""
     today = iso_day(now())
-    partite = []
-    for h in st["hist"].values():
-        c = to_row(h, stake)
-        ok, motivo = regola_x(c)
-        br = h.get("br") or {}
-        partite.append({"d": h["day"], "o": c[9], "lg": c[1], "h": c[2], "a": c[3], "sr": h.get("sr"), "p": c[7],
-                        "s": c[8], "q": [trunc2(x) for x in br["odds"]] if br.get("odds") else None,
-                        "bk": c[14], "gh": c[11], "ga": c[12], "st": c[13], "k": c[10], "qx": c[16], "pp": c[15], "px": c[17], "x": ok, "m": motivo, "e": h.get("error", "")})
+    righe = dict(st.get("archivio", {}))
+    for k, h in st["hist"].items():
+        righe[k] = riga_pagina(h, stake)
+    partite = list(righe.values())
     partite.sort(key=lambda r: (r["d"], r["o"] or "99:99", r["h"].lower(), r["s"]))
     segnali = sorted(st.get("segnali", {}).values(), key=lambda r: (r["day"], r["ora"] or "99:99", r["home"].lower()))
     dati = {"aggiornato": now().strftime("%d/%m/%Y %H:%M"), "oggi": today,
@@ -629,6 +634,11 @@ def load_state(path):
 
 def save_state(path, st):
     limit = iso_day(now() - dt.timedelta(days=KEEP_DAYS))
+    # le partite vecchie escono dalla memoria di lavoro ma restano nella pagina web (archivio)
+    arch = st.setdefault("archivio", {})
+    for k, h in st["hist"].items():
+        if h["day"] < limit:
+            arch[k] = riga_pagina(h, float(os.environ.get("SR_STAKE", "250")))
     st["hist"] = {k: h for k, h in st["hist"].items() if h["day"] >= limit}
     st["sent"] = {k: v for k, v in st["sent"].items() if k in st["hist"]}
     os.makedirs(os.path.dirname(path) or ".", exist_ok=True)
