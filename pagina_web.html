@@ -4,27 +4,29 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#0a0f1e">
-<title>SR Partite</title>
+<title>DC Tecnica</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <script>try { if (localStorage.getItem("dc_tema") === '"light"') document.documentElement.setAttribute("data-theme", "light"); } catch (e) {}</script>
 <style>
 :root, :root[data-theme="dark"] {
-  --bg: #0a0f1e; --panel: #121a30; --panel2: #18223d; --head: #141e38; --line: #223053;
-  --text: #e9eefa; --muted: #8c99b8; --accent: #ff7a1a; --accent-soft: rgba(255, 122, 26, .12);
+  --bg: #0a0f1e; --bg2: #0f1730; --panel: #121a30; --panel2: #18223d; --head: #141e38; --line: #223053;
+  --text: #e9eefa; --muted: #8c99b8; --accent: #ff7a1a; --accent-ink: #1a0b00; --accent-soft: rgba(255, 122, 26, .12);
   --blue: #3d8bff; --good: #3be08f; --good-soft: rgba(47, 227, 154, .12); --bad: #ff5f6d; --bad-soft: rgba(255, 95, 109, .12);
-  --xrow: rgba(255, 122, 26, .10); --toky: rgba(255, 122, 26, .20);
+  --nb: #6d7894; --c1x: #4fa8ff; --c12: #b48cff; --cx2: #2fd3c0; --odd: #1b2747; --odd-hl: #2e2a3f;
+  --glow: 0 0 0 1px rgba(255, 122, 26, .35), 0 6px 24px rgba(255, 122, 26, .12);
   --shadow: 0 8px 28px rgba(0, 0, 0, .35);
   --hdr: radial-gradient(1200px 300px at 85% -60%, rgba(255, 122, 26, .28), transparent 60%),
          radial-gradient(900px 260px at 0% -40%, rgba(61, 139, 255, .30), transparent 60%),
          linear-gradient(180deg, #0f1a38 0%, #0a0f1e 100%);
 }
 :root[data-theme="light"] {
-  --bg: #eef2f9; --panel: #ffffff; --panel2: #f5f7fc; --head: #f1f4fa; --line: #dde3ef;
-  --text: #121a2e; --muted: #5d6987; --accent: #e8650a; --accent-soft: rgba(232, 101, 10, .10);
+  --bg: #eef2f9; --bg2: #e4eaf5; --panel: #ffffff; --panel2: #f5f7fc; --head: #f1f4fa; --line: #dde3ef;
+  --text: #121a2e; --muted: #5d6987; --accent: #e8650a; --accent-ink: #ffffff; --accent-soft: rgba(232, 101, 10, .10);
   --blue: #2463d6; --good: #0c8f57; --good-soft: rgba(12, 143, 87, .10); --bad: #d02f3f; --bad-soft: rgba(208, 47, 63, .08);
-  --xrow: rgba(232, 101, 10, .07); --toky: rgba(232, 101, 10, .16);
+  --nb: #8590a8; --c1x: #1f6fd6; --c12: #7a45d8; --cx2: #0a9a8a; --odd: #eef2fa; --odd-hl: #ffeedd;
+  --glow: 0 0 0 1px rgba(232, 101, 10, .35), 0 6px 20px rgba(232, 101, 10, .10);
   --shadow: 0 6px 20px rgba(20, 30, 60, .08);
   --hdr: radial-gradient(1200px 300px at 85% -60%, rgba(255, 122, 26, .35), transparent 60%),
          radial-gradient(900px 260px at 0% -40%, rgba(61, 139, 255, .45), transparent 60%),
@@ -34,231 +36,646 @@
 html { background: var(--bg); }
 body { margin: 0; background: var(--bg); color: var(--text); font: 14px/1.45 Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   -webkit-font-smoothing: antialiased; }
-td, th, .kpi b { font-variant-numeric: tabular-nums; }
+.num, .kpi b, .odd b, .mtime, th { font-variant-numeric: tabular-nums; }
+
+/* ---------- header */
 header { background: var(--hdr); color: #fff; position: sticky; top: 0; z-index: 20; border-bottom: 1px solid rgba(255,255,255,.08);
   box-shadow: 0 6px 24px rgba(0,0,0,.25); }
 .top { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; max-width: 1400px; margin: 0 auto; padding: 12px 16px 0; }
 .logo { display: flex; align-items: center; gap: 10px; }
 .badge { width: 38px; height: 38px; border-radius: 10px; display: grid; place-items: center; font: 700 18px/1 "Barlow Condensed", sans-serif;
-  color: #1a0b00; background: linear-gradient(135deg, #ff7a1a, #ffb21a); box-shadow: 0 0 20px rgba(255,122,26,.45); }
+  color: #1a0b00; background: linear-gradient(135deg, #ff7a1a, #ffb21a); box-shadow: 0 0 20px rgba(255,122,26,.45); letter-spacing: .5px; }
 h1 { font: 700 26px/1 "Barlow Condensed", sans-serif; margin: 0; letter-spacing: .5px; text-transform: uppercase; }
 h1 span { color: #ff7a1a; }
-.upd { color: rgba(255,255,255,.7); font-size: 12px; }
-.tools { margin-left: auto; display: flex; gap: 8px; flex-wrap: wrap; }
-.tools a, .tema { color: #fff; text-decoration: none; font: 600 12px Inter, sans-serif; padding: 6px 10px; border-radius: 999px;
-  background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.14); cursor: pointer; }
-.tools a:hover, .tema:hover { background: rgba(255,255,255,.16); }
+.upd { color: rgba(255,255,255,.7); font-size: 12px; display: flex; align-items: center; gap: 6px; }
+.live { width: 8px; height: 8px; border-radius: 50%; background: #ff7a1a; box-shadow: 0 0 0 0 rgba(255,122,26,.7); animation: pulse 2s infinite; }
+@keyframes pulse { 0% { box-shadow: 0 0 0 0 rgba(255,122,26,.6); } 70% { box-shadow: 0 0 0 8px rgba(255,122,26,0); } 100% { box-shadow: 0 0 0 0 rgba(255,122,26,0); } }
+@media (prefers-reduced-motion: reduce) { .live { animation: none; } }
+.tools { margin-left: auto; display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.dl { display: flex; gap: 8px; flex-wrap: wrap; }
+.dl a, .tema { color: #fff; text-decoration: none; font-size: 12px; font-weight: 600; padding: 6px 10px; border-radius: 999px;
+  background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.14); cursor: pointer; font-family: inherit; }
+.dl a:hover, .tema:hover { background: rgba(255,255,255,.16); }
 nav { display: flex; gap: 6px; max-width: 1400px; margin: 0 auto; padding: 12px 16px; overflow-x: auto; scrollbar-width: none; }
 nav button { border: 1px solid rgba(255,255,255,.12); background: rgba(255,255,255,.06); color: rgba(255,255,255,.8);
-  font: 600 13px/1 Inter, sans-serif; padding: 10px 16px; border-radius: 999px; cursor: pointer; white-space: nowrap; }
+  font: 600 13px/1 Inter, sans-serif; padding: 10px 16px; border-radius: 999px; cursor: pointer; white-space: nowrap; transition: .15s; }
+nav button:hover { background: rgba(255,255,255,.12); }
 nav button.on { background: #ff7a1a; color: #1a0b00; border-color: #ff7a1a; box-shadow: 0 0 18px rgba(255,122,26,.45); }
+
+/* ---------- layout e filtri */
 main { max-width: 1400px; margin: 0 auto; padding: 16px 16px 48px; }
+a { color: var(--accent); }
 .filters { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 16px; padding: 12px; background: var(--panel);
-  border: 1px solid var(--line); border-radius: 14px; box-shadow: var(--shadow); align-items: flex-end; }
+  border: 1px solid var(--line); border-radius: 14px; box-shadow: var(--shadow); }
 .filters label { display: flex; flex-direction: column; font-size: 11px; color: var(--muted); gap: 4px; font-weight: 600;
   text-transform: uppercase; letter-spacing: .4px; }
-.filters label.chk { flex-direction: row; align-items: center; gap: 6px; padding-bottom: 9px; }
-select { font: 500 14px Inter, sans-serif; color: var(--text); background: var(--panel2); border: 1px solid var(--line);
-  border-radius: 10px; padding: 8px 10px; }
+select, input { font: 500 14px Inter, sans-serif; color: var(--text); background: var(--panel2); border: 1px solid var(--line);
+  border-radius: 10px; padding: 8px 10px; min-width: 0; outline: none; transition: border-color .15s, box-shadow .15s; }
+select:focus, input:focus { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+input[type="search"] { width: 170px; }
+input[type="number"] { width: 90px; }
+input.q { width: 84px; }
+:root[data-theme="dark"] input[type="date"] { color-scheme: dark; }
+.reset { align-self: flex-end; border: 1px solid var(--line); background: transparent; color: var(--muted); border-radius: 10px;
+  padding: 8px 12px; font: 600 13px Inter, sans-serif; cursor: pointer; }
+.reset:hover { color: var(--text); border-color: var(--muted); }
+
+/* ---------- card e tabelle */
 .card { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; margin-bottom: 16px; box-shadow: var(--shadow); overflow: hidden; }
 .card h2 { font: 700 18px/1.2 "Barlow Condensed", sans-serif; letter-spacing: .4px; text-transform: uppercase; margin: 0; padding: 14px 16px;
   border-bottom: 1px solid var(--line); display: flex; align-items: center; gap: 8px; }
 .card h2::before { content: ""; width: 4px; height: 18px; border-radius: 2px; background: linear-gradient(var(--accent), var(--blue)); }
-.note { color: var(--muted); font-size: 12px; padding: 10px 16px; margin: 0; }
-.wrap { overflow: auto; }
+.card .note { color: var(--muted); font-size: 12px; padding: 10px 16px; }
+.count { color: var(--muted); font-size: 13px; margin: 0 0 10px; }
+.count b { color: var(--text); }
+.wrap { overflow: auto; max-height: 75vh; }
+.wrap.short { max-height: none; }
+.card > .wrap, details > .wrap { border-top: 0; }
+.tbl { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; box-shadow: var(--shadow); }
 table { border-collapse: separate; border-spacing: 0; width: 100%; }
 th, td { padding: 9px 10px; border-bottom: 1px solid var(--line); text-align: center; white-space: nowrap; }
-th { background: var(--head); font-size: 11px; color: var(--muted); font-weight: 700; text-transform: uppercase; letter-spacing: .4px; }
-td.l, th.l { text-align: left; }
-td.match b { font-weight: 600; } td.match small, small.sub { color: var(--muted); display: block; font-size: 12px; }
+th { position: sticky; top: 0; background: var(--head); font-size: 11px; color: var(--muted); font-weight: 700; text-transform: uppercase;
+  letter-spacing: .4px; cursor: pointer; user-select: none; z-index: 1; }
+th small.sub { font-weight: 500; text-transform: none; letter-spacing: 0; }
+th.sorted { color: var(--accent); }
+th.sorted::after { content: " ▾"; } th.sorted.asc::after { content: " ▴"; }
+td.match, th.match { text-align: left; position: sticky; left: 0; background: var(--panel); z-index: 0; }
+th.match { z-index: 2; background: var(--head); }
+td.match b { font-weight: 600; } td.match small { color: var(--muted); display: block; font-size: 12px; }
+tbody tr { transition: background .12s; }
+tbody tr:hover td { background: var(--panel2); }
 tr:last-child td { border-bottom: 0; }
-tr.tot td { background: var(--head); }
-tr.x td { background: var(--xrow); }
-tr.toky td { background: var(--toky); }
+small.sub { display: block; color: var(--muted); font-size: 11px; }
 .muted { color: var(--muted); }
-.pill { display: inline-block; padding: 3px 9px; border-radius: 999px; font: 700 13px/1.2 "Barlow Condensed", sans-serif; letter-spacing: .5px; }
-.gioca { color: #1a0b00; background: var(--accent); }
-.no { color: var(--muted); font-size: 12px; white-space: nowrap; text-align: left; }
-.res-w { color: var(--good); font-weight: 700; } .res-l { color: var(--bad); font-weight: 700; }
+.ora b { font: 700 17px/1 "Barlow Condensed", sans-serif; color: var(--text); letter-spacing: .3px; }
+
+/* ---------- pronostico, quote, metodi */
+.pill { display: inline-block; min-width: 50px; padding: 3px 8px; border-radius: 999px; font: 700 13px/1.2 "Barlow Condensed", sans-serif;
+  letter-spacing: .5px; text-align: center; }
+.p1X { color: var(--c1x); background: color-mix(in srgb, var(--c1x) 14%, transparent); border: 1px solid color-mix(in srgb, var(--c1x) 55%, transparent); }
+.p12 { color: var(--c12); background: color-mix(in srgb, var(--c12) 14%, transparent); border: 1px solid color-mix(in srgb, var(--c12) 55%, transparent); }
+.pX2 { color: var(--cx2); background: color-mix(in srgb, var(--cx2) 14%, transparent); border: 1px solid color-mix(in srgb, var(--cx2) 55%, transparent); }
+.pNB { color: var(--nb); border: 1px dashed var(--nb); }
+.odd { display: inline-flex; flex-direction: column; align-items: center; justify-content: center; min-width: 52px; padding: 5px 6px;
+  border-radius: 8px; background: var(--odd); border: 1px solid var(--line); line-height: 1.1; }
+.odd i { font-style: normal; font-size: 10px; color: var(--muted); font-weight: 600; }
+.odd b { font: 700 15px/1.1 "Barlow Condensed", sans-serif; letter-spacing: .3px; }
+.odd.hl { background: var(--odd-hl); border-color: color-mix(in srgb, var(--accent) 45%, transparent); }
+.odd.dc { background: var(--accent); border-color: var(--accent); box-shadow: 0 0 16px color-mix(in srgb, var(--accent) 40%, transparent); }
+.odd.dc i, .odd.dc b { color: var(--accent-ink); }
+.ok { color: var(--good); font-weight: 800; font-size: 16px; } .ko { color: var(--bad); font-weight: 800; font-size: 16px; }
 .pos { color: var(--good); font-weight: 600; } .neg { color: var(--bad); font-weight: 600; }
-.kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; padding: 14px 16px; }
-.kpi { background: var(--panel2); border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; }
-.kpi span { display: block; font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: .4px; font-weight: 600; }
-.kpi b { font: 700 24px/1.2 "Barlow Condensed", sans-serif; }
-.steps { padding: 4px 16px 14px; display: grid; gap: 10px; }
-.step { display: grid; grid-template-columns: 120px 1fr auto; gap: 10px; align-items: center; font-size: 13px; }
-.bar { height: 10px; background: var(--panel2); border: 1px solid var(--line); border-radius: 999px; overflow: hidden; }
-.bar i { display: block; height: 100%; background: linear-gradient(90deg, var(--blue), var(--accent)); }
-.empty { padding: 24px 16px; text-align: center; color: var(--muted); }
-@media (max-width: 640px) { .step { grid-template-columns: 1fr; gap: 4px; } h1 { font-size: 22px; } }
+.m { display: inline-block; background: linear-gradient(135deg, color-mix(in srgb, var(--accent) 22%, transparent), color-mix(in srgb, var(--blue) 22%, transparent));
+  color: var(--text); border: 1px solid color-mix(in srgb, var(--accent) 40%, transparent); border-radius: 6px; padding: 1px 6px; margin: 1px;
+  font: 700 12px/1.3 "Barlow Condensed", sans-serif; letter-spacing: .4px; }
+.seg { display: inline-flex; gap: 4px; }
+.seg span { min-width: 24px; padding: 2px 4px; border-radius: 6px; background: var(--panel2); font-weight: 700; font-size: 12px; }
+
+/* ---------- schede partita (telefono) */
+.mlist { display: grid; gap: 10px; }
+.mcard { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 12px; box-shadow: var(--shadow); position: relative; overflow: hidden; }
+.mcard::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 3px; background: var(--nb); }
+.mcard.k1X::before { background: var(--c1x); } .mcard.k12::before { background: var(--c12); } .mcard.kX2::before { background: var(--cx2); }
+.mtop { display: flex; align-items: center; gap: 8px; font-size: 12px; color: var(--muted); margin-bottom: 8px; }
+.mtime { font: 700 18px/1 "Barlow Condensed", sans-serif; color: var(--text); }
+.mleague { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.mteams { font-weight: 700; font-size: 15px; line-height: 1.35; margin-bottom: 10px; }
+.mteams div { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.modds { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; }
+.modds .odd { min-width: 0; padding: 7px 4px; }
+.mfoot { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; margin-top: 10px; font-size: 12px; color: var(--muted); }
+.mfoot b { color: var(--text); }
+
+/* ---------- riepiloghi */
+.kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; margin-bottom: 16px; }
+.kpi { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px; box-shadow: var(--shadow); position: relative; overflow: hidden; }
+.kpi::after { content: ""; position: absolute; right: -30px; top: -30px; width: 90px; height: 90px; border-radius: 50%;
+  background: radial-gradient(circle, color-mix(in srgb, var(--accent) 18%, transparent), transparent 70%); }
+.kpi > span { display: block; color: var(--muted); font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .5px; }
+.kpi b { display: block; font: 700 30px/1.15 "Barlow Condensed", sans-serif; letter-spacing: .3px; margin-top: 4px; }
+.kpi small.sub { font-size: 12px; }
+tr.click { cursor: pointer; }
+tr.sel td { background: var(--accent-soft); font-weight: 600; }
+.best { padding: 12px 16px; border-bottom: 1px solid var(--line); display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center;
+  background: linear-gradient(90deg, var(--accent-soft), transparent); }
+.btn { border: 0; background: var(--accent); color: var(--accent-ink); border-radius: 999px; padding: 6px 14px; font: 700 13px Inter, sans-serif;
+  cursor: pointer; box-shadow: var(--glow); }
+.lnk { border: 0; background: none; color: var(--accent); font: inherit; font-weight: 700; cursor: pointer; padding: 0; text-decoration: underline; }
+.qa { background: var(--accent-soft); color: var(--text); border: 1px solid color-mix(in srgb, var(--accent) 40%, transparent); border-radius: 12px;
+  padding: 10px 14px; margin-bottom: 14px; display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; }
+.more { display: block; margin: 14px auto; border: 1px solid var(--line); background: var(--panel2); color: var(--accent); border-radius: 999px;
+  padding: 8px 18px; font: 600 13px Inter, sans-serif; cursor: pointer; }
+details summary { cursor: pointer; padding: 14px 16px; font: 700 18px/1.2 "Barlow Condensed", sans-serif; letter-spacing: .4px; text-transform: uppercase; }
+.empty { padding: 28px; text-align: center; color: var(--muted); }
+.ftoggle { display: none; }
+@media (max-width: 760px) {
+  header { position: static; }
+  .ftoggle { display: flex; width: 100%; align-items: center; justify-content: space-between; margin-bottom: 12px; padding: 12px 14px;
+    background: var(--panel); color: var(--text); border: 1px solid var(--line); border-radius: 14px; font: 600 14px Inter, sans-serif; cursor: pointer; box-shadow: var(--shadow); }
+  .ftoggle .fn { background: var(--accent); color: var(--accent-ink); border-radius: 999px; padding: 1px 8px; font-size: 12px; margin-left: 6px; }
+  .ftoggle .fa { color: var(--muted); }
+  .filters:not(.open) { display: none; }
+  .tools { margin-left: 0; width: 100%; }
+  .filters { display: grid; grid-template-columns: 1fr 1fr; }
+  .filters select, .filters input { width: 100%; }
+  .filters input[type="date"] { min-height: 38px; }
+  th, td { padding: 7px 7px; }
+  h1 { font-size: 22px; }
+  .kpi b { font-size: 24px; }
+}
 </style>
 </head>
 <body>
 <header>
   <div class="top">
-    <div class="logo"><div class="badge">SR</div><div><h1>SR <span>Partite</span></h1><div class="upd" id="upd"></div></div></div>
-    <div class="tools"><a href="../">DC Tecnica</a><button class="tema" id="tema" type="button">Tema</button></div>
+    <div class="logo"><div class="badge">DC</div><h1>DC <span>Tecnica</span></h1></div>
+    <span class="upd"><span class="live"></span><span id="upd"></span></span>
+    <div class="tools"><span class="dl" id="dl"></span><button class="tema" id="tema" type="button"></button></div>
   </div>
-  <nav><button class="on" data-tab="partite" type="button">Partite</button><button data-tab="segnali" type="button">Segnali X</button></nav>
+  <nav>
+    <button data-tab="pron" class="on">Pronostici</button>
+    <button data-tab="arch">Archivio e resa</button>
+    <button data-tab="met">Metodi</button>
+  </nav>
 </header>
 <main>
-  <section id="tab-partite">
-    <div class="filters">
-      <label>Giorno <select id="f-giorno"></select></label>
-      <label>Strategia <select id="f-strat"></select></label>
-      <label class="chk"><input type="checkbox" id="f-x"> solo GIOCA X</label>
-    </div>
-    <div class="card"><h2 id="t-partite">Partite</h2><div class="wrap"><table id="tb-partite"></table></div>
-      <p class="note" id="n-regola"></p></div>
-  </section>
-  <section id="tab-segnali" hidden>
-    <div class="card"><h2>Toky2: controlli</h2><div class="kpis" id="k-toky"></div><div class="steps" id="s-toky"></div>
-      <p class="note">Monitoraggio su carta. A 80 giocate X di Toky2 si ferma se il ROI e' sotto −15%; a 160 se e' sotto −5%; a 250 si decide.</p></div>
-    <div class="card"><h2>Riepilogo per strategia</h2><div class="wrap"><table id="tb-riep"></table></div>
-      <p class="note">Profitto in unita': puntata 1 sulla X, quota X di BetRebels (o del bookmaker trovato).</p></div>
-    <div class="card"><h2>Tutti i segnali X</h2><div class="wrap"><table id="tb-segnali"></table></div></div>
-  </section>
+  <button class="ftoggle" id="ftoggle" type="button"></button>
+  <div class="filters" id="filters"></div>
+  <div id="view"></div>
 </main>
 <script src="dati.js"></script>
 <script>
 (function () {
-  var D = window.DATI || { partite: [], segnali: [], regola: {} };
-  var $ = function (id) { return document.getElementById(id); };
-  var esc = function (s) { return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); };
-  var f2 = function (x) { return x == null ? "" : Number(x).toFixed(2).replace(".", ","); };
-  var eur = function (x, segno) { if (x == null) return ""; var v = Number(x).toFixed(2).replace(".", ","); return (segno && x > 0 ? "+" : "") + v + " €"; };
-  var sgn = function (x) { return x > 0 ? "pos" : x < 0 ? "neg" : ""; };
-  var giorno = function (iso) { var p = iso.split("-"); return p[2] + "/" + p[1] + "/" + p[0]; };
-  var nomeGiorno = function (iso) {
-    var g = ["dom", "lun", "mar", "mer", "gio", "ven", "sab"][new Date(iso + "T12:00:00").getDay()];
-    var dd = Math.round((new Date(iso + "T12:00:00") - new Date(D.oggi + "T12:00:00")) / 864e5);
-    var rel = dd === 0 ? "Oggi" : dd === 1 ? "Domani" : dd === -1 ? "Ieri" : "";
-    return (rel ? rel + " · " : "") + g + " " + giorno(iso);
+  "use strict";
+  var D = window.DATI;
+  var view = document.getElementById("view");
+  if (!D) {
+    view.innerHTML = '<div class="empty">Dati non ancora disponibili: il primo aggiornamento non è ancora stato eseguito.</div>';
+    return;
+  }
+
+  // ---------- utilità
+  function load(k, def) { try { var v = localStorage.getItem("dc_" + k); return v === null ? def : JSON.parse(v); } catch (e) { return def; } }
+  function save(k, v) { try { localStorage.setItem("dc_" + k, JSON.stringify(v)); } catch (e) {} }
+  function esc(s) { return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
+  function dmy(iso) { if (!iso) return ""; var p = iso.split("-"); return p[2] + "/" + p[1]; }
+  function dmyy(iso) { if (!iso) return ""; var p = iso.split("-"); return p[2] + "/" + p[1] + "/" + p[0].slice(2); }
+  function num(v, d) { return v == null ? "" : Number(v).toLocaleString("it-IT", { minimumFractionDigits: d, maximumFractionDigits: d }); }
+  function eur(v) { return v == null ? "" : '<span class="' + (v > 0 ? "pos" : v < 0 ? "neg" : "") + '">' + num(v, 2) + " €</span>"; }
+  function pct(v) { return v == null || isNaN(v) ? "" : num(v * 100, 1) + "%"; }
+  function stake() { return num(st.puntata, st.puntata % 1 ? 2 : 0) + " €"; }
+  function thU() { return 'Utile / Perdita<small class="sub">puntata ' + stake() + " a partita</small>"; }
+  function pill(p) { var c = p === "No Bet" ? "pNB" : "p" + p; return '<span class="pill ' + c + '">' + esc(p) + "</span>"; }
+  function inDC(p, segno) { return p !== "No Bet" && p.indexOf(segno) >= 0; }
+  function odd(v, lab, cls) { return '<span class="odd ' + (cls || "") + '">' + (lab ? "<i>" + lab + "</i>" : "") + "<b>" + (v == null ? "–" : num(v, 2)) + "</b></span>"; }
+  function mtags(m) { return (m || []).map(function (x) { return '<span class="m">M' + x + "</span>"; }).join(""); }
+  function addDays(iso, n) { var d = new Date(iso + "T12:00:00"); d.setDate(d.getDate() + n); return d.toISOString().slice(0, 10); }
+  function todayIso() { var d = new Date(); return new Date(d.getTime() - d.getTimezoneOffset() * 60000).toISOString().slice(0, 10); }
+
+  // ---------- stato
+  var OGGI = todayIso();
+  var st = {
+    tab: load("tab", "pron"), naz: "", camp: "", pron: "", met: "", cerca: "",
+    giorno: "oggi", da: "", a: "", esito: "", qmin: "", qmax: "", puntata: load("puntata", 10)
   };
-  var leggi = function (k, d) { try { var v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } };
-  var salva = function (k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} };
+  var sorts = {};
+  var limits = {};
 
-  $("upd").textContent = "Aggiornato " + (D.aggiornato || "-");
-  var R = D.regola || {};
-  $("n-regola").textContent = "Regola X: consigliato 1, quota 1 da " + f2(R.q1min) + " a " + f2(R.q1max) +
-    ", quota X fino a " + f2(R.qxmax) + ". Toky2 in arancione pieno, le altre strategie in arancione chiaro.";
-
-  // tema
-  $("tema").onclick = function () {
-    var light = document.documentElement.getAttribute("data-theme") !== "light";
-    document.documentElement.setAttribute("data-theme", light ? "light" : "dark");
-    salva("dc_tema", light ? "light" : "dark");
-  };
-
-  // schede
-  var tabs = document.querySelectorAll("nav button");
-  function apri(t) {
-    tabs.forEach(function (b) { b.classList.toggle("on", b.dataset.tab === t); });
-    $("tab-partite").hidden = t !== "partite"; $("tab-segnali").hidden = t !== "segnali";
-    salva("sr_tab", t);
-  }
-  tabs.forEach(function (b) { b.onclick = function () { apri(b.dataset.tab); }; });
-  apri(leggi("sr_tab", "partite") === "segnali" ? "segnali" : "partite");
-
-  // filtri
-  var giorni = Array.from(new Set(D.partite.map(function (p) { return p.d; }))).sort().reverse();
-  if (giorni.indexOf(D.oggi) < 0) giorni.push(D.oggi), giorni.sort().reverse();
-  $("f-giorno").innerHTML = '<option value="prossimi">Oggi e prossimi</option>' + giorni.map(function (g) {
-    return '<option value="' + g + '">' + esc(nomeGiorno(g)) + "</option>"; }).join("");
-  var strat = Array.from(new Set((D.strategie || []).concat(D.partite.map(function (p) { return p.s; }))));
-  $("f-strat").innerHTML = '<option value="">Tutte</option>' + strat.map(function (s) { return "<option>" + esc(s) + "</option>"; }).join("");
-
-  function esito(gh, ga) { return gh == null || ga == null ? "" : gh > ga ? "1" : gh < ga ? "2" : "X"; }
-
-  function disegnaPartite() {
-    var g = $("f-giorno").value, s = $("f-strat").value, sx = $("f-x").checked;
-    var lst = D.partite.filter(function (p) {
-      return (g === "prossimi" ? p.d >= D.oggi : p.d === g) && (!s || p.s === s) && (!sx || p.x);
-    });
-    $("t-partite").textContent = (g === "prossimi" ? "Oggi e prossimi giorni" : nomeGiorno(g)) + " · " + lst.length + " partite";
-    if (!lst.length) { $("tb-partite").innerHTML = '<tbody><tr><td class="empty">Nessuna partita</td></tr></tbody>'; return; }
-    var h = "<thead><tr><th>Data</th><th>Ora</th><th>Cat.</th><th class='l'>Partita</th><th>Strategia</th><th>Cons.</th>" +
-      "<th>1<small class='sub'>SR</small></th><th>X<small class='sub'>SR</small></th><th>2<small class='sub'>SR</small></th>" +
-      "<th>Quota segno<small class='sub'>bookmaker</small></th><th>Quota X<small class='sub'>bookmaker</small></th><th>Ris.</th><th>Stake</th><th>Profitto<small class='sub'>segno SR</small></th>" +
-      "<th>Profitto<small class='sub'>sulla X</small></th><th class='l'>Regola X</th></tr></thead><tbody>";
-    var tot = { st: 0, pp: 0, px: 0, n: 0 };
-    lst.forEach(function (p) {
-      var cls = p.x ? (p.s === "Toky2" ? "toky" : "x") : "";
-      var q = p.sr || [null, null, null];
-      var e = esito(p.gh, p.ga);
-      var ris = e ? '<span class="' + (p.x ? (e === "X" ? "res-w" : "res-l") : "") + '">' + p.gh + "-" + p.ga + "</span>" : "";
-      var regola = p.x ? '<span class="pill gioca">GIOCA X' + (p.s === "Toky2" ? " (Toky2)" : "") + "</span>"
-        : '<span class="no">' + esc(p.m) + (p.e && !p.q ? " · " + esc(p.e) : "") + "</span>";
-      h += '<tr class="' + cls + '"><td>' + giorno(p.d).slice(0, 5) + "</td><td>" + esc(p.o || "") + "</td><td>" + esc(p.lg) + "</td>" +
-        '<td class="l match"><b>' + esc(p.h) + " – " + esc(p.a) + "</b>" + (p.bk ? "<small>" + esc(p.bk) + "</small>" : "") + "</td>" +
-        "<td>" + esc(p.s) + "</td><td><b>" + esc(p.p) + "</b></td>" +
-        "<td>" + f2(q[0]) + "</td><td>" + f2(q[1]) + "</td><td>" + f2(q[2]) + "</td><td><b>" + f2(p.k) + "</b></td><td><b>" + f2(p.qx) +
-        "</b></td><td>" + ris + "</td>" +
-        "<td>" + (p.q ? eur(p.st) : "") + '</td><td class="' + sgn(p.pp) + '">' + eur(p.pp, true) +
-        '</td><td class="' + sgn(p.px) + '">' + eur(p.px, true) + "</td>" +
-        '<td class="l">' + regola + "</td></tr>";
-      if (p.pp != null) { tot.n++; tot.st += p.st; tot.pp += p.pp; tot.px += (p.px || 0); }
-    });
-    if (tot.n) h += '<tr class="tot"><td colspan="12" class="l"><b>Totale partite concluse (' + tot.n + ")</b></td><td><b>" + eur(tot.st) +
-      '</b></td><td class="' + sgn(tot.pp) + '"><b>' + eur(tot.pp, true) + '</b></td><td class="' + sgn(tot.px) + '"><b>' + eur(tot.px, true) +
-      "</b></td><td></td></tr>";
-    $("tb-partite").innerHTML = h + "</tbody>";
-  }
-  ["f-giorno", "f-strat", "f-x"].forEach(function (id) { $(id).onchange = disegnaPartite; });
-  disegnaPartite();
-
-  // segnali X
-  function conti(lst) {
-    var c = { n: lst.length, fatte: 0, par: 0, prof: 0 };
-    lst.forEach(function (x) {
-      if (x.h == null || x.a == null) return;
-      c.fatte++;
-      if (x.h === x.a) { c.par++; c.prof += x.qx - 1; } else c.prof -= 1;
-    });
-    c.roi = c.fatte ? c.prof / c.fatte * 100 : null;
-    return c;
-  }
-  var pct = function (x) { return x == null ? "" : (x > 0 ? "+" : "") + x.toFixed(1).replace(".", ",") + "%"; };
-  var S = D.segnali || [];
-
-  var toky = conti(S.filter(function (x) { return x.strategy === "Toky2"; }));
-  $("k-toky").innerHTML = [["Segnali", toky.n], ["Concluse", toky.fatte], ["Pareggi", toky.par],
-    ["Profitto (unita')", (toky.prof > 0 ? "+" : "") + toky.prof.toFixed(2).replace(".", ",")], ["ROI", toky.roi == null ? "–" : pct(toky.roi)]]
-    .map(function (k) { return '<div class="kpi"><span>' + k[0] + "</span><b>" + k[1] + "</b></div>"; }).join("");
-  $("s-toky").innerHTML = [[80, -15], [160, -5], [250, null]].map(function (c) {
-    var w = Math.min(100, toky.fatte / c[0] * 100);
-    var esito = toky.fatte < c[0] ? toky.fatte + " / " + c[0] :
-      c[1] == null ? "decisione finale" : (toky.roi < c[1] ? "STOP: ROI sotto " + c[1] + "%" : "superato");
-    return '<div class="step"><span>Controllo a ' + c[0] + '</span><div class="bar"><i style="width:' + w + '%"></i></div><b>' + esito + "</b></div>";
+  document.getElementById("upd").textContent = "Aggiornato il " + D.aggiornato;
+  var temaBtn = document.getElementById("tema");
+  function tema() { return document.documentElement.getAttribute("data-theme") === "light" ? "light" : "dark"; }
+  function etichettaTema() { temaBtn.textContent = tema() === "light" ? "☾ Scuro" : "☀ Chiaro"; }
+  etichettaTema();
+  temaBtn.addEventListener("click", function () {
+    var t = tema() === "light" ? "dark" : "light";
+    document.documentElement.setAttribute("data-theme", t); save("tema", t); etichettaTema();
+  });
+  document.getElementById("dl").innerHTML = (D.excel || []).map(function (f) {
+    var nome = f.indexOf("Archivio") >= 0 ? "Archivio Excel" : "Excel del giorno";
+    return '<a href="' + esc(f) + '" download>' + nome + "</a>";
   }).join("");
 
-  var gruppi = {};
-  S.forEach(function (x) { (gruppi[x.strategy] = gruppi[x.strategy] || []).push(x); });
-  var distinte = {};
-  S.forEach(function (x) { distinte[x.day + "|" + x.home + "|" + x.away] = x; });
-  var righe = Object.keys(gruppi).sort().map(function (k) { return [k, conti(gruppi[k])]; });
-  righe.push(["Partite distinte", conti(Object.keys(distinte).map(function (k) { return distinte[k]; }))]);
-  $("tb-riep").innerHTML = "<thead><tr><th class='l'>Strategia</th><th>Segnali</th><th>Concluse</th><th>Pareggi</th><th>% pareggi</th><th>Profitto</th><th>ROI</th></tr></thead><tbody>" +
-    righe.map(function (r) {
-      var c = r[1];
-      return '<tr class="' + (r[0] === "Toky2" ? "toky" : "") + '"><td class="l"><b>' + esc(r[0]) + "</b></td><td>" + c.n + "</td><td>" + c.fatte +
-        "</td><td>" + c.par + "</td><td>" + (c.fatte ? (c.par / c.fatte * 100).toFixed(0) + "%" : "") +
-        '</td><td class="' + sgn(c.prof) + '">' + (c.fatte ? (c.prof > 0 ? "+" : "") + c.prof.toFixed(2).replace(".", ",") : "") +
-        '</td><td class="' + sgn(c.roi) + '">' + pct(c.roi) + "</td></tr>";
-    }).join("") + "</tbody>";
+  var tutti = D.pronostici.concat(D.archivio);
+  var nazioni = Array.from(new Set(tutti.map(function (r) { return r.n; }))).sort();
 
-  var lista = S.slice().reverse();
-  $("tb-segnali").innerHTML = !lista.length ? '<tbody><tr><td class="empty">Ancora nessun segnale</td></tr></tbody>' :
-    "<thead><tr><th>Data</th><th>Ora</th><th>Cat.</th><th class='l'>Partita</th><th>Strategia</th><th>Quota 1</th><th>Quota X</th><th>Ris.</th><th>Profitto</th></tr></thead><tbody>" +
-    lista.map(function (x) {
-      var fatto = x.h != null && x.a != null, par = fatto && x.h === x.a;
-      var pr = fatto ? (par ? x.qx - 1 : -1) : null;
-      return '<tr class="' + (x.strategy === "Toky2" ? "toky" : "") + '"><td>' + giorno(x.day) + "</td><td>" + esc(x.ora || "") + "</td><td>" + esc(x.league || "") +
-        '</td><td class="l match"><b>' + esc(x.home) + " – " + esc(x.away) + "</b></td><td>" + esc(x.strategy) +
-        "</td><td>" + f2(x.q1) + "</td><td>" + f2(x.qx) + '</td><td class="' + (fatto ? (par ? "res-w" : "res-l") : "muted") + '">' +
-        (fatto ? x.h + "-" + x.a : "da giocare") + '</td><td class="' + (pr == null ? "" : sgn(pr)) + '">' +
-        (pr == null ? "" : (pr > 0 ? "+" : "") + pr.toFixed(2).replace(".", ",")) + "</td></tr>";
-    }).join("") + "</tbody>";
+  // ---------- filtri
+  function campionatiDi(naz) {
+    var m = {};
+    tutti.forEach(function (r) { if (!naz || r.n === naz) m[r.lg] = r.c; });
+    return Object.keys(m).map(function (k) { return [k, m[k]]; }).sort(function (x, y) { return x[1].localeCompare(y[1]); });
+  }
+  function sel(id, label, opts, val) {
+    return '<label>' + label + '<select id="' + id + '">' + opts.map(function (o) {
+      return '<option value="' + esc(o[0]) + '"' + (o[0] === val ? " selected" : "") + ">" + esc(o[1]) + "</option>";
+    }).join("") + "</select></label>";
+  }
+  var filtriAperti = false;
+  document.getElementById("ftoggle").addEventListener("click", function () { filtriAperti = !filtriAperti; drawFilters(); });
+  function drawFilters() {
+    var h = "";
+    if (st.tab === "pron") {
+      h += sel("f_giorno", "Giorno", [["oggi", "Oggi"], ["domani", "Domani"], ["tutti", "Tutti i giorni"]], st.giorno);
+    } else {
+      h += '<label>Dal<input type="date" id="f_da" value="' + esc(st.da) + '"></label>';
+      h += '<label>Al<input type="date" id="f_a" value="' + esc(st.a) + '"></label>';
+    }
+    h += sel("f_naz", "Nazione", [["", "Tutte"]].concat(nazioni.map(function (n) { return [n, n]; })), st.naz);
+    h += sel("f_camp", "Campionato", [["", "Tutti"]].concat(campionatiDi(st.naz)), st.camp);
+    if (st.tab !== "met") {
+      h += sel("f_pron", "Pronostico", [["", "Tutti"], ["gioc", "Solo da giocare"], ["1X", "1X"], ["12", "12"], ["X2", "X2"], ["No Bet", "No Bet"]], st.pron);
+      var mo = [["", "Tutti"], ["any", "Almeno un metodo"]];
+      Object.keys(D.metodi).forEach(function (k) { mo.push([k, "Metodo " + k]); });
+      h += sel("f_met", "Metodo", mo, st.met);
+    }
+    if (st.tab === "arch") {
+      h += sel("f_esito", "Esito", [["", "Tutte"], ["ris", "Con risultato"], ["presa", "DC presa"], ["persa", "DC persa"], ["senza", "Senza risultato"]], st.esito);
+    }
+    if (st.tab !== "pron") {
+      h += '<label>Puntata €<input type="number" id="f_punt" min="0" step="1" value="' + esc(st.puntata) + '"></label>';
+    }
+    h += '<label>Quota DC da<input type="number" class="q" id="f_qmin" min="1" step="0.01" placeholder="min" value="' + esc(st.qmin) + '"></label>';
+    h += '<label>Quota DC a<input type="number" class="q" id="f_qmax" min="1" step="0.01" placeholder="max" value="' + esc(st.qmax) + '"></label>';
+    h += '<label>Squadra<input type="search" id="f_cerca" placeholder="Cerca…" value="' + esc(st.cerca) + '"></label>';
+    h += '<button class="reset" id="f_reset">Azzera filtri</button>';
+    document.getElementById("filters").innerHTML = h;
+    aggiornaToggle();
+    bind("f_giorno", "giorno"); bind("f_da", "da"); bind("f_a", "a"); bind("f_naz", "naz"); bind("f_camp", "camp");
+    bind("f_pron", "pron"); bind("f_met", "met"); bind("f_esito", "esito"); bind("f_cerca", "cerca", true);
+    bind("f_qmin", "qmin", true); bind("f_qmax", "qmax", true);
+    var pu = document.getElementById("f_punt");
+    if (pu) pu.addEventListener("input", function () { st.puntata = Math.max(0, Number(pu.value) || 0); save("puntata", st.puntata); draw(); });
+    document.getElementById("f_reset").addEventListener("click", function () {
+      st.naz = st.camp = st.pron = st.met = st.cerca = st.da = st.a = st.esito = st.qmin = st.qmax = ""; st.giorno = "oggi"; limits = {}; drawFilters(); draw();
+    });
+  }
+  function aggiornaToggle() {
+    var attivi = ["naz", "camp", "pron", "met", "cerca", "da", "a", "esito", "qmin", "qmax"].filter(function (k) { return st[k]; }).length;
+    if (st.tab === "pron" && st.giorno !== "oggi") attivi++;
+    document.getElementById("ftoggle").innerHTML = "<span>⚙ Filtri" + (attivi ? '<span class="fn">' + attivi + "</span>" : "") + '</span><span class="fa">' +
+      (filtriAperti ? "Chiudi ▴" : "Apri ▾") + "</span>";
+    document.getElementById("filters").classList.toggle("open", filtriAperti);
+  }
+  function bind(id, key, live) {
+    var el = document.getElementById(id);
+    if (!el) return;
+    el.addEventListener(live ? "input" : "change", function () {
+      st[key] = el.value;
+      if (key === "naz") { st.camp = ""; drawFilters(); }
+      limits = {};
+      draw();
+    });
+  }
+
+  function filtra(righe, opz) {
+    var q = st.cerca.trim().toLowerCase();
+    return righe.filter(function (r) {
+      if (st.naz && r.n !== st.naz) return false;
+      if (st.camp && r.lg !== st.camp) return false;
+      if (!opz.noPron) {
+        if (st.pron === "gioc" && r.p === "No Bet") return false;
+        if (st.pron && st.pron !== "gioc" && r.p !== st.pron) return false;
+      }
+      if (!opz.noMet) {
+        if (st.met === "any" && !(r.m && r.m.length)) return false;
+        if (st.met && st.met !== "any" && (r.m || []).indexOf(Number(st.met)) < 0) return false;
+      }
+      if (!opz.noQuota && (st.qmin !== "" || st.qmax !== "")) {
+        if (r.qdc == null) return false;
+        if (st.qmin !== "" && r.qdc < Number(st.qmin) - 1e-9) return false;
+        if (st.qmax !== "" && r.qdc > Number(st.qmax) + 1e-9) return false;
+      }
+      if (q && (r.h + " " + r.a).toLowerCase().indexOf(q) < 0) return false;
+      if (opz.giorno) {
+        if (st.giorno === "oggi" && r.d !== OGGI) return false;
+        if (st.giorno === "domani" && r.d !== addDays(OGGI, 1)) return false;
+      }
+      if (opz.periodo) {
+        if (st.da && r.d < st.da) return false;
+        if (st.a && r.d > st.a) return false;
+      }
+      if (opz.esito) {
+        if (st.esito === "ris" && r.ok == null) return false;
+        if (st.esito === "presa" && r.ok !== 1) return false;
+        if (st.esito === "persa" && r.ok !== 0) return false;
+        if (st.esito === "senza" && (r.ok != null || r.p === "No Bet")) return false;
+      }
+      return true;
+    });
+  }
+
+  // ---------- conti
+  function vincita(r) {
+    if (r.ok == null || r.qdc == null) return null;
+    return r.ok ? Math.round(st.puntata * (r.qdc - 1) * 100) / 100 : -st.puntata;
+  }
+  function resa(righe) {
+    var g = 0, p = 0, u = 0, qs = 0;
+    righe.forEach(function (r) {
+      var v = vincita(r);
+      if (v == null) return;
+      g++; if (r.ok) p++; u += v; qs += r.qdc;
+    });
+    return { g: g, p: p, resa: g ? p / g : null, qm: g ? qs / g : null, punt: g * st.puntata, u: Math.round(u * 100) / 100, roi: g && st.puntata ? u / (g * st.puntata) : null };
+  }
+
+  // ---------- fasce di quota DC (estremi inclusi, quote a 2 decimali)
+  var FASCE = [[null, 1.09]];
+  for (var c = 110; c < 200; c += 10) FASCE.push([c / 100, (c + 9) / 100]);
+  FASCE.push([2, null]);
+  function inFascia(r, lo, hi) { return r.qdc != null && (lo == null || r.qdc >= lo - 1e-9) && (hi == null || r.qdc <= hi + 1e-9); }
+  function nomeFascia(lo, hi) {
+    if (lo == null) return "fino a " + num(hi, 2);
+    if (hi == null) return "da " + num(lo, 2) + " in su";
+    return num(lo, 2) + " – " + num(hi, 2);
+  }
+  function minGiocate(tot) { return Math.max(10, Math.ceil(tot * 0.05)); }
+  // fascia contigua (una o più fasce vicine) con il ROI più alto, con un minimo di giocate
+  function fasciaMigliore(righe) {
+    var gruppi = FASCE.map(function (f) { return righe.filter(function (r) { return inFascia(r, f[0], f[1]) && vincita(r) != null; }); });
+    var tot = gruppi.reduce(function (s, g) { return s + g.length; }, 0), min = minGiocate(tot), best = null;
+    for (var i = 0; i < FASCE.length; i++) {
+      var acc = [];
+      for (var j = i; j < FASCE.length; j++) {
+        acc = acc.concat(gruppi[j]);
+        if (acc.length < min || !gruppi[i].length || !gruppi[j].length) continue;
+        var x = resa(acc);
+        if (x.roi != null && (!best || x.roi > best.roi + 1e-9 || (Math.abs(x.roi - best.roi) < 1e-9 && x.g > best.g))) {
+          best = x; best.lo = FASCE[i][0]; best.hi = FASCE[j][1];
+        }
+      }
+    }
+    return { best: best, min: min, tot: tot };
+  }
+  function quotaAttiva() { return st.qmin !== "" || st.qmax !== ""; }
+  function testoQuota() {
+    return st.qmin !== "" && st.qmax !== "" ? num(st.qmin, 2) + " – " + num(st.qmax, 2) : st.qmin !== "" ? "da " + num(st.qmin, 2) + " in su" : "fino a " + num(st.qmax, 2);
+  }
+  function avvisoQuota() {
+    return quotaAttiva() ? '<div class="qa">Filtro quota DC attivo: <b>' + testoQuota() + '</b><button class="btn" data-qreset>Togli filtro quota</button></div>' : "";
+  }
+  function applicaFascia(lo, hi) {
+    st.qmin = lo == null || lo === "" ? "" : String(lo); st.qmax = hi == null || hi === "" ? "" : String(hi); limits = {};
+  }
+  function wireQuota() {
+    view.querySelectorAll("[data-qreset]").forEach(function (b) { b.addEventListener("click", function () { applicaFascia("", ""); drawFilters(); draw(); }); });
+    view.querySelectorAll("[data-lo]").forEach(function (el) {
+      el.addEventListener("click", function (ev) {
+        ev.stopPropagation();
+        applicaFascia(el.getAttribute("data-lo"), el.getAttribute("data-hi"));
+        var m = el.getAttribute("data-fm");
+        if (m) { st.met = m; setTab("arch"); return; }
+        drawFilters(); draw();
+      });
+    });
+  }
+  function attr(lo, hi) { return ' data-lo="' + (lo == null ? "" : lo) + '" data-hi="' + (hi == null ? "" : hi) + '"'; }
+
+  // ---------- tabella generica ordinabile
+  function tabella(id, cols, righe, opz) {
+    opz = opz || {};
+    var s = sorts[id] || opz.sort || null;
+    if (s) {
+      var col = cols.filter(function (c) { return c.k === s.k; })[0];
+      if (col) {
+        righe = righe.slice().sort(function (x, y) {
+          var a = col.v(x), b = col.v(y);
+          if (a == null && b == null) return 0; if (a == null) return 1; if (b == null) return -1;
+          var r = typeof a === "number" && typeof b === "number" ? a - b : String(a).localeCompare(String(b));
+          return s.asc ? r : -r;
+        });
+      }
+    }
+    var lim = opz.limit ? (limits[id] || opz.limit) : righe.length;
+    var h = '<div class="wrap' + (opz.short ? " short" : "") + '"><table data-id="' + id + '"><thead><tr>';
+    cols.forEach(function (c) {
+      var cls = (c.cls || "") + (s && s.k === c.k ? " sorted" + (s.asc ? " asc" : "") : "");
+      h += '<th data-k="' + c.k + '" class="' + cls + '"' + (c.title ? ' title="' + esc(c.title) + '"' : "") + ">" + c.t + "</th>";
+    });
+    h += "</tr></thead><tbody>";
+    if (!righe.length) h += '<tr><td colspan="' + cols.length + '" class="empty">Nessuna partita con questi filtri</td></tr>';
+    righe.slice(0, lim).forEach(function (r) {
+      h += "<tr" + (opz.rowAttr ? opz.rowAttr(r) : "") + ">";
+      cols.forEach(function (c) { h += '<td class="' + (c.cls || "") + '">' + (c.f ? c.f(r) : esc(c.v(r))) + "</td>"; });
+      h += "</tr>";
+    });
+    h += "</tbody></table></div>";
+    if (righe.length > lim) h += '<button class="more" data-more="' + id + '">Mostra altre ' + Math.min(opz.limit, righe.length - lim) + " (" + (righe.length - lim) + " rimanenti)</button>";
+    return h;
+  }
+  function wireTables() {
+    view.querySelectorAll("table[data-id] th").forEach(function (th) {
+      th.addEventListener("click", function () {
+        var id = th.closest("table").getAttribute("data-id"), k = th.getAttribute("data-k");
+        var cur = sorts[id];
+        sorts[id] = { k: k, asc: cur && cur.k === k ? !cur.asc : (k === "d" || k === "o" || k === "match") };
+        draw();
+      });
+    });
+    view.querySelectorAll("button[data-more]").forEach(function (b) {
+      b.addEventListener("click", function () { var id = b.getAttribute("data-more"); limits[id] = (limits[id] || (id === "pron" && mobile() ? 150 : 300)) + (id === "pron" && mobile() ? 150 : 300); draw(); });
+    });
+  }
+
+  var colMatch = { k: "match", t: "Partita", cls: "match", v: function (r) { return r.h; },
+    f: function (r) { return "<b>" + esc(r.h) + " – " + esc(r.a) + "</b><small>" + dmy(r.d) + (r.o ? " " + r.o : "") + " · " + esc(r.c) + "</small>"; } };
+  var colOra = { k: "o", t: "Ora", title: "Ora italiana di inizio", v: function (r) { return r.d + " " + (r.o || "99:99"); },
+    cls: "ora", f: function (r) { return (r.o ? "<b>" + r.o + "</b>" : '<span class="muted">–</span>') + '<small class="sub">' + dmy(r.d) + "</small>"; } };
+  function colSegni() {
+    return [
+      { k: "s1", t: "1", title: "vc + pf", v: function (r) { return r.s[0]; } },
+      { k: "sx", t: "X", title: "nc + nf", v: function (r) { return r.s[1]; } },
+      { k: "s2", t: "2", title: "pc + vf", v: function (r) { return r.s[2]; } }
+    ];
+  }
+  var colPron = { k: "p", t: "Pron", v: function (r) { return r.p; }, f: function (r) { return pill(r.p); } };
+  var colMet = { k: "m", t: "Metodi", v: function (r) { return r.m && r.m.length ? r.m[0] : null; }, f: function (r) { return mtags(r.m); } };
+
+  // ---------- viste
+  function vistaPronostici() {
+    var righe = filtra(D.pronostici, { giorno: true });
+    var cols = [colOra, colMatch].concat(colSegni(), [
+      { k: "d1x", t: "1-X", v: function (r) { return r.s[0] - r.s[1]; } },
+      { k: "dx2", t: "X-2", v: function (r) { return r.s[1] - r.s[2]; } },
+      { k: "tot", t: "1+X+2", v: function (r) { return r.s[0] + r.s[1] + r.s[2]; } },
+      { k: "d12", t: "1-2", v: function (r) { return r.s[0] - r.s[2]; } },
+      colPron,
+      { k: "q1", t: "Q 1", v: function (r) { return r.q[0]; }, f: function (r) { return odd(r.q[0], "", inDC(r.p, "1") ? "hl" : ""); } },
+      { k: "qx", t: "Q X", v: function (r) { return r.q[1]; }, f: function (r) { return odd(r.q[1], "", inDC(r.p, "X") ? "hl" : ""); } },
+      { k: "q2", t: "Q 2", v: function (r) { return r.q[2]; }, f: function (r) { return odd(r.q[2], "", inDC(r.p, "2") ? "hl" : ""); } },
+      { k: "qdc", t: "Q DC", title: "Quota DC stimata dalle quote 1X2", v: function (r) { return r.qdc; }, f: function (r) { return r.qdc == null ? '<span class="muted">–</span>' : odd(r.qdc, "", "dc"); } },
+      colMet,
+      { k: "cl", t: "Classifica del", v: function (r) { return r.cl; }, f: function (r) { return '<span class="muted">' + dmyy(r.cl) + "</span>"; } }
+    ]);
+    var gioc = righe.filter(function (r) { return r.p !== "No Bet"; }).length;
+    var h = avvisoQuota() + '<p class="count"><b>' + righe.length + "</b> partite · <b>" + gioc + "</b> da giocare" +
+      (D.pronostici.length ? "" : " — il file del giorno non è ancora stato creato") + "</p>";
+    if (mobile()) h += schede(righe);
+    else h += '<div class="tbl">' + tabella("pron", cols, righe, { sort: { k: "o", asc: true }, limit: 400 }) + "</div>";
+    view.innerHTML = h;
+  }
+
+  function mobile() { return window.innerWidth <= 760; }
+  function schede(righe) {
+    righe = righe.slice().sort(function (x, y) { var a = x.d + (x.o || "99"), b = y.d + (y.o || "99"); return a < b ? -1 : a > b ? 1 : 0; });
+    var lim = limits.pron || 150;
+    if (!righe.length) return '<div class="empty">Nessuna partita con questi filtri</div>';
+    var h = '<div class="mlist">';
+    righe.slice(0, lim).forEach(function (r) {
+      var s = r.s;
+      h += '<div class="mcard k' + (r.p === "No Bet" ? "NB" : r.p) + '"><div class="mtop"><span class="mtime">' + (r.o || "––:––") + "</span><span>" + dmy(r.d) +
+        '</span><span class="mleague">' + esc(r.c) + "</span>" + pill(r.p) + "</div>" +
+        '<div class="mteams"><div>' + esc(r.h) + "</div><div>" + esc(r.a) + "</div></div>" +
+        '<div class="modds">' + odd(r.q[0], "1", inDC(r.p, "1") ? "hl" : "") + odd(r.q[1], "X", inDC(r.p, "X") ? "hl" : "") +
+        odd(r.q[2], "2", inDC(r.p, "2") ? "hl" : "") + (r.qdc != null ? odd(r.qdc, "DC " + r.p, "dc") : odd(null, "DC", "")) + "</div>" +
+        '<div class="mfoot"><span>Segni <span class="seg"><span>' + s[0] + "</span><span>" + s[1] + "</span><span>" + s[2] + "</span></span></span>" +
+        "<span>1-X <b>" + (s[0] - s[1]) + "</b></span><span>X-2 <b>" + (s[1] - s[2]) + "</b></span><span>1+X+2 <b>" + (s[0] + s[1] + s[2]) + "</b></span>" +
+        "<span>" + mtags(r.m) + "</span></div></div>";
+    });
+    h += "</div>";
+    if (righe.length > lim) h += '<button class="more" data-more="pron">Mostra altre ' + Math.min(150, righe.length - lim) + " (" + (righe.length - lim) + " rimanenti)</button>";
+    return h;
+  }
+  var eraMobile = mobile();
+  window.addEventListener("resize", function () { if (mobile() !== eraMobile) { eraMobile = mobile(); draw(); } });
+
+  function tabResa(gruppi) {
+    var h = '<div class="wrap short"><table><thead><tr><th class="match"></th><th>Giocate</th><th>Prese</th><th>% Resa</th><th>Quota media</th><th>Puntato</th><th>' + thU() + '</th><th>ROI</th></tr></thead><tbody>';
+    gruppi.forEach(function (g) {
+      var x = resa(g[1]);
+      h += '<tr><td class="match"><b>' + g[0] + "</b></td><td>" + x.g + "</td><td>" + x.p + "</td><td>" + pct(x.resa) + "</td><td>" + num(x.qm, 2) +
+        "</td><td>" + num(x.punt, 2) + " €</td><td>" + eur(x.u) + "</td><td>" + pct(x.roi) + "</td></tr>";
+    });
+    return h + "</tbody></table></div>";
+  }
+
+  function vistaArchivio() {
+    var righe = filtra(D.archivio, { periodo: true, esito: true });
+    var tot = resa(righe);
+    var nb = righe.filter(function (r) { return r.p === "No Bet"; }).length;
+    var senza = righe.filter(function (r) { return r.p !== "No Bet" && r.ok == null; }).length;
+    var h = avvisoQuota() + '<div class="kpis">' +
+      '<div class="kpi"><span>Giocate con risultato</span><b>' + tot.g + "</b></div>" +
+      '<div class="kpi"><span>% Resa</span><b>' + (pct(tot.resa) || "–") + "</b></div>" +
+      '<div class="kpi"><span>Quota media</span><b>' + (num(tot.qm, 2) || "–") + "</b></div>" +
+      '<div class="kpi"><span>Puntata a partita</span><b>' + stake() + '</b><small class="sub">totale puntato ' + num(tot.punt, 2) + " €</small></div>" +
+      '<div class="kpi"><span>Utile / Perdita</span><b>' + eur(tot.u) + "</b></div>" +
+      '<div class="kpi"><span>ROI</span><b>' + (pct(tot.roi) || "–") + "</b></div></div>";
+    h += '<div class="card"><h2>Resa per pronostico</h2>' + tabResa([
+      ["1X", righe.filter(function (r) { return r.p === "1X"; })],
+      ["12", righe.filter(function (r) { return r.p === "12"; })],
+      ["X2", righe.filter(function (r) { return r.p === "X2"; })],
+      ["Totale", righe]
+    ]) + '<div class="note">No Bet (non giocate): ' + nb + " · Da giocare ancora senza risultato: " + senza +
+      " · Quote DC stimate dalle quote 1X2: quella del bookmaker può essere un po' più bassa.</div></div>";
+
+    // resa per fascia di quota: usa tutti gli altri filtri ma non quello sulla quota
+    var senzaQ = filtra(D.archivio, { periodo: true, esito: true, noQuota: true });
+    var fm = fasciaMigliore(senzaQ);
+    h += '<div class="card"><h2>Resa per fascia di quota DC</h2><div class="best">';
+    if (fm.best) {
+      var inUtile = fm.best.roi > 0;
+      h += '<span>' + (inUtile ? "Fascia più redditizia con questi filtri: <b>" : "Nessuna fascia in utile con questi filtri; la meno negativa è <b>") +
+        nomeFascia(fm.best.lo, fm.best.hi) + "</b> — " + fm.best.g + " giocate, resa " +
+        pct(fm.best.resa) + ', ROI <b class="' + (inUtile ? "pos" : "neg") + '">' + pct(fm.best.roi) + "</b>, " + (inUtile ? "utile " : "perdita ") + eur(fm.best.u) + " puntando " + stake() + " a partita</span>" +
+        '<button class="btn"' + attr(fm.best.lo, fm.best.hi) + ">Applica come filtro</button>";
+    } else {
+      h += '<span class="muted">' + (fm.tot ? "Troppo poche partite per indicare una fascia." : "Nessuna partita con risultato.") + "</span>";
+    }
+    h += '</div><div class="wrap short"><table><thead><tr><th class="match">Quota DC</th><th>Giocate</th><th>Prese</th><th>% Resa</th>' +
+      '<th title="Resa minima per andare in pari con la quota media della fascia">Resa di pareggio</th><th>' + thU() + '</th><th>ROI</th></tr></thead><tbody>';
+    FASCE.forEach(function (f) {
+      var x = resa(senzaQ.filter(function (r) { return inFascia(r, f[0], f[1]); }));
+      if (!x.g) return;
+      var sel = quotaAttiva() && (st.qmin === "" || (f[0] != null && f[0] >= Number(st.qmin) - 1e-9)) && (st.qmax === "" || (f[1] != null && f[1] <= Number(st.qmax) + 1e-9));
+      h += '<tr class="click' + (sel ? " sel" : "") + '"' + attr(f[0], f[1]) + '><td class="match"><b>' + nomeFascia(f[0], f[1]) + "</b></td><td>" + x.g + "</td><td>" + x.p +
+        '</td><td class="' + (x.resa >= 1 / x.qm ? "pos" : "neg") + '">' + pct(x.resa) + "</td><td>" + pct(1 / x.qm) + "</td><td>" + eur(x.u) + "</td><td>" + pct(x.roi) + "</td></tr>";
+    });
+    h += '</tbody></table></div><div class="note">Tocca una fascia per usarla come filtro. La fascia più redditizia può unire più fasce vicine e conta solo se ha almeno ' +
+      fm.min + " giocate (il 5% delle " + fm.tot + ", minimo 10). Con poche partite il risultato può essere un caso: guardalo sempre insieme al numero di giocate.</div></div>";
+
+    var perLega = {};
+    righe.forEach(function (r) { (perLega[r.lg] = perLega[r.lg] || { c: r.c, r: [] }).r.push(r); });
+    var leghe = Object.keys(perLega).map(function (k) {
+      var x = resa(perLega[k].r); x.lg = k; x.c = perLega[k].c; x.nb = perLega[k].r.filter(function (r) { return r.p === "No Bet"; }).length; return x;
+    });
+    h += '<div class="card"><details><summary>Resa per campionato (' + leghe.length + ")</summary>" +
+      tabella("leghe", [
+        { k: "c", t: "Campionato", cls: "match", v: function (x) { return x.c; }, f: function (x) { return "<b>" + esc(x.c) + "</b>"; } },
+        { k: "g", t: "Giocate", v: function (x) { return x.g; } },
+        { k: "p", t: "Prese", v: function (x) { return x.p; } },
+        { k: "resa", t: "% Resa", v: function (x) { return x.resa; }, f: function (x) { return pct(x.resa); } },
+        { k: "u", t: thU(), v: function (x) { return x.u; }, f: function (x) { return eur(x.u); } },
+        { k: "roi", t: "ROI", v: function (x) { return x.roi; }, f: function (x) { return pct(x.roi); } },
+        { k: "nb", t: "No Bet", v: function (x) { return x.nb; } }
+      ], leghe, { sort: { k: "g", asc: false } }) + "</details></div>";
+
+    var cols = [colMatch].concat(colSegni(), [
+      { k: "dx2", t: "X-2", v: function (r) { return r.s[1] - r.s[2]; } },
+      colPron,
+      { k: "ris", t: "Risultato", v: function (r) { return r.gc != null ? r.gc + ":" + r.gf : r.e; },
+        f: function (r) { return r.gc != null ? r.gc + " – " + r.gf : r.e ? '<span title="Esito ricavato dalla classifica">' + esc(r.e) + "*</span>" : ""; } },
+      { k: "ok", t: "Esito", v: function (r) { return r.ok; }, f: function (r) { return r.ok === 1 ? '<span class="ok">✓</span>' : r.ok === 0 ? '<span class="ko">✗</span>' : ""; } },
+      { k: "qdc", t: "Q DC", v: function (r) { return r.qdc; }, f: function (r) { return r.qdc == null ? "" : odd(r.qdc, "", r.ok === 1 ? "hl" : ""); } },
+      { k: "v", t: "Vincita", v: vincita, f: function (r) { return eur(vincita(r)); } },
+      colMet
+    ]);
+    h += '<div class="card"><h2>Partite (' + righe.length + ')</h2>' + tabella("arch", cols, righe, { sort: { k: "d", asc: false }, limit: 300 }) +
+      '<div class="note">* esito ricavato dal confronto delle classifiche: il sito non ha pubblicato il punteggio.</div></div>';
+    view.innerHTML = h;
+  }
+
+  function vistaMetodi() {
+    var arch = filtra(D.archivio, { periodo: true, noPron: true, noMet: true });
+    var archNoQ = filtra(D.archivio, { periodo: true, noPron: true, noMet: true, noQuota: true });
+    var prog = filtra(D.pronostici, { noPron: true, noMet: true });
+    var righe = Object.keys(D.metodi).map(function (k) {
+      var m = Number(k), dentro = function (r) { return (r.m || []).indexOf(m) >= 0; };
+      var a = arch.filter(dentro), x = resa(a), sto = D.metodi[k].storico;
+      x.m = m; x.regola = D.metodi[k].regola; x.n = a.length;
+      x.oggi = prog.filter(function (r) { return dentro(r) && r.d === OGGI && r.p !== "No Bet"; }).length;
+      x.prog = prog.filter(function (r) { return dentro(r) && r.p !== "No Bet"; }).length;
+      x.fm = fasciaMigliore(archNoQ.filter(dentro)).best;
+      x.sto = sto[0] / sto[1]; x.stoT = sto[0] + " su " + sto[1];
+      return x;
+    });
+    var h = avvisoQuota() + '<div class="card"><h2>I 14 metodi</h2>' + tabella("met", [
+      { k: "m", t: "Metodo", cls: "match", v: function (x) { return x.m; }, f: function (x) { return "<b>Metodo " + x.m + "</b><small>" + esc(x.regola) + "</small>"; } },
+      { k: "oggi", t: "Da giocare oggi", v: function (x) { return x.oggi; }, f: function (x) { return x.oggi ? "<b>" + x.oggi + "</b>" : '<span class="muted">0</span>'; } },
+      { k: "prog", t: "In programma", v: function (x) { return x.prog; } },
+      { k: "g", t: "Giocate", v: function (x) { return x.g; } },
+      { k: "p", t: "Prese", v: function (x) { return x.p; } },
+      { k: "resa", t: "% Resa", v: function (x) { return x.resa; }, f: function (x) { return pct(x.resa); } },
+      { k: "u", t: thU(), v: function (x) { return x.u; }, f: function (x) { return eur(x.u); } },
+      { k: "roi", t: "ROI", v: function (x) { return x.roi; }, f: function (x) { return pct(x.roi); } },
+      { k: "fm", t: "Fascia quota migliore", title: "Fascia di quota DC con il ROI più alto per questo metodo", v: function (x) { return x.fm ? x.fm.roi : null; },
+        f: function (x) {
+          return x.fm ? '<button class="lnk" data-fm="' + x.m + '"' + attr(x.fm.lo, x.fm.hi) + ">" + nomeFascia(x.fm.lo, x.fm.hi) + '</button><small class="sub">ROI <span class="' + (x.fm.roi > 0 ? "pos" : "neg") + '">' +
+            pct(x.fm.roi) + "</span>" + " · " + x.fm.p + " su " + x.fm.g + "</small>" : '<span class="muted">–</span>';
+        } },
+      { k: "sto", t: "Storico 2009-10", v: function (x) { return x.sto; }, f: function (x) { return x.stoT + ' <span class="muted">(' + pct(x.sto) + ")</span>"; } }
+    ], righe, { sort: { k: "m", asc: true }, short: true, rowAttr: function (x) { return ' class="click" data-met="' + x.m + '"'; } }) +
+      '<div class="note">Si gioca sempre la DC del metodo padre; una partita può rientrare in più metodi. Tocca un metodo per vedere le sue partite in programma; tocca la sua fascia di quota migliore per vederne il dettaglio in Archivio. ' +
+      "La fascia migliore non tiene conto del filtro quota e serve almeno il 5% delle giocate del metodo (minimo 10). " +
+      "Lo storico conta le No Bet tra le non prese, come nel foglio Metodi originale.</div></div>";
+    view.innerHTML = h;
+    view.querySelectorAll("tr[data-met]").forEach(function (tr) {
+      tr.addEventListener("click", function () { st.met = tr.getAttribute("data-met"); st.pron = "gioc"; st.giorno = "tutti"; setTab("pron"); });
+    });
+  }
+
+  function draw() {
+    if (st.tab === "pron") vistaPronostici(); else if (st.tab === "arch") vistaArchivio(); else vistaMetodi();
+    wireTables(); wireQuota(); aggiornaToggle();
+  }
+  function setTab(t) {
+    st.tab = t; save("tab", t); limits = {};
+    document.querySelectorAll("nav button").forEach(function (b) { b.classList.toggle("on", b.getAttribute("data-tab") === t); });
+    drawFilters(); draw();
+  }
+  document.querySelectorAll("nav button").forEach(function (b) {
+    b.addEventListener("click", function () { setTab(b.getAttribute("data-tab")); });
+  });
+  setTab(st.tab);
 })();
 </script>
 </body>
