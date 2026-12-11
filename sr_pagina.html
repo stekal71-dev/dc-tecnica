@@ -167,7 +167,10 @@ input[type="search"] { font: 500 14px Inter, sans-serif; color: var(--text); bac
     <div class="card"><h2>Tutti i segnali X</h2><div class="wrap"><table id="tb-segnali"></table></div></div>
   </section>
 </main>
-<script src="dati.js"></script>
+<script>
+  // dati sempre freschi: GitHub Pages fa tenere i file al browser per 10 minuti
+  document.write('<script src="dati.js?t=' + Date.now() + '"><\/script>');
+</script>
 <script>
 (function () {
   var D = window.DATI || { partite: [], segnali: [], regola: {} };
@@ -555,30 +558,39 @@ input[type="search"] { font: 500 14px Inter, sans-serif; color: var(--text); bac
     var costruisci = function () {
       var tutte = (storico || []).concat(D.partite).slice().sort(function (a, b) {
         return a.d < b.d ? -1 : a.d > b.d ? 1 : (a.o || "99:99") < (b.o || "99:99") ? -1 : (a.o || "99:99") > (b.o || "99:99") ? 1 : 0; });
-      var wb = new ExcelJS.Workbook(), ws = wb.addWorksheet("Partite", { views: [{ state: "frozen", ySplit: 1 }] });
+      var wb = new ExcelJS.Workbook();
       var eur = '#,##0.00 "€"', q2 = "0.00";
-      ws.columns = [["Date", 11, "dd/mm/yyyy"], ["Cat", 8], ["Home", 24], ["Away", 24], ["1", 6, q2], ["X", 6, q2], ["2", 6, q2], ["Pick", 6],
-        ["Strategia", 19], ["ora", 7, "hh:mm"], ["quota", 7, q2], ["Ris", 5], ["Ris", 5], ["Stake", 11, eur], ["BKM", 11],
-        ["Profit", 12, eur], ["X", 6, q2], ["Profit", 12, eur]].map(function (c) {
-        return { header: c[0], width: c[1], style: c[2] ? { numFmt: c[2] } : {} }; });
-      tutte.forEach(function (p) {
-        var sr = p.sr || [], conc = p.gh != null && p.ga != null, d = p.d.split("-");
-        var ora = /^\d{1,2}:\d{2}$/.test(p.o || "") ? (+p.o.split(":")[0] * 60 + +p.o.split(":")[1]) / 1440 : (p.o || null);
-        ws.addRow([new Date(Date.UTC(+d[0], d[1] - 1, +d[2])), p.lg || null, p.h, p.a, sr[0], sr[1], sr[2],
-          p.p === "1" || p.p === "2" ? +p.p : p.p, p.s, ora, p.k, conc ? p.gh : null, conc ? p.ga : null,
-          p.k != null ? p.st : null, p.bk || null, conc ? p.pp : null, p.qx, conc ? p.px : null]);
-      });
-      var testa = ws.getRow(1);
-      testa.eachCell(function (c) { c.font = { bold: true, color: { argb: "FFFFFFFF" }, size: 12 };
-        c.fill = { type: "pattern", pattern: "solid", fgColor: { argb: "FF006100" } }; c.alignment = { horizontal: "center" }; });
-      ws.eachRow(function (row, i) {
-        if (i === 1) return;
-        row.eachCell({ includeEmpty: true }, function (c, n) {
-          c.alignment = { horizontal: n === 3 || n === 4 ? "left" : "center" };
-          if ((n === 16 || n === 18) && typeof c.value === "number") c.font = { color: { argb: c.value > 0 ? "FF006100" : c.value < 0 ? "FFC00000" : "FF000000" } };
+      var foglio = function (nome, lst) {
+        var ws = wb.addWorksheet(nome, { views: [{ state: "frozen", ySplit: 1 }] });
+        ws.columns = [["Date", 11, "dd/mm/yyyy"], ["Cat", 8], ["Home", 24], ["Away", 24], ["1", 6, q2], ["X", 6, q2], ["2", 6, q2], ["Pick", 6],
+          ["Strategia", 19], ["ora", 7, "hh:mm"], ["quota", 7, q2], ["Ris", 5], ["Ris", 5], ["Stake", 11, eur], ["BKM", 11],
+          ["Profit", 12, eur], ["X", 6, q2], ["Profit", 12, eur], ["Regola X", 16]].map(function (c) {
+          return { header: c[0], width: c[1], style: c[2] ? { numFmt: c[2] } : {} }; });
+        lst.forEach(function (p) {
+          var sr = p.sr || [], conc = p.gh != null && p.ga != null, d = p.d.split("-");
+          var ora = /^\d{1,2}:\d{2}$/.test(p.o || "") ? (+p.o.split(":")[0] * 60 + +p.o.split(":")[1]) / 1440 : (p.o || null);
+          var row = ws.addRow([new Date(Date.UTC(+d[0], d[1] - 1, +d[2])), p.lg || null, p.h, p.a, sr[0], sr[1], sr[2],
+            p.p === "1" || p.p === "2" ? +p.p : p.p, p.s, ora, p.k, conc ? p.gh : null, conc ? p.ga : null,
+            p.k != null ? p.st : null, p.bk || null, conc ? p.pp : null, p.qx, conc ? p.px : null,
+            p.x ? (p.s === "Toky2" ? "GIOCA X Toky2" : "GIOCA X") : null]);
+          if (p.x) row.eachCell({ includeEmpty: true }, function (c) {
+            c.fill = { type: "pattern", pattern: "solid", fgColor: { argb: p.s === "Toky2" ? "FFFFC000" : "FFFCE4D6" } }; });
         });
-      });
-      ws.autoFilter = { from: "A1", to: "R1" };
+        var testa = ws.getRow(1);
+        testa.eachCell(function (c) { c.font = { bold: true, color: { argb: "FFFFFFFF" }, size: 12 };
+          c.fill = { type: "pattern", pattern: "solid", fgColor: { argb: "FF006100" } }; c.alignment = { horizontal: "center" }; });
+        ws.eachRow(function (row, i) {
+          if (i === 1) return;
+          row.eachCell({ includeEmpty: true }, function (c, n) {
+            c.alignment = { horizontal: n === 3 || n === 4 ? "left" : "center" };
+            if ((n === 16 || n === 18) && typeof c.value === "number") c.font = { color: { argb: c.value > 0 ? "FF006100" : c.value < 0 ? "FFC00000" : "FF000000" } };
+          });
+        });
+        ws.autoFilter = { from: "A1", to: "S1" };
+      };
+      foglio("Partite", tutte);
+      foglio("Toky2 X", tutte.filter(function (p) { return p.x && p.s === "Toky2"; }));
+      foglio("Regola X tutte", tutte.filter(function (p) { return p.x; }));
       wb.xlsx.writeBuffer().then(function (buf) {
         var a = document.createElement("a");
         a.href = URL.createObjectURL(new Blob([buf], { type: "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet" }));
