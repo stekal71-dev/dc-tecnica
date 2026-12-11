@@ -609,6 +609,14 @@ def scrivi_pagina(cartella, st, stake, nomi=()):
     dati = {"aggiornato": now().strftime("%d/%m/%Y %H:%M"), "oggi": today,
             "regola": {"q1min": Q1_MIN, "q1max": Q1_MAX, "qxmax": QX_MAX}, "strategie": list(nomi),
             "partite": partite, "segnali": segnali}
+    # classifica del momento (solo da osservare): storico dal 2020 + partite di GitHub
+    try:
+        import sr_rotazione
+        primo = min((p["d"] for p in partite), default="9999")
+        storico = [r for r in sr_rotazione.leggi_storico(os.path.join(cartella, "storico.js")) if r["d"] < primo]
+        dati["rotazione"] = sr_rotazione.calcola(storico + partite, today)
+    except Exception as e:  # noqa: BLE001  (e' un di piu': non deve fermare la pagina)
+        print(f"Classifica del momento: errore - {e}")
     os.makedirs(cartella, exist_ok=True)
     with open(os.path.join(cartella, "dati.js"), "w", encoding="utf-8") as f:
         f.write("window.DATI = " + json.dumps(dati, ensure_ascii=False, separators=(",", ":")) + ";\n")

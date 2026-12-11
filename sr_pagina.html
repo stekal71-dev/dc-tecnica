@@ -97,6 +97,13 @@ input[type="date"] { font: 500 14px Inter, sans-serif; color: var(--text); backg
 :root[data-theme="dark"] input[type="date"] { color-scheme: dark; }
 .reset { border: 1px solid var(--line); background: transparent; color: var(--muted); border-radius: 10px; padding: 8px 12px; font: 600 13px Inter, sans-serif; cursor: pointer; }
 .reset:hover { color: var(--text); }
+.toky-box { border-color: var(--accent); box-shadow: var(--glow, var(--shadow)); }
+.toky-box h2 { color: var(--accent); }
+.toky-vuoto { padding: 14px 16px; color: var(--muted); }
+.toky-riga { display: flex; flex-wrap: wrap; gap: 6px 16px; align-items: center; padding: 12px 16px; border-bottom: 1px solid var(--line); }
+.toky-riga:last-child { border-bottom: 0; }
+.toky-riga .big { font: 700 18px/1.2 "Barlow Condensed", sans-serif; }
+.toky-stato { padding: 10px 16px; font-size: 13px; color: var(--muted); border-top: 1px solid var(--line); }
 .empty { padding: 24px 16px; text-align: center; color: var(--muted); }
 @media (max-width: 640px) { .step { grid-template-columns: 1fr; gap: 4px; } h1 { font-size: 22px; } }
 </style>
@@ -107,10 +114,11 @@ input[type="date"] { font: 500 14px Inter, sans-serif; color: var(--text); backg
     <div class="logo"><div class="badge">SR</div><div><h1>SR <span>Partite</span></h1><div class="upd" id="upd"></div></div></div>
     <div class="tools"><button type="button" class="tema" id="b-excel">Scarica archivio Excel</button><a href="../">DC Tecnica</a><button class="tema" id="tema" type="button">Tema</button></div>
   </div>
-  <nav><button class="on" data-tab="partite" type="button">Partite</button><button data-tab="segnali" type="button">Segnali X</button><button data-tab="archivio" type="button">Archivio e resa</button></nav>
+  <nav><button class="on" data-tab="partite" type="button">Partite</button><button data-tab="segnali" type="button">Segnali X</button><button data-tab="archivio" type="button">Archivio e resa</button><button data-tab="classifica" type="button">Classifica del momento</button></nav>
 </header>
 <main>
   <section id="tab-partite">
+    <div class="card toky-box"><h2>Toky2 · gioca X</h2><div id="toky-oggi"></div></div>
     <div class="filters">
       <label>Giorno <select id="f-giorno"></select></label>
       <label>Strategia <select id="f-strat"></select></label>
@@ -120,6 +128,16 @@ input[type="date"] { font: 500 14px Inter, sans-serif; color: var(--text); backg
     </div>
     <div class="card"><h2 id="t-partite">Partite</h2><div class="wrap"><table id="tb-partite"></table></div>
       <p class="note" id="n-regola"></p></div>
+  </section>
+  <section id="tab-classifica" hidden>
+    <div class="card"><h2>Classifica del momento · solo da osservare</h2>
+      <p class="note">Ogni mese il sistema cerca, tra migliaia di combinazioni (strategia, segno, range di quote SR, giocare il consigliato o la X),
+      le 20 che hanno reso di piu' negli ultimi <b id="c-fin"></b> mesi. Qui vedi quanto <b>promettevano</b> e quanto hanno <b>reso davvero</b> nel mese dopo.
+      Non e' un consiglio di gioco: serve a capire quanto ci si puo' fidare delle combinazioni "vincenti".</p>
+      <div class="kpis" id="c-kpi"></div></div>
+    <div class="card"><h2 id="c-tit-top">Le 20 combinazioni di questo mese</h2><div class="wrap"><table id="c-top"></table></div></div>
+    <div class="card"><h2>Partite in arrivo che rientrano nella classifica</h2><div class="wrap"><table id="c-oggi"></table></div></div>
+    <div class="card"><h2>Mese per mese: promesso contro reale</h2><div class="wrap"><table id="c-storia"></table></div></div>
   </section>
   <section id="tab-archivio" hidden>
     <div class="filters">
@@ -178,12 +196,12 @@ input[type="date"] { font: 500 14px Inter, sans-serif; color: var(--text); backg
   var tabs = document.querySelectorAll("nav button");
   function apri(t) {
     tabs.forEach(function (b) { b.classList.toggle("on", b.dataset.tab === t); });
-    ["partite", "segnali", "archivio"].forEach(function (k) { $("tab-" + k).hidden = t !== k; });
+    ["partite", "segnali", "archivio", "classifica"].forEach(function (k) { $("tab-" + k).hidden = t !== k; });
     salva("sr_tab", t);
   }
   tabs.forEach(function (b) { b.onclick = function () { apri(b.dataset.tab); }; });
   var tab0 = leggi("sr_tab", "partite");
-  apri(["partite", "segnali", "archivio"].indexOf(tab0) >= 0 ? tab0 : "partite");
+  apri(["partite", "segnali", "archivio", "classifica"].indexOf(tab0) >= 0 ? tab0 : "partite");
 
   // filtri
   var giorni = Array.from(new Set(D.partite.map(function (p) { return p.d; }))).sort().reverse();
@@ -418,6 +436,75 @@ input[type="date"] { font: 500 14px Inter, sans-serif; color: var(--text); backg
   }
   ["a-dal", "a-al", "a-strat", "a-pick", "a-x"].forEach(function (id) { $(id).onchange = disegnaArchivio; });
   $("a-reset").onclick = function () { $("a-dal").value = $("a-al").value = $("a-strat").value = $("a-pick").value = ""; $("a-x").checked = false; disegnaArchivio(); };
+  // ---------- Riquadro Toky2 · gioca X (sempre in cima alla scheda Partite)
+  (function () {
+    var prossimi = D.partite.filter(function (p) { return p.x && p.s === "Toky2" && p.d >= D.oggi; });
+    var altri = D.partite.filter(function (p) { return p.x && p.s !== "Toky2" && p.d >= D.oggi; });
+    var h = prossimi.length ? prossimi.map(function (p) {
+      var finita = p.gh != null && p.ga != null;
+      return '<div class="toky-riga"><span class="pill gioca">GIOCA X</span><span class="big">' + esc(p.h) + " – " + esc(p.a) + "</span>" +
+        "<span>" + esc(nomeGiorno(p.d)) + (p.o ? " · ore " + esc(p.o) : "") + (p.lg ? " · " + esc(p.lg) : "") + "</span>" +
+        "<span>quota X <b>" + f2(p.qx) + "</b> · quota 1 " + f2(p.k) + (p.bk ? " (" + esc(p.bk) + ")" : "") + "</span>" +
+        (finita ? "<span><b>" + p.gh + "-" + p.ga + "</b></span>" : "") + "</div>";
+    }).join("") : '<div class="toky-vuoto">Oggi e nei prossimi giorni <b>nessuna partita Toky2 da giocare X</b>. ' +
+      "Il sistema ricontrolla da solo ogni 1–2 ore: se compare, la vedi qui.</div>";
+    if (altri.length) h += '<div class="toky-stato">Altre strategie con la stessa regola (meno affidabili): ' +
+      altri.map(function (p) { return esc(p.s) + ": " + esc(p.h) + " – " + esc(p.a); }).join(" · ") + "</div>";
+    var tk = (D.segnali || []).filter(function (x) { return x.strategy === "Toky2" && x.h != null && x.a != null; });
+    var prof = tk.reduce(function (t, x) { return t + (x.h === x.a ? x.qx - 1 : -1); }, 0);
+    h += '<div class="toky-stato">Verifica su carta: <b>' + tk.length + " / 80</b> giocate Toky2 concluse" +
+      (tk.length ? " · ROI " + pct(prof / tk.length * 100) : "") + " · dettagli nella scheda Segnali X</div>";
+    $("toky-oggi").innerHTML = h;
+  })();
+
+  // ---------- Classifica del momento
+  (function () {
+    var C = D.rotazione;
+    if (!C) { $("c-kpi").innerHTML = '<div class="empty">Classifica non ancora calcolata</div>'; return; }
+    $("c-fin").textContent = C.finestra;
+    var T = C.totale || {};
+    $("c-kpi").innerHTML = [["Mesi controllati", C.storia.filter(function (x) { return !x.in_corso; }).length],
+      ["Giocate simulate", (T.giocate || 0).toLocaleString("it-IT")],
+      ["ROI promesso (media)", T.promesso == null ? "–" : pct(T.promesso), sgn(T.promesso)],
+      ["ROI reale nel mese dopo", T.reale == null ? "–" : pct(T.reale), sgn(T.reale)]]
+      .map(function (k) { return '<div class="kpi"><span>' + k[0] + '</span><b class="' + (k[2] || "") + '">' + k[1] + "</b></div>"; }).join("");
+    var nomeCampo = { own: "quota SR del consigliato", opp: "quota SR del segno opposto", ox: "quota SR della X" };
+    var rng = function (c) { return c.b >= 99 ? "da " + f2(c.a) + " in su" : c.a <= 1 ? "sotto " + f2(c.b) : "da " + f2(c.a) + " a " + f2(c.b); };
+    var descr = function (c) { return (c.s === "*" ? "Tutte le strategie" : esc(c.s)) + " · consigliato " + c.p + " · " + nomeCampo[c.campo] + " " + rng(c); };
+    var mesiN = ["gennaio", "febbraio", "marzo", "aprile", "maggio", "giugno", "luglio", "agosto", "settembre", "ottobre", "novembre", "dicembre"];
+    var nomeMese = function (m) { return mesiN[+m.slice(5) - 1] + " " + m.slice(0, 4); };
+    $("c-tit-top").textContent = "Le " + C.top.length + " combinazioni di " + nomeMese(C.mese);
+    $("c-top").innerHTML = "<thead><tr><th>#</th><th class='l'>Combinazione</th><th>Giocata</th><th>Partite negli ultimi " + C.finestra +
+      " mesi</th><th>ROI passato</th></tr></thead><tbody>" + C.top.map(function (c, i) {
+        return "<tr><td>" + (i + 1) + '</td><td class="l">' + descr(c) + "</td><td><b>" + (c.gioco === "X" ? "X" : "consigliato") +
+          "</b></td><td>" + c.n + '</td><td class="' + sgn(c.roi) + '">' + pct(c.roi) + "</td></tr>"; }).join("") + "</tbody>";
+    var dentro = function (p, c) {
+      if (c.s !== "*" && c.s !== p.s) return false;
+      if (p.p !== c.p) return false;
+      var sr = p.sr || [], v = c.campo === "ox" ? sr[1] : c.campo === "own" ? (p.p === "1" ? sr[0] : sr[2]) : (p.p === "1" ? sr[2] : sr[0]);
+      return v != null && v >= c.a && v < c.b;
+    };
+    var arrivo = [];
+    D.partite.filter(function (p) { return p.d >= D.oggi; }).forEach(function (p) {
+      var hit = C.top.filter(function (c) { return dentro(p, c); });
+      if (hit.length) arrivo.push([p, hit]);
+    });
+    $("c-oggi").innerHTML = !arrivo.length ? '<tbody><tr><td class="empty">Nessuna partita in arrivo rientra nelle 20 combinazioni</td></tr></tbody>' :
+      "<thead><tr><th>Data</th><th>Ora</th><th class='l'>Partita</th><th>Strategia</th><th>Cons.</th><th>Giocata indicata</th><th>Combinazioni</th></tr></thead><tbody>" +
+      arrivo.map(function (a) {
+        var p = a[0], g = Array.from(new Set(a[1].map(function (c) { return c.gioco === "X" ? "X" : p.p; })));
+        return "<tr><td>" + giorno(p.d).slice(0, 5) + "</td><td>" + esc(p.o || "") + '</td><td class="l match"><b>' + esc(p.h) + " – " + esc(p.a) +
+          "</b></td><td>" + esc(p.s) + "</td><td>" + esc(p.p) + "</td><td><b>" + g.join(" / ") + "</b> <small class='sub'>solo osservazione</small></td><td>" +
+          a[1].map(function (c) { return "#" + (C.top.indexOf(c) + 1); }).join(" ") + "</td></tr>";
+      }).join("") + "</tbody>";
+    $("c-storia").innerHTML = "<thead><tr><th class='l'>Mese</th><th>ROI promesso</th><th>Giocate</th><th>ROI reale</th><th>Profitto (unita')</th></tr></thead><tbody>" +
+      C.storia.slice().reverse().map(function (x) {
+        return "<tr><td class='l'><b>" + nomeMese(x.mese) + "</b>" + (x.in_corso ? " <small class='sub'>in corso</small>" : "") + '</td><td class="' + sgn(x.promesso) + '">' +
+          pct(x.promesso) + "</td><td>" + x.giocate + '</td><td class="' + sgn(x.reale) + '">' + (x.reale == null ? "" : pct(x.reale)) +
+          '</td><td class="' + sgn(x.profitto) + '">' + (x.profitto > 0 ? "+" : "") + x.profitto.toFixed(2).replace(".", ",") + "</td></tr>";
+      }).join("") + "</tbody>";
+  })();
+
   if (!$("tab-archivio").hidden) caricaStorico(disegnaArchivio); else disegnaArchivio();
   document.querySelector('nav button[data-tab="archivio"]').addEventListener("click", function () { caricaStorico(disegnaArchivio); });
 
