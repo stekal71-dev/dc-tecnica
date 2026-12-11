@@ -1,5 +1,5 @@
 {
-"scaricato": "2026-12-10T21:05:17",
+"scaricato": "2026-12-11T07:40:48",
 "partite": [
 {
 "casa": "Peru",
@@ -290,6 +290,16 @@
 "gf": 4,
 "htc": 0,
 "htf": 2
+},
+{
+"casa": "Green Mamba",
+"fuori": "Amawele",
+"paese": "Eswatini",
+"lega": "Premier League",
+"gc": 6,
+"gf": 0,
+"htc": null,
+"htf": null
 },
 {
 "casa": "Al Sharq",
@@ -622,6 +632,16 @@
 "htf": 0
 },
 {
+"casa": "Tabankulu",
+"fuori": "PPK Professionals",
+"paese": "Eswatini",
+"lega": "Premier League",
+"gc": 2,
+"gf": 0,
+"htc": null,
+"htf": null
+},
+{
 "casa": "Al Shabab Al Managil",
 "fuori": "Merreikh Kosti",
 "paese": "Sudan",
@@ -752,6 +772,16 @@
 "htf": 1
 },
 {
+"casa": "Ponténégrine",
+"fuori": "KFA",
+"paese": "Congo",
+"lega": "Ligue 1",
+"gc": 1,
+"gf": 2,
+"htc": null,
+"htf": null
+},
+{
 "casa": "France U17",
 "fuori": "Italy U17",
 "paese": "World",
@@ -850,6 +880,16 @@
 "gf": 2,
 "htc": 1,
 "htf": 0
+},
+{
+"casa": "Neom SC W",
+"fuori": "Al Nassr W",
+"paese": "Saudi-Arabia",
+"lega": "Premier League Women",
+"gc": 1,
+"gf": 3,
+"htc": null,
+"htf": null
 },
 {
 "casa": "Maccabi Yavne",
@@ -1102,6 +1142,16 @@
 "htf": 0
 },
 {
+"casa": "Abu Qair Semad",
+"fuori": "Smouha SC",
+"paese": "Egypt",
+"lega": "Premier League",
+"gc": 1,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
 "casa": "Ghazl El Mehalla",
 "fuori": "Al Ahly",
 "paese": "Egypt",
@@ -1110,6 +1160,236 @@
 "gf": 2,
 "htc": 1,
 "htf": 1
+},
+{
+"casa": "MC Alger",
+"fuori": "ES Setif",
+"paese": "Algeria",
+"lega": "Ligue 1",
+"gc": 1,
+"gf": 1,
+"htc": 0,
+"htf": 1
+},
+{
+"casa": "Orleans",
+"fuori": "Caen",
+"paese": "France",
+"lega": "Ligue 3",
+"gc": 4,
+"gf": 2,
+"htc": 1,
+"htf": 2
+},
+{
+"casa": "Leicester",
+"fuori": "Sheffield Wednesday",
+"paese": "England",
+"lega": "League One",
+"gc": 2,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "AC Milan",
+"fuori": "Sunderland",
+"paese": "World",
+"lega": "UEFA Europa League",
+"gc": 3,
+"gf": 0,
+"htc": 3,
+"htf": 0
+},
+{
+"casa": "Bayer Leverkusen",
+"fuori": "Beşiktaş",
+"paese": "World",
+"lega": "UEFA Europa League",
+"gc": 4,
+"gf": 0,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Benfica",
+"fuori": "OFI",
+"paese": "World",
+"lega": "UEFA Europa League",
+"gc": 6,
+"gf": 1,
+"htc": 3,
+"htf": 0
+},
+{
+"casa": "Bournemouth",
+"fuori": "Plzen",
+"paese": "World",
+"lega": "UEFA Europa League",
+"gc": 2,
+"gf": 3,
+"htc": 2,
+"htf": 1
+},
+{
+"casa": "Lech Poznan",
+"fuori": "Ferencvarosi TC",
+"paese": "World",
+"lega": "UEFA Europa League",
+"gc": 2,
+"gf": 1,
+"htc": 1,
+"htf": 1
+},
+{
+"casa": "Levski Sofia",
+"fuori": "Lillestrom",
+"paese": "World",
+"lega": "UEFA Europa League",
+"gc": 3,
+"gf": 3,
+"htc": 1,
+"htf": 1
+},
+{
+"casa": "Lyon",
+"fuori": "Union St. Gilloise",
+"paese": "World",
+"lega": "UEFA Europa League",
+"gc": 2,
+"gf": 2,
+"htc": 1,
+"htf": 1
+},
+{
+"casa": "Real Sociedad",
+"fuori": "Torreense",
+"paese": "World",
+"lega": "UEFA Europa League",
+"gc": 3,
+"gf": 2,
+"htc": 0,
+"htf": 1
+},
+{
+"casa": "Red Bull Salzburg",
+"fuori": "Sparta Praha",
+"paese": "World",
+"lega": "UEFA Europa League",
+"gc": 1,
+"gf": 0,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Aarhus",
+"fuori": "Twente",
+"paese": "World",
+"lega": "UEFA Europa Conference League",
+"gc": 1,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Brighton",
+"fuori": "Monaco",
+"paese": "World",
+"lega": "UEFA Europa Conference League",
+"gc": 2,
+"gf": 2,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Egnatia Rrogozhinë",
+"fuori": "Kauno Žalgiris",
+"paese": "World",
+"lega": "UEFA Europa Conference League",
+"gc": 3,
+"gf": 1,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "HNK Hajduk Split",
+"fuori": "FC Nordsjaelland",
+"paese": "World",
+"lega": "UEFA Europa Conference League",
+"gc": 0,
+"gf": 4,
+"htc": 0,
+"htf": 2
+},
+{
+"casa": "Heart Of Midlothian",
+"fuori": "Borac Banja Luka",
+"paese": "World",
+"lega": "UEFA Europa Conference League",
+"gc": 1,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Mjallby AIF",
+"fuori": "Pafos",
+"paese": "World",
+"lega": "UEFA Europa Conference League",
+"gc": 0,
+"gf": 1,
+"htc": 0,
+"htf": 1
+},
+{
+"casa": "St. Truiden",
+"fuori": "Ajax",
+"paese": "World",
+"lega": "UEFA Europa Conference League",
+"gc": 2,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "FC Thun",
+"fuori": "Gent",
+"paese": "World",
+"lega": "UEFA Europa Conference League",
+"gc": 2,
+"gf": 3,
+"htc": 2,
+"htf": 2
+},
+{
+"casa": "Colo Colo",
+"fuori": "O'Higgins",
+"paese": "Chile",
+"lega": "Copa Chile",
+"gc": 3,
+"gf": 0,
+"htc": 2,
+"htf": 0
+},
+{
+"casa": "Universidad de Chile",
+"fuori": "Coquimbo Unido",
+"paese": "Chile",
+"lega": "Copa Chile",
+"gc": 3,
+"gf": 0,
+"htc": 2,
+"htf": 0
+},
+{
+"casa": "Xelajú",
+"fuori": "Antigua GFC",
+"paese": "Guatemala",
+"lega": "Liga Nacional",
+"gc": 3,
+"gf": 0,
+"htc": 1,
+"htf": 0
 }
 ]
 }
