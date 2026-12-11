@@ -104,6 +104,8 @@ input[type="date"] { font: 500 14px Inter, sans-serif; color: var(--text); backg
 .toky-riga:last-child { border-bottom: 0; }
 .toky-riga .big { font: 700 18px/1.2 "Barlow Condensed", sans-serif; }
 .toky-stato { padding: 10px 16px; font-size: 13px; color: var(--muted); border-top: 1px solid var(--line); }
+.pager { display: flex; gap: 12px; align-items: center; justify-content: center; padding: 12px 16px; color: var(--muted); font-size: 13px; flex-wrap: wrap; }
+input[type="search"] { font: 500 14px Inter, sans-serif; color: var(--text); background: var(--panel2); border: 1px solid var(--line); border-radius: 10px; padding: 8px 10px; width: 160px; }
 .empty { padding: 24px 16px; text-align: center; color: var(--muted); }
 @media (max-width: 640px) { .step { grid-template-columns: 1fr; gap: 4px; } h1 { font-size: 22px; } }
 </style>
@@ -146,11 +148,15 @@ input[type="date"] { font: 500 14px Inter, sans-serif; color: var(--text); backg
       <label>Strategia <select id="a-strat"></select></label>
       <label>Consigliato <select id="a-pick"><option value="">Tutti</option><option>1</option><option>X</option><option>2</option></select></label>
       <label class="chk"><input type="checkbox" id="a-x"> solo GIOCA X</label>
+      <label>Squadra <input type="search" id="a-cerca" placeholder="es. Palermo"></label>
       <button type="button" class="reset" id="a-reset">Azzera</button>
     </div>
     <div class="card"><h2 id="a-tit">Resa</h2><div class="kpis" id="a-kpi"></div>
       <p class="note">Solo partite concluse e con la quota del bookmaker. "Segno SR" = giocare il consigliato di soccer-rating; "X" = giocare sempre il pareggio. Stake fisso.</p></div>
     <div class="card"><h2>Per strategia</h2><div class="wrap"><table id="a-strategie"></table></div></div>
+    <div class="card"><h2 id="a-tit-el">Tutte le partite</h2><div class="wrap"><table id="a-elenco"></table></div>
+      <div class="pager"><button type="button" class="reset" id="a-prec">‹ Più recenti</button><span id="a-pag"></span>
+      <button type="button" class="reset" id="a-succ">Più vecchie ›</button></div></div>
     <div class="card"><h2>Per mese</h2><div class="wrap"><table id="a-mesi"></table></div></div>
   </section>
   <section id="tab-segnali" hidden>
@@ -386,9 +392,11 @@ input[type="date"] { font: 500 14px Inter, sans-serif; color: var(--text); backg
     document.head.appendChild(sc);
   }
   function filtroA() {
-    var dal = $("a-dal").value, al = $("a-al").value, s = $("a-strat").value, pk = $("a-pick").value, sx = $("a-x").checked;
+    var dal = $("a-dal").value, al = $("a-al").value, s = $("a-strat").value, pk = $("a-pick").value, sx = $("a-x").checked,
+      q = ($("a-cerca").value || "").trim().toLowerCase();
     return concluse.filter(function (p) {
-      return (!dal || p.d >= dal) && (!al || p.d <= al) && (!s || p.s === s) && (!pk || p.p === pk) && (!sx || p.x);
+      return (!dal || p.d >= dal) && (!al || p.d <= al) && (!s || p.s === s) && (!pk || p.p === pk) && (!sx || p.x) &&
+        (!q || (p.h + " " + p.a).toLowerCase().indexOf(q) >= 0);
     });
   }
   function resa(lst) {
@@ -414,8 +422,34 @@ input[type="date"] { font: 500 14px Inter, sans-serif; color: var(--text); backg
       "<th>Profitto<small class='sub'>segno SR</small></th><th>ROI<small class='sub'>segno SR</small></th>" +
       "<th>Pareggi</th><th>%</th><th>Profitto<small class='sub'>sulla X</small></th><th>ROI<small class='sub'>sulla X</small></th></tr></thead><tbody>";
   };
+  var pagA = 0, PER_PAG = 100;
+  function disegnaElenco(lst) {
+    var ord = lst.slice().sort(function (a, b) { return a.d < b.d ? 1 : a.d > b.d ? -1 : (a.o || "") < (b.o || "") ? 1 : (a.o || "") > (b.o || "") ? -1 : 0; });
+    var pagine = Math.max(1, Math.ceil(ord.length / PER_PAG));
+    if (pagA >= pagine) pagA = pagine - 1;
+    var pezzo = ord.slice(pagA * PER_PAG, (pagA + 1) * PER_PAG);
+    $("a-tit-el").textContent = "Tutte le partite · " + ord.length.toLocaleString("it-IT");
+    $("a-pag").textContent = ord.length ? "Pagina " + (pagA + 1) + " di " + pagine + " (dalla più recente)" : "";
+    $("a-prec").disabled = pagA === 0; $("a-succ").disabled = pagA >= pagine - 1;
+    if (!pezzo.length) { $("a-elenco").innerHTML = '<tbody><tr><td class="empty">Nessuna partita con questi filtri</td></tr></tbody>'; return; }
+    $("a-elenco").innerHTML = "<thead><tr><th>Data</th><th>Ora</th><th>Cat.</th><th class='l'>Partita</th><th>Strategia</th><th>Cons.</th>" +
+      "<th>1<small class='sub'>SR</small></th><th>X<small class='sub'>SR</small></th><th>2<small class='sub'>SR</small></th>" +
+      "<th>Quota segno<small class='sub'>bookmaker</small></th><th>Quota X<small class='sub'>bookmaker</small></th><th>Ris.</th>" +
+      "<th>Stake</th><th>Profitto<small class='sub'>segno SR</small></th><th>Profitto<small class='sub'>sulla X</small></th></tr></thead><tbody>" +
+      pezzo.map(function (p) {
+        var sr = p.sr || [], e = esito(p.gh, p.ga);
+        var vinto = e && e === p.p;
+        return '<tr class="' + (p.s === "Toky2" && p.x ? "toky" : p.x ? "x" : "") + '"><td>' + giorno(p.d) + "</td><td>" + esc(p.o || "") + "</td><td>" + esc(p.lg || "") +
+          '</td><td class="l match"><b>' + esc(p.h) + " – " + esc(p.a) + "</b>" + (p.bk ? "<small>" + esc(p.bk) + "</small>" : "") +
+          "</td><td>" + esc(p.s) + "</td><td><b>" + esc(p.p) + "</b></td><td>" + f2(sr[0]) + "</td><td>" + f2(sr[1]) + "</td><td>" + f2(sr[2]) +
+          "</td><td><b>" + f2(p.k) + "</b></td><td><b>" + f2(p.qx) + '</b></td><td class="' + (e ? (vinto ? "res-w" : "res-l") : "") + '">' +
+          (e ? p.gh + "-" + p.ga : "") + "</td><td>" + eur(p.st) + '</td><td class="' + sgn(p.pp) + '">' + eur(p.pp, true) +
+          '</td><td class="' + sgn(p.px) + '">' + eur(p.px, true) + "</td></tr>";
+      }).join("") + "</tbody>";
+  }
   function disegnaArchivio() {
     var lst = filtroA(), r = resa(lst);
+    disegnaElenco(lst);
     $("a-tit").textContent = "Resa · " + r.n + " partite concluse";
     $("a-kpi").innerHTML = [["Partite", r.n], ["Vinte segno SR", r.vinte + (r.n ? " (" + perc(r.vinte, r.n) + ")" : "")], ["Stake totale", eur(r.st)],
       ["Profitto segno SR", eur(r.pp, true), sgn(r.pp)], ["ROI segno SR", r.roiS == null ? "–" : pct(r.roiS), sgn(r.roiS)],
@@ -434,8 +468,11 @@ input[type="date"] { font: 500 14px Inter, sans-serif; color: var(--text); backg
     $("a-mesi").innerHTML = testaResa("Mese") + Object.keys(m).sort().reverse()
       .map(function (k) { return rigaResa(mesi[+k.slice(5) - 1] + " " + k.slice(0, 4), resa(m[k])); }).join("") + "</tbody>";
   }
-  ["a-dal", "a-al", "a-strat", "a-pick", "a-x"].forEach(function (id) { $(id).onchange = disegnaArchivio; });
-  $("a-reset").onclick = function () { $("a-dal").value = $("a-al").value = $("a-strat").value = $("a-pick").value = ""; $("a-x").checked = false; disegnaArchivio(); };
+  ["a-dal", "a-al", "a-strat", "a-pick", "a-x"].forEach(function (id) { $(id).onchange = function () { pagA = 0; disegnaArchivio(); }; });
+  var tCerca; $("a-cerca").oninput = function () { clearTimeout(tCerca); tCerca = setTimeout(function () { pagA = 0; disegnaArchivio(); }, 300); };
+  $("a-prec").onclick = function () { if (pagA > 0) { pagA--; disegnaElenco(filtroA()); } };
+  $("a-succ").onclick = function () { pagA++; disegnaElenco(filtroA()); };
+  $("a-reset").onclick = function () { $("a-dal").value = $("a-al").value = $("a-strat").value = $("a-pick").value = $("a-cerca").value = ""; $("a-x").checked = false; pagA = 0; disegnaArchivio(); };
   // ---------- Riquadro Toky2 · gioca X (sempre in cima alla scheda Partite)
   (function () {
     var prossimi = D.partite.filter(function (p) { return p.x && p.s === "Toky2" && p.d >= D.oggi; });
