@@ -169,7 +169,7 @@ tr.toky td { background: var(--toky); }
   // filtri
   var giorni = Array.from(new Set(D.partite.map(function (p) { return p.d; }))).sort().reverse();
   if (giorni.indexOf(D.oggi) < 0) giorni.push(D.oggi), giorni.sort().reverse();
-  $("f-giorno").innerHTML = '<option value="prossimi">Oggi e prossimi</option>' + giorni.map(function (g) {
+  $("f-giorno").innerHTML = '<option value="prossimi">Oggi e prossimi</option><option value="tutto">Tutto lo storico</option>' + giorni.map(function (g) {
     return '<option value="' + g + '">' + esc(nomeGiorno(g)) + "</option>"; }).join("");
   var strat = Array.from(new Set((D.strategie || []).concat(D.partite.map(function (p) { return p.s; }))));
   $("f-strat").innerHTML = '<option value="">Tutte</option>' + strat.map(function (s) { return "<option>" + esc(s) + "</option>"; }).join("");
@@ -179,7 +179,7 @@ tr.toky td { background: var(--toky); }
   function filtrate() {
     var g = $("f-giorno").value, s = $("f-strat").value, sx = $("f-x").checked;
     return D.partite.filter(function (p) {
-      return (g === "prossimi" ? p.d >= D.oggi : p.d === g) && (!s || p.s === s) && (!sx || p.x);
+      return (g === "tutto" || (g === "prossimi" ? p.d >= D.oggi : p.d === g)) && (!s || p.s === s) && (!sx || p.x);
     });
   }
 
@@ -191,28 +191,59 @@ tr.toky td { background: var(--toky); }
     var dec = $("f-dec").value;
     var n = function (x) { return x == null ? "" : Number(x).toFixed(2).replace(".", dec); };
     var ok = function (x) { return x == null ? "" : String(x); };
-    var righe = filtrate().map(function (p) {
+    var lst = filtrate();
+    if (!lst.length) { $("m-copia").textContent = "Nessuna riga da copiare"; return; }
+
+    // 1) testo semplice (riserva)
+    var testo = lst.map(function (p) {
       var sr = p.sr || [null, null, null], conc = p.gh != null && p.ga != null;
       return [giorno(p.d), p.lg, p.h, p.a, n(sr[0]), n(sr[1]), n(sr[2]), p.p, p.s, p.o || "", n(p.k),
         ok(p.gh), ok(p.ga), p.k != null ? n(p.st) : "", p.bk || "", conc ? n(p.pp) : "", n(p.qx), conc ? n(p.px) : ""]
         .map(function (c) { return String(c).replace(/[\t\n\r]+/g, " "); }).join("\t");
-    });
-    var testo = righe.join("\r\n");
-    var fatto = function () { $("m-copia").textContent = righe.length + " righe copiate: incolla in Excel con Ctrl+V"; setTimeout(function () { $("m-copia").textContent = ""; }, 5000); };
+    }).join("\r\n");
+
+    // 2) tabella HTML con i formati di Excel: date, quote con 2 decimali, euro, ore
+    var F = { data: 'dd\\/mm\\/yyyy', q: '0\\.00', eur: '\\#\\,\\#\\#0\\.00\\\\ \\0022€\\0022', ora: 'hh\\:mm', int: '0', txt: '\\@' };
+    var cella = function (v, fmt, num, sinistra) {
+      if (v == null || v === "") return "<td></td>";
+      var st = "mso-number-format:\"" + F[fmt] + "\";text-align:" + (sinistra ? "left" : "center") + ";";
+      return "<td style='" + st + "'" + (num != null ? " x:num=\"" + num + "\"" : "") + ">" + esc(v) + "</td>";
+    };
+    var serial = function (iso) { var p = iso.split("-"); return Math.round((Date.UTC(+p[0], p[1] - 1, +p[2]) - Date.UTC(1899, 11, 30)) / 864e5); };
+    var q = function (x, fmt) { return x == null ? "<td></td>" : cella(Number(x).toFixed(2), fmt || "q", Number(x)); };
+    var html = "<html xmlns:x=\"urn:schemas-microsoft-com:office:excel\"><head><meta charset=\"utf-8\"></head><body><table>" +
+      lst.map(function (p) {
+        var sr = p.sr || [null, null, null], conc = p.gh != null && p.ga != null;
+        var ora = /^\d{1,2}:\d{2}$/.test(p.o || "") ? (+p.o.split(":")[0] * 60 + +p.o.split(":")[1]) / 1440 : null;
+        return "<tr>" + cella(giorno(p.d), "data", serial(p.d)) + cella(p.lg, "txt", null, true) + cella(p.h, "txt", null, true) +
+          cella(p.a, "txt", null, true) + q(sr[0]) + q(sr[1]) + q(sr[2]) +
+          cella(p.p, p.p === "X" ? "txt" : "int", p.p === "X" ? null : +p.p) + cella(p.s, "txt") +
+          (ora == null ? cella(p.o, "txt") : cella(p.o, "ora", ora)) + q(p.k) +
+          cella(conc ? p.gh : "", "int", p.gh) + cella(conc ? p.ga : "", "int", p.ga) +
+          (p.k != null ? q(p.st, "eur") : "<td></td>") + cella(p.bk, "txt") +
+          (conc ? q(p.pp, "eur") : "<td></td>") + q(p.qx) + (conc ? q(p.px, "eur") : "<td></td>") + "</tr>";
+      }).join("") + "</table></body></html>";
+
+    var fatto = function () { $("m-copia").textContent = lst.length + " righe copiate: incolla in Excel con Ctrl+V"; setTimeout(function () { $("m-copia").textContent = ""; }, 5000); };
     var riserva = function () {
       var t = document.createElement("textarea"); t.value = testo; t.style.position = "fixed"; t.style.opacity = "0";
       document.body.appendChild(t); t.select();
       try { document.execCommand("copy"); fatto(); } catch (e) { $("m-copia").textContent = "Copia non riuscita"; }
       document.body.removeChild(t);
     };
-    if (!righe.length) { $("m-copia").textContent = "Nessuna riga da copiare"; return; }
-    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(testo).then(fatto, riserva); else riserva();
+    if (navigator.clipboard && window.ClipboardItem) {
+      navigator.clipboard.write([new ClipboardItem({
+        "text/html": new Blob([html], { type: "text/html" }), "text/plain": new Blob([testo], { type: "text/plain" }) })])
+        .then(fatto, function () { navigator.clipboard.writeText(testo).then(fatto, riserva); });
+    } else if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(testo).then(fatto, riserva);
+    else riserva();
   };
+
 
   function disegnaPartite() {
     var g = $("f-giorno").value, s = $("f-strat").value, sx = $("f-x").checked;
     var lst = filtrate();
-    $("t-partite").textContent = (g === "prossimi" ? "Oggi e prossimi giorni" : nomeGiorno(g)) + " · " + lst.length + " partite";
+    $("t-partite").textContent = (g === "prossimi" ? "Oggi e prossimi giorni" : g === "tutto" ? "Tutto lo storico" : nomeGiorno(g)) + " · " + lst.length + " partite";
     if (!lst.length) { $("tb-partite").innerHTML = '<tbody><tr><td class="empty">Nessuna partita</td></tr></tbody>'; return; }
     var h = "<thead><tr><th>Data</th><th>Ora</th><th>Cat.</th><th class='l'>Partita</th><th>Strategia</th><th>Cons.</th>" +
       "<th>1<small class='sub'>SR</small></th><th>X<small class='sub'>SR</small></th><th>2<small class='sub'>SR</small></th>" +
@@ -225,13 +256,13 @@ tr.toky td { background: var(--toky); }
       var e = esito(p.gh, p.ga);
       var ris = e ? '<span class="' + (p.x ? (e === "X" ? "res-w" : "res-l") : "") + '">' + p.gh + "-" + p.ga + "</span>" : "";
       var regola = p.x ? '<span class="pill gioca">GIOCA X' + (p.s === "Toky2" ? " (Toky2)" : "") + "</span>"
-        : '<span class="no">' + esc(p.m) + (p.e && !p.q ? " · " + esc(p.e) : "") + "</span>";
+        : '<span class="no">' + esc(p.m) + (p.e && !p.bk ? " · " + esc(p.e) : "") + "</span>";
       h += '<tr class="' + cls + '"><td>' + giorno(p.d).slice(0, 5) + "</td><td>" + esc(p.o || "") + "</td><td>" + esc(p.lg) + "</td>" +
         '<td class="l match"><b>' + esc(p.h) + " – " + esc(p.a) + "</b>" + (p.bk ? "<small>" + esc(p.bk) + "</small>" : "") + "</td>" +
         "<td>" + esc(p.s) + "</td><td><b>" + esc(p.p) + "</b></td>" +
         "<td>" + f2(q[0]) + "</td><td>" + f2(q[1]) + "</td><td>" + f2(q[2]) + "</td><td><b>" + f2(p.k) + "</b></td><td><b>" + f2(p.qx) +
         "</b></td><td>" + ris + "</td>" +
-        "<td>" + (p.q ? eur(p.st) : "") + '</td><td class="' + sgn(p.pp) + '">' + eur(p.pp, true) +
+        "<td>" + (p.bk ? eur(p.st) : "") + '</td><td class="' + sgn(p.pp) + '">' + eur(p.pp, true) +
         '</td><td class="' + sgn(p.px) + '">' + eur(p.px, true) + "</td>" +
         '<td class="l">' + regola + "</td></tr>";
       if (p.pp != null) { tot.n++; tot.st += p.st; tot.pp += p.pp; tot.px += (p.px || 0); }
