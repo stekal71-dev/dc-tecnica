@@ -63,6 +63,33 @@
 ],
 "strategy": "50Percent"
 },
+"CLR|2026-12-11|mc bayadh|arba": {
+"away": "RC Arba",
+"br": {
+"at": 1796971032196,
+"book": "Betrebels",
+"eventId": 18618653,
+"name": "El Bayadh vs. RC Arbaâ",
+"odds": [
+1.8889,
+2.8334,
+4.2
+],
+"start": "2026-12-11T14:00:00Z"
+},
+"day": "2026-12-11",
+"firstSeen": 1796971031752,
+"hk": "CLR|2026-12-11|mc bayadh|arba",
+"home": "MC El Bayadh",
+"league": "DZ2",
+"pick": "1",
+"sr": [
+1.9,
+2.9,
+3.9
+],
+"strategy": "CLR"
+},
 "ClarencitoStrategy|2026-12-10|hajduk split|nordsjalland": {
 "apifTriedAt": 1796944706499,
 "away": "FC Nordsjälland",
@@ -147,6 +174,114 @@
 2.9
 ],
 "strategy": "VIPTurkey"
+},
+"VIPTurkey|2026-12-11|ms kiryat yam|maccabi jaffa": {
+"away": "Maccabi Jaffa",
+"br": {
+"at": 1796971034006,
+"book": "Betrebels",
+"eventId": 18596709,
+"name": "MSK Kiryat Yam vs. Maccabi Kabilio Jaffa",
+"odds": [
+1.5385,
+4.2,
+4.5
+],
+"start": "2026-12-11T13:00:00Z"
+},
+"day": "2026-12-11",
+"firstSeen": 1796971031752,
+"hk": "VIPTurkey|2026-12-11|ms kiryat yam|maccabi jaffa",
+"home": "MS Kiryat Yam",
+"league": "IL2",
+"pick": "2",
+"sr": [
+1.52,
+4.1,
+4.6
+],
+"strategy": "VIPTurkey"
+},
+"VIPTurkey|2026-12-12|acd ospitaletto|giana erminio": {
+"away": "GIANA Erminio",
+"br": {
+"at": 1796971036357,
+"book": "Betrebels",
+"eventId": 17666787,
+"name": "Ospitaletto vs. Giana Erminio",
+"odds": [
+1.6,
+3.75,
+5.0
+],
+"start": "2026-12-12T16:30:00Z"
+},
+"day": "2026-12-12",
+"firstSeen": 1796971031752,
+"hk": "VIPTurkey|2026-12-12|acd ospitaletto|giana erminio",
+"home": "ACD Ospitaletto",
+"league": "IT3A",
+"pick": "2",
+"sr": [
+1.53,
+3.6,
+5.25
+],
+"strategy": "VIPTurkey"
+},
+"VIPTurkey|2026-12-12|cardiff city|southampton": {
+"away": "Southampton FC",
+"br": {
+"at": 1796971035767,
+"book": "Betrebels",
+"eventId": 17666850,
+"name": "Cardiff vs. Southampton",
+"odds": [
+2.8,
+4.0,
+2.25
+],
+"start": "2026-12-12T15:00:00Z"
+},
+"day": "2026-12-12",
+"firstSeen": 1796971031752,
+"hk": "VIPTurkey|2026-12-12|cardiff city|southampton",
+"home": "Cardiff City",
+"league": "UK2",
+"pick": "1",
+"sr": [
+2.8,
+3.75,
+2.1
+],
+"strategy": "VIPTurkey"
+},
+"VIPTurkey|2026-12-12|oxford united|blackpool": {
+"away": "Blackpool FC",
+"br": {
+"at": 1796971034858,
+"book": "Betrebels",
+"eventId": 18578861,
+"name": "Oxford Utd vs. Blackpool",
+"odds": [
+1.5556,
+4.0,
+5.3334
+],
+"start": "2026-12-12T15:00:00Z"
+},
+"day": "2026-12-12",
+"firstSeen": 1796971031752,
+"hk": "VIPTurkey|2026-12-12|oxford united|blackpool",
+"home": "Oxford United",
+"league": "UK3",
+"pick": "2",
+"sr": [
+1.53,
+4.0,
+5.0
+],
+"strategy": "VIPTurkey"
 }
 },
 "segnali": {
@@ -166,8 +301,13 @@
 "sent": {
 "50Percent|2026-12-10|anderlecht|hoffenheim": "[\"10/12/2026\", \"ELCUP\", \"RSC Anderlecht\", \"1899 Hoffenheim\", 2.6, 3.8, 2.5, \"2\", \"50Percent\", \"18:45\", 2.55, 1, 4, 250.0, \"Bet365\", 387.5, 3.75, -250.0]",
 "50Percent|2026-12-10|olympique marseille|celta vigo": "[\"10/12/2026\", \"ELCUP\", \"Olympique Marseille\", \"Celta de Vigo\", 2.2, 3.7, 3.1, \"1\", \"50Percent\", \"18:45\", 2.3, 1, 1, 250.0, \"Bet365\", -250.0, 3.5, 625.0]",
+"CLR|2026-12-11|mc bayadh|arba": "[\"11/12/2026\", \"DZ2\", \"MC El Bayadh\", \"RC Arba\", 1.9, 2.9, 3.9, \"1\", \"CLR\", \"15:00\", 1.88, null, null, 250.0, \"Betrebels\", null, 2.83, null]",
 "ClarencitoStrategy|2026-12-10|hajduk split|nordsjalland": "[\"10/12/2026\", \"ECLCU\", \"HNK Hajduk Split\", \"FC Nordsjälland\", 2.35, 3.4, 2.9, \"2\", \"ClarencitoStrategy\", \"21:00\", 2.7, 0, 4, 250.0, \"Bet365\", 425.0, 3.3, -250.0]",
 "VIPTurkey|2026-12-11|antalyaspor|manisa bbsk": "[\"11/12/2026\", \"TU2\", \"Antalyaspor\", \"Manisa BBSK\", 1.78, 3.6, 4.0, \"2\", \"VIPTurkey\", \"18:00\", 3.8, null, null, 250.0, \"Betrebels\", null, 3.4, null]",
-"VIPTurkey|2026-12-11|crotone|scafatese": "[\"11/12/2026\", \"IT3C\", \"FC Crotone\", \"Scafatese Calcio 1922\", 2.15, 3.2, 2.9, \"1\", \"VIPTurkey\", \"20:30\", 2.16, null, null, 250.0, \"Betrebels\", null, 3.25, null]"
+"VIPTurkey|2026-12-11|crotone|scafatese": "[\"11/12/2026\", \"IT3C\", \"FC Crotone\", \"Scafatese Calcio 1922\", 2.15, 3.2, 2.9, \"1\", \"VIPTurkey\", \"20:30\", 2.16, null, null, 250.0, \"Betrebels\", null, 3.25, null]",
+"VIPTurkey|2026-12-11|ms kiryat yam|maccabi jaffa": "[\"11/12/2026\", \"IL2\", \"MS Kiryat Yam\", \"Maccabi Jaffa\", 1.52, 4.1, 4.6, \"2\", \"VIPTurkey\", \"14:00\", 4.5, null, null, 250.0, \"Betrebels\", null, 4.2, null]",
+"VIPTurkey|2026-12-12|acd ospitaletto|giana erminio": "[\"12/12/2026\", \"IT3A\", \"ACD Ospitaletto\", \"GIANA Erminio\", 1.53, 3.6, 5.25, \"2\", \"VIPTurkey\", \"17:30\", 5.0, null, null, 250.0, \"Betrebels\", null, 3.75, null]",
+"VIPTurkey|2026-12-12|cardiff city|southampton": "[\"12/12/2026\", \"UK2\", \"Cardiff City\", \"Southampton FC\", 2.8, 3.75, 2.1, \"1\", \"VIPTurkey\", \"16:00\", 2.8, null, null, 250.0, \"Betrebels\", null, 4.0, null]",
+"VIPTurkey|2026-12-12|oxford united|blackpool": "[\"12/12/2026\", \"UK3\", \"Oxford United\", \"Blackpool FC\", 1.53, 4.0, 5.0, \"2\", \"VIPTurkey\", \"16:00\", 5.33, null, null, 250.0, \"Betrebels\", null, 4.0, null]"
 }
 }
