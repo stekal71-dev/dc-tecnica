@@ -379,7 +379,10 @@ input[type="search"] { font: 500 14px Inter, sans-serif; color: var(--text); bac
     if (storico) return fatto();
     var usa = function () {
       var S0 = window.STORICO || { campi: [], righe: [] }, c = S0.campi;
-      storico = S0.righe.map(function (r) { var o = {}; c.forEach(function (k, i) { o[k] = r[i]; }); o.sx = 250; o.x = false; return o; });
+      storico = S0.righe.map(function (r) { var o = {}; c.forEach(function (k, i) { o[k] = r[i]; }); o.sx = 250;
+        // Regola X anche sull'archivio: consigliato 1, quota 1 tra q1min e q1max, quota X fino a qxmax
+        o.x = String(o.p) === "1" && o.k != null && o.qx != null && o.k >= (R.q1min || 2.2) && o.k <= (R.q1max || 4) && o.qx <= (R.qxmax || 2.9);
+        return o; });
       var primo = D.partite.reduce(function (m, p) { return p.d < m ? p.d : m; }, "9999");
       storico = storico.filter(function (p) { return p.d < primo; });   // niente doppioni con le partite di GitHub
       concluse = storico.filter(function (p) { return p.pp != null; }).concat(D.partite.filter(function (p) { return p.pp != null; }));
