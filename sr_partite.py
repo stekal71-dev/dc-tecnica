@@ -597,6 +597,57 @@ def riga_pagina(h, stake):
             "x": ok, "m": motivo, "e": h.get("error", "")}
 
 
+def scrivi_excel(path, partite):
+    """Archivio Excel con le stesse colonne A-R del foglio Partite, gia' formattato."""
+    import xlsxwriter
+    wb = xlsxwriter.Workbook(path + ".tmp", {"in_memory": True})
+    ws = wb.add_worksheet("Partite")
+    base = {"font_name": "Calibri", "font_size": 11, "border": 1, "border_color": "#D9D9D9", "valign": "vcenter"}
+    f = lambda **k: wb.add_format(dict(base, **k))  # noqa: E731
+    head = f(bold=True, font_color="#FFFFFF", bg_color="#006100", align="center", font_size=12)
+    fd, ft, fc = f(num_format="dd/mm/yyyy", align="center"), f(), f(align="center")
+    fq, fi, fo = f(num_format="0.00", align="center"), f(num_format="0", align="center"), f(num_format="hh:mm", align="center")
+    fe = f(num_format='#,##0.00 "€"', align="center")
+    fe_pos = f(num_format='#,##0.00 "€"', align="center", font_color="#006100")
+    fe_neg = f(num_format='#,##0.00 "€"', align="center", font_color="#C00000")
+    cols = [("Date", 11), ("Cat", 8), ("Home", 24), ("Away", 24), ("1", 6), ("X", 6), ("2", 6), ("Pick", 6),
+            ("Strategia", 19), ("ora", 7), ("quota", 7), ("Ris", 5), ("Ris", 5), ("Stake", 11), ("BKM", 11),
+            ("Profit", 12), ("X", 6), ("Profit", 12)]
+    for c, (t, w) in enumerate(cols):
+        ws.write(0, c, t, head)
+        ws.set_column(c, c, w)
+    righe = sorted(partite, key=lambda r: (r["d"], r["o"] or "99:99", r["h"].lower(), r["s"]))
+    for i, p in enumerate(righe, start=1):
+        sr = (p.get("sr") or []) + [None] * 3
+        conc = p["gh"] is not None and p["ga"] is not None
+
+        def w(c, v, fmt):
+            if v is None or v == "":
+                ws.write_blank(i, c, None, fmt)
+            else:
+                ws.write(i, c, v, fmt)
+        ws.write_datetime(i, 0, dt.datetime.fromisoformat(p["d"]), fd)
+        w(1, p["lg"], ft); w(2, p["h"], ft); w(3, p["a"], ft)
+        w(4, sr[0], fq); w(5, sr[1], fq); w(6, sr[2], fq)
+        w(7, int(p["p"]) if p["p"] in ("1", "2") else p["p"], fi)
+        w(8, p["s"], fc)
+        if re.fullmatch(r"\d{1,2}:\d{2}", p["o"] or ""):
+            hh, mm = map(int, p["o"].split(":"))
+            ws.write_number(i, 9, (hh * 60 + mm) / 1440, fo)
+        else:
+            w(9, p["o"], fc)
+        w(10, p["k"], fq); w(11, p["gh"], fi); w(12, p["ga"], fi)
+        w(13, p["st"] if p["k"] is not None else None, fe); w(14, p["bk"], fc)
+        pp, px = (p["pp"], p["px"]) if conc else (None, None)
+        w(15, pp, fe_pos if (pp or 0) > 0 else fe_neg if (pp or 0) < 0 else fe)
+        w(16, p["qx"], fq)
+        w(17, px, fe_pos if (px or 0) > 0 else fe_neg if (px or 0) < 0 else fe)
+    ws.freeze_panes(1, 0)
+    ws.autofilter(0, 0, max(1, len(righe)), len(cols) - 1)
+    wb.close()
+    os.replace(path + ".tmp", path)
+
+
 def scrivi_pagina(cartella, st, stake, nomi=()):
     """Scrive la pagina web: index.html (dal modello sr_pagina.html) e dati.js."""
     today = iso_day(now())
@@ -612,6 +663,10 @@ def scrivi_pagina(cartella, st, stake, nomi=()):
     os.makedirs(cartella, exist_ok=True)
     with open(os.path.join(cartella, "dati.js"), "w", encoding="utf-8") as f:
         f.write("window.DATI = " + json.dumps(dati, ensure_ascii=False, separators=(",", ":")) + ";\n")
+    try:
+        scrivi_excel(os.path.join(cartella, "SR_Archivio.xlsx"), partite)
+    except Exception as e:  # noqa: BLE001  (l'Excel e' un di piu': non deve fermare la pagina)
+        print(f"Excel archivio: errore - {e}")
     modello = os.path.join(os.path.dirname(os.path.abspath(__file__)), "sr_pagina.html")
     with open(modello, encoding="utf-8") as f, open(os.path.join(cartella, "index.html"), "w", encoding="utf-8") as g:
         g.write(f.read())
