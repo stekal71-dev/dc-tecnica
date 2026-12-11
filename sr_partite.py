@@ -154,9 +154,9 @@ def tok_eq(a, b):
     return m >= 5 and lev(a, b) <= (2 if m >= 8 else 1)
 
 
-def team_score(a, b):
+def team_score(a, b, flags=True):
     (A, fa), (B, fb) = tokens(a), tokens(b)
-    if fa != fb:
+    if flags and fa != fb:
         return 0.0
     hit, used = 0, set()
     for x in A:
@@ -183,6 +183,12 @@ def match_score(ph, pa, eh, ea, dd):
         return h + a - dd * 0.2
     if dd == 0 and max(h, a) >= 0.9 and same_kind(ph, eh) and same_kind(pa, ea):
         return max(h, a) + 0.3
+    # stesso giorno, una squadra identica e l'altra con lo stesso nome ma scritta diversamente
+    # (es. SR "FK Austria Wien II" = bookmaker "Young Violets FK Austria Wien")
+    if dd == 0 and max(h, a) >= 0.9:
+        altra = team_score(pa, ea, False) if h >= a else team_score(ph, eh, False)
+        if altra >= 0.55:
+            return max(h, a) + 0.2
     return -1
 
 
@@ -588,6 +594,45 @@ def aggiorna_segnali(st, hist, stake):
     return seg
 
 
+def avvisa_whatsapp(st, prova=False):
+    """Manda su WhatsApp (servizio gratuito CallMeBot) le nuove partite da giocare X delle strategie scelte.
+    Serve solo se ci sono i secret SR_WA_PHONE e SR_WA_APIKEY. Ogni partita viene avvisata una volta sola."""
+    phone = os.environ.get("SR_WA_PHONE", "").strip().replace(" ", "")
+    key = os.environ.get("SR_WA_APIKEY", "").strip()
+    if not phone or not key:
+        return
+    scelte = {s.strip().lower() for s in os.environ.get("SR_WA_STRATEGIE", "Toky2").split(",") if s.strip()}
+    today = iso_day(now())
+    avvisati = st.setdefault("avvisati", {})
+    for k in [k for k, d in avvisati.items() if days_apart(d, today) > 10]:
+        avvisati.pop(k)
+    nuove = [(k, s) for k, s in st.get("segnali", {}).items()
+             if k not in avvisati and s["day"] >= today and s.get("h") is None
+             and s["strategy"].lower() in scelte]
+    if not nuove:
+        return
+    nuove.sort(key=lambda x: (x[1]["day"], x[1]["ora"] or "99:99"))
+    righe = [f"{it_day(s['day'])[:5]} {s['ora'] or ''} {s['home']} - {s['away']} ({s['strategy']})\n"
+             f"   quota 1 {fmt2(s['q1'])} - quota X {fmt2(s['qx'])}" for _, s in nuove]
+    testo = "SR - GIOCA X\n" + "\n".join(righe) + "\nhttps://stekal71-dev.github.io/dc-tecnica/sr/"
+    if prova:
+        print("[prova] WhatsApp:\n" + testo)
+        return
+    try:
+        r = S.get("https://api.callmebot.com/whatsapp.php",
+                  params={"phone": phone, "text": testo, "apikey": key}, timeout=60)
+        ok = r.status_code == 200 and "error" not in r.text.lower()[:300]
+    except Exception as e:  # noqa: BLE001
+        ok, r = False, None
+        print(f"WhatsApp: errore - {e}")
+    if ok:
+        for k, s in nuove:
+            avvisati[k] = s["day"]
+        print(f"WhatsApp: avvisate {len(nuove)} partite")
+    elif r is not None:
+        print(f"WhatsApp: non inviato (risposta {r.status_code}), riprovo al prossimo giro")
+
+
 def riga_pagina(h, stake):
     """Una partita come la mostra la pagina web (stesse colonne del foglio)."""
     c = to_row(h, stake)
@@ -830,6 +875,7 @@ def run(args):
 
     # 5) pagina web (anche se il Google Sheet non ha risposto)
     aggiorna_segnali(st, hist, stake)
+    avvisa_whatsapp(st, args.prova)
     if args.web:
         try:
             scrivi_pagina(args.web, st, stake, nomi)
