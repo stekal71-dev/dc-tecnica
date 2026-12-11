@@ -1,0 +1,1365 @@
+{
+"scaricato": "2026-12-11T21:04:52",
+"partite": [
+{
+"casa": "Broki",
+"fuori": "PVV",
+"paese": "Suriname",
+"lega": "Eerste Divisie",
+"gc": 4,
+"gf": 0,
+"htc": 4,
+"htf": 0
+},
+{
+"casa": "Independiente del Valle",
+"fuori": "Universidad Catolica",
+"paese": "Ecuador",
+"lega": "Copa Ecuador",
+"gc": 1,
+"gf": 1,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "CD Motagua",
+"fuori": "CD Marathon",
+"paese": "Honduras",
+"lega": "Liga Nacional",
+"gc": 3,
+"gf": 2,
+"htc": 2,
+"htf": 1
+},
+{
+"casa": "Sporting San Jose",
+"fuori": "CS Cartagines",
+"paese": "Costa-Rica",
+"lega": "Primera División",
+"gc": 0,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Cruz Azul",
+"fuori": "Guadalajara Chivas",
+"paese": "Mexico",
+"lega": "Liga MX",
+"gc": 2,
+"gf": 1,
+"htc": 0,
+"htf": 1
+},
+{
+"casa": "Adelaide United W",
+"fuori": "Sydney FC W",
+"paese": "Australia",
+"lega": "A-League Women",
+"gc": 1,
+"gf": 2,
+"htc": 1,
+"htf": 2
+},
+{
+"casa": "Western Sydney Wanderers W",
+"fuori": "Newcastle Jets FC W",
+"paese": "Australia",
+"lega": "A-League Women",
+"gc": 1,
+"gf": 2,
+"htc": 1,
+"htf": 2
+},
+{
+"casa": "PSGC Ciamis",
+"fuori": "Persiraja Banda Aceh",
+"paese": "Indonesia",
+"lega": "Liga 2",
+"gc": 0,
+"gf": 2,
+"htc": 0,
+"htf": 1
+},
+{
+"casa": "Bangladesh Police",
+"fuori": "Brothers Union",
+"paese": "Bangladesh",
+"lega": "Premier League",
+"gc": 2,
+"gf": 0,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Dhaka Wanderers",
+"fuori": "Chattogram",
+"paese": "Bangladesh",
+"lega": "Premier League",
+"gc": 1,
+"gf": 4,
+"htc": 0,
+"htf": 4
+},
+{
+"casa": "Mohammedan Dhaka",
+"fuori": "City Club",
+"paese": "Bangladesh",
+"lega": "Premier League",
+"gc": 2,
+"gf": 1,
+"htc": 1,
+"htf": 1
+},
+{
+"casa": "Preston Lions",
+"fuori": "South Melbourne",
+"paese": "Australia",
+"lega": "Australian Championship",
+"gc": 3,
+"gf": 1,
+"htc": 3,
+"htf": 1
+},
+{
+"casa": "Adelaide United",
+"fuori": "Macarthur",
+"paese": "Australia",
+"lega": "A-League",
+"gc": 0,
+"gf": 1,
+"htc": 0,
+"htf": 1
+},
+{
+"casa": "Sabah FA",
+"fuori": "Kuala Lumpur FA",
+"paese": "Malaysia",
+"lega": "Super League",
+"gc": 0,
+"gf": 2,
+"htc": 0,
+"htf": 2
+},
+{
+"casa": "Şamaxı FK",
+"fuori": "Sumqayıt",
+"paese": "Azerbaijan",
+"lega": "Premyer Liqa",
+"gc": 0,
+"gf": 3,
+"htc": 0,
+"htf": 1
+},
+{
+"casa": "Văn Hiến",
+"fuori": "Than Quang Ninh",
+"paese": "Vietnam",
+"lega": "V.League 2",
+"gc": 3,
+"gf": 3,
+"htc": 2,
+"htf": 2
+},
+{
+"casa": "Vlašim",
+"fuori": "Dukla Praha",
+"paese": "World",
+"lega": "Friendlies Clubs",
+"gc": 3,
+"gf": 1,
+"htc": 0,
+"htf": 1
+},
+{
+"casa": "Dimona",
+"fuori": "Holon Yermiyahu",
+"paese": "Israel",
+"lega": "Liga Alef",
+"gc": 1,
+"gf": 1,
+"htc": 0,
+"htf": 1
+},
+{
+"casa": "Hapoel Sderot",
+"fuori": "Shimshon Tel Aviv",
+"paese": "Israel",
+"lega": "Liga Alef",
+"gc": 0,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Ironi Nesher",
+"fuori": "Hapoel Migdal HaEmek",
+"paese": "Israel",
+"lega": "Liga Alef",
+"gc": 3,
+"gf": 3,
+"htc": 2,
+"htf": 0
+},
+{
+"casa": "Hapoel Ironi Karmiel",
+"fuori": "Beitar Nahariya",
+"paese": "Israel",
+"lega": "Liga Alef",
+"gc": 4,
+"gf": 1,
+"htc": 1,
+"htf": 1
+},
+{
+"casa": "Hapoel Tirat HaCarmel",
+"fuori": "Hapoel Bnei Musmus",
+"paese": "Israel",
+"lega": "Liga Alef",
+"gc": 1,
+"gf": 1,
+"htc": 1,
+"htf": 1
+},
+{
+"casa": "Ironi Baka El Garbiya",
+"fuori": "Maccabi K. Ata Bialik",
+"paese": "Israel",
+"lega": "Liga Alef",
+"gc": 3,
+"gf": 2,
+"htc": 3,
+"htf": 0
+},
+{
+"casa": "Perth Glory",
+"fuori": "Melbourne City",
+"paese": "Australia",
+"lega": "A-League",
+"gc": 0,
+"gf": 1,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Hapoel Beit Shean",
+"fuori": "Hapoel Ihud Bnei Jatt",
+"paese": "Israel",
+"lega": "Liga Alef",
+"gc": 2,
+"gf": 2,
+"htc": 1,
+"htf": 2
+},
+{
+"casa": "Cagliari U20",
+"fuori": "Atalanta U20",
+"paese": "Italy",
+"lega": "Campionato Primavera - 1",
+"gc": 2,
+"gf": 0,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Empoli U20",
+"fuori": "Torino U20",
+"paese": "Italy",
+"lega": "Campionato Primavera - 1",
+"gc": 0,
+"gf": 4,
+"htc": 0,
+"htf": 3
+},
+{
+"casa": "Pamba Jiji",
+"fuori": "Kagera Sugar",
+"paese": "Tanzania",
+"lega": "Ligi kuu Bara",
+"gc": 0,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Maccabi Kiryat Malachi",
+"fuori": "Maccabi Ashdod",
+"paese": "Israel",
+"lega": "Liga Alef",
+"gc": 1,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Posta Rangers FC",
+"fuori": "Homeboyz",
+"paese": "Kenya",
+"lega": "FKF Premier League",
+"gc": 1,
+"gf": 0,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Nam Dinh",
+"fuori": "Song Lam Nghe An",
+"paese": "Vietnam",
+"lega": "V.League 1",
+"gc": 2,
+"gf": 0,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Hapoel Umm al-Fahm",
+"fuori": "Maccabi Neve Sha'anan",
+"paese": "Israel",
+"lega": "Liga Alef",
+"gc": 3,
+"gf": 0,
+"htc": 2,
+"htf": 0
+},
+{
+"casa": "Al-Qadisiyah FC",
+"fuori": "Al-Fateh",
+"paese": "Saudi-Arabia",
+"lega": "Pro League",
+"gc": 2,
+"gf": 1,
+"htc": 1,
+"htf": 1
+},
+{
+"casa": "Shkendija",
+"fuori": "Shkëndija Haraçinë",
+"paese": "Macedonia",
+"lega": "First League",
+"gc": 4,
+"gf": 1,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Hapoel Petah Tikva",
+"fuori": "Ironi Tiberias",
+"paese": "Israel",
+"lega": "Ligat Ha'al",
+"gc": 3,
+"gf": 3,
+"htc": 2,
+"htf": 0
+},
+{
+"casa": "Tzeirey Tamra",
+"fuori": "Maccabi Nujeidat Ahmed",
+"paese": "Israel",
+"lega": "Liga Alef",
+"gc": 0,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Al Karkh",
+"fuori": "Al Minaa Basra",
+"paese": "Iraq",
+"lega": "Iraqi League",
+"gc": 0,
+"gf": 2,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Mombasa Elite",
+"fuori": "3K",
+"paese": "Kenya",
+"lega": "FKF Premier League",
+"gc": 1,
+"gf": 3,
+"htc": 0,
+"htf": 2
+},
+{
+"casa": "Corum U19",
+"fuori": "Amedspor U19",
+"paese": "Turkey",
+"lega": "U19 league",
+"gc": 1,
+"gf": 3,
+"htc": 1,
+"htf": 3
+},
+{
+"casa": "Persikad Depok FC",
+"fuori": "PSMS Medan",
+"paese": "Indonesia",
+"lega": "Liga 2",
+"gc": 1,
+"gf": 3,
+"htc": 1,
+"htf": 1
+},
+{
+"casa": "PSIS Semarang",
+"fuori": "Persiku Kudus",
+"paese": "Indonesia",
+"lega": "Liga 2",
+"gc": 4,
+"gf": 2,
+"htc": 4,
+"htf": 1
+},
+{
+"casa": "Tishreen",
+"fuori": "Foutoua",
+"paese": "Syria",
+"lega": "Premier League",
+"gc": 0,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Al Karama",
+"fuori": "Al Taliya",
+"paese": "Syria",
+"lega": "Premier League",
+"gc": 4,
+"gf": 1,
+"htc": 2,
+"htf": 1
+},
+{
+"casa": "Feronikeli",
+"fuori": "Drenica Skënderaj",
+"paese": "Kosovo",
+"lega": "Superliga",
+"gc": 4,
+"gf": 1,
+"htc": 2,
+"htf": 1
+},
+{
+"casa": "Al Anwar",
+"fuori": "Al Okhdood",
+"paese": "Saudi-Arabia",
+"lega": "Division 1",
+"gc": 2,
+"gf": 1,
+"htc": 0,
+"htf": 1
+},
+{
+"casa": "Viettel",
+"fuori": "Ha Noi",
+"paese": "Vietnam",
+"lega": "V.League 1",
+"gc": 0,
+"gf": 3,
+"htc": 0,
+"htf": 1
+},
+{
+"casa": "El Seka El Hadid",
+"fuori": "El Dakhleya",
+"paese": "Egypt",
+"lega": "Second League",
+"gc": 1,
+"gf": 0,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Ismaily SC",
+"fuori": "Kahraba Ismailia",
+"paese": "Egypt",
+"lega": "Second League",
+"gc": 1,
+"gf": 2,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "La Viena FC",
+"fuori": "El Mansura",
+"paese": "Egypt",
+"lega": "Second League",
+"gc": 1,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Tanta SC",
+"fuori": "Baladiyyat Al Mehalla",
+"paese": "Egypt",
+"lega": "Second League",
+"gc": 1,
+"gf": 0,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Itesalat",
+"fuori": "Masar",
+"paese": "Egypt",
+"lega": "Second League",
+"gc": 1,
+"gf": 1,
+"htc": 0,
+"htf": 1
+},
+{
+"casa": "Qabala",
+"fuori": "Kapaz",
+"paese": "Azerbaijan",
+"lega": "Premyer Liqa",
+"gc": 1,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Besa Kavajë",
+"fuori": "Besëlidhja Lezhë",
+"paese": "Albania",
+"lega": "1st Division",
+"gc": 1,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Ethiopia Nigd Bank",
+"fuori": "Halaba Ketema",
+"paese": "Ethiopia",
+"lega": "Premier League",
+"gc": 1,
+"gf": 0,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Al Ula",
+"fuori": "Al Jeel",
+"paese": "Saudi-Arabia",
+"lega": "Division 1",
+"gc": 5,
+"gf": 0,
+"htc": 4,
+"htf": 0
+},
+{
+"casa": "Al Jazira Al Hamra",
+"fuori": "Dibba Al Hisn",
+"paese": "United-Arab-Emirates",
+"lega": "Division 1",
+"gc": 1,
+"gf": 2,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Al Arabi",
+"fuori": "Al Hamriyah",
+"paese": "United-Arab-Emirates",
+"lega": "Division 1",
+"gc": 3,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Hapoel Kfar Saba",
+"fuori": "Hapoel Rishon LeZion",
+"paese": "Israel",
+"lega": "Liga Leumit",
+"gc": 3,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Maccabi Kiryat Gat",
+"fuori": "Hapoel Acre",
+"paese": "Israel",
+"lega": "Liga Leumit",
+"gc": 1,
+"gf": 1,
+"htc": 1,
+"htf": 1
+},
+{
+"casa": "Kiryat Yam SC",
+"fuori": "Maccabi Kabilio Jaffa",
+"paese": "Israel",
+"lega": "Liga Leumit",
+"gc": 4,
+"gf": 3,
+"htc": 3,
+"htf": 0
+},
+{
+"casa": "Kafr Qasim",
+"fuori": "Hapoel Kfar Shalem",
+"paese": "Israel",
+"lega": "Liga Leumit",
+"gc": 1,
+"gf": 1,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Ashdod",
+"fuori": "Hapoel Afula",
+"paese": "Israel",
+"lega": "Liga Leumit",
+"gc": 1,
+"gf": 1,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Albinoleffe U20",
+"fuori": "Monza U20",
+"paese": "Italy",
+"lega": "Campionato Primavera - 1",
+"gc": 2,
+"gf": 1,
+"htc": 0,
+"htf": 1
+},
+{
+"casa": "Terengganu",
+"fuori": "Kelantan Red Warrior FC",
+"paese": "Malaysia",
+"lega": "Super League",
+"gc": 4,
+"gf": 2,
+"htc": 3,
+"htf": 1
+},
+{
+"casa": "Al Bidda SC",
+"fuori": "Al Waab",
+"paese": "Qatar",
+"lega": "Second Division",
+"gc": 2,
+"gf": 2,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Kenya Police",
+"fuori": "Tusker",
+"paese": "Kenya",
+"lega": "FKF Premier League",
+"gc": 1,
+"gf": 1,
+"htc": 1,
+"htf": 1
+},
+{
+"casa": "Awassa Kenema",
+"fuori": "Mebrat Hayl",
+"paese": "Ethiopia",
+"lega": "Premier League",
+"gc": 0,
+"gf": 1,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Blessing",
+"fuori": "Don Bosco",
+"paese": "Congo-DR",
+"lega": "Ligue 1",
+"gc": 0,
+"gf": 0,
+"htc": null,
+"htf": null
+},
+{
+"casa": "Al Afriqi Derna SC",
+"fuori": "Khaleej Sart",
+"paese": "Libya",
+"lega": "Premier League",
+"gc": 1,
+"gf": 0,
+"htc": null,
+"htf": null
+},
+{
+"casa": "Al Buqa'a",
+"fuori": "Al Hussein",
+"paese": "Jordan",
+"lega": "League",
+"gc": 1,
+"gf": 1,
+"htc": 0,
+"htf": 1
+},
+{
+"casa": "Racing Club Brazzavile",
+"fuori": "Otôho d'Oyo",
+"paese": "Congo",
+"lega": "Ligue 1",
+"gc": 0,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Al Fallah",
+"fuori": "Al-Hilal Omdurman II",
+"paese": "Sudan",
+"lega": "Sudani Premier League",
+"gc": 0,
+"gf": 2,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Al Shorta",
+"fuori": "Al Merrikh El Girba",
+"paese": "Sudan",
+"lega": "Sudani Premier League",
+"gc": 1,
+"gf": 0,
+"htc": null,
+"htf": null
+},
+{
+"casa": "Singida Black Stars",
+"fuori": "Young Africans",
+"paese": "Tanzania",
+"lega": "Ligi kuu Bara",
+"gc": 0,
+"gf": 7,
+"htc": 0,
+"htf": 5
+},
+{
+"casa": "Hungry Lions",
+"fuori": "Leicesterfield",
+"paese": "South-Africa",
+"lega": "1st Division",
+"gc": 2,
+"gf": 0,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Orbit College",
+"fuori": "Midlands Wanderers",
+"paese": "South-Africa",
+"lega": "1st Division",
+"gc": 3,
+"gf": 0,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Olympic Azzaweya",
+"fuori": "Al Malaab El Libby",
+"paese": "Libya",
+"lega": "Premier League",
+"gc": 1,
+"gf": 0,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Al-Sharara",
+"fuori": "Al Ta'awon",
+"paese": "Libya",
+"lega": "Premier League",
+"gc": 2,
+"gf": 1,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Oman Club",
+"fuori": "Sohar",
+"paese": "Oman",
+"lega": "Professional League",
+"gc": 6,
+"gf": 1,
+"htc": 2,
+"htf": 1
+},
+{
+"casa": "Arda Kardzhali",
+"fuori": "Hebar 1918",
+"paese": "Bulgaria",
+"lega": "Cup",
+"gc": 1,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "El Bayadh",
+"fuori": "RC Arba",
+"paese": "Algeria",
+"lega": "Ligue 2",
+"gc": 2,
+"gf": 1,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "GC Mascara",
+"fuori": "ASM Oran",
+"paese": "Algeria",
+"lega": "Ligue 2",
+"gc": 0,
+"gf": 1,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Hussein Dey",
+"fuori": "MC Saida",
+"paese": "Algeria",
+"lega": "Ligue 2",
+"gc": 2,
+"gf": 2,
+"htc": 1,
+"htf": 1
+},
+{
+"casa": "Koléa",
+"fuori": "WA Mostaganem",
+"paese": "Algeria",
+"lega": "Ligue 2",
+"gc": 1,
+"gf": 0,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Mostaganem",
+"fuori": "Taghit",
+"paese": "Algeria",
+"lega": "Ligue 2",
+"gc": 2,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Sidi Benali",
+"fuori": "Tiaret",
+"paese": "Algeria",
+"lega": "Ligue 2",
+"gc": 1,
+"gf": 0,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "WA Tlemcen",
+"fuori": "Usm El Harrach",
+"paese": "Algeria",
+"lega": "Ligue 2",
+"gc": 1,
+"gf": 2,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Blida",
+"fuori": "RC Kouba",
+"paese": "Algeria",
+"lega": "Ligue 2",
+"gc": 0,
+"gf": 1,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Khroub",
+"fuori": "Azazga",
+"paese": "Algeria",
+"lega": "Ligue 2",
+"gc": 1,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Duhok",
+"fuori": "Naft Maysan",
+"paese": "Iraq",
+"lega": "Iraqi League",
+"gc": 1,
+"gf": 1,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Stade Renard",
+"fuori": "Canon",
+"paese": "Cameroon",
+"lega": "Elite One",
+"gc": 1,
+"gf": 0,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Hajer",
+"fuori": "Al Orubah",
+"paese": "Saudi-Arabia",
+"lega": "Division 1",
+"gc": 0,
+"gf": 1,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Al Kholood",
+"fuori": "Al-Hilal Saudi FC",
+"paese": "Saudi-Arabia",
+"lega": "Pro League",
+"gc": 2,
+"gf": 2,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "CS Dinamo București",
+"fuori": "Cetatea Suceava",
+"paese": "Romania",
+"lega": "Liga II",
+"gc": 2,
+"gf": 2,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Interclube",
+"fuori": "Sporting de Cabinda",
+"paese": "Angola",
+"lega": "Girabola",
+"gc": 1,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Flamurtari",
+"fuori": "Pogradeci",
+"paese": "Albania",
+"lega": "1st Division",
+"gc": 1,
+"gf": 0,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Kondzo",
+"fuori": "Vegas",
+"paese": "Congo",
+"lega": "Ligue 1",
+"gc": 1,
+"gf": 2,
+"htc": null,
+"htf": null
+},
+{
+"casa": "A'Ali",
+"fuori": "Al Ahli",
+"paese": "Bahrain",
+"lega": "Premier League",
+"gc": 1,
+"gf": 2,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Al Najma",
+"fuori": "Al Ittifaq Maqaba",
+"paese": "Bahrain",
+"lega": "Premier League",
+"gc": 0,
+"gf": 1,
+"htc": 0,
+"htf": 1
+},
+{
+"casa": "Bahla",
+"fuori": "Fanja",
+"paese": "Oman",
+"lega": "Professional League",
+"gc": 0,
+"gf": 1,
+"htc": 0,
+"htf": 1
+},
+{
+"casa": "Al Mesaimeer",
+"fuori": "Al-Khor",
+"paese": "Qatar",
+"lega": "Second Division",
+"gc": 0,
+"gf": 1,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "SONABEL",
+"fuori": "CFFEB",
+"paese": "Burkina-Faso",
+"lega": "Ligue 1",
+"gc": 1,
+"gf": 1,
+"htc": 0,
+"htf": 1
+},
+{
+"casa": "Al Wahda",
+"fuori": "Shorta",
+"paese": "Syria",
+"lega": "Premier League",
+"gc": 0,
+"gf": 5,
+"htc": 0,
+"htf": 3
+},
+{
+"casa": "Al Hilal",
+"fuori": "Al Sadaqa",
+"paese": "Libya",
+"lega": "Premier League",
+"gc": 3,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Al Wihdat",
+"fuori": "Al Salt",
+"paese": "Jordan",
+"lega": "League",
+"gc": 0,
+"gf": 1,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Al Amir Dongola",
+"fuori": "Al-Ahly Merowe",
+"paese": "Sudan",
+"lega": "Sudani Premier League",
+"gc": 0,
+"gf": 2,
+"htc": null,
+"htf": null
+},
+{
+"casa": "Al Taqadom",
+"fuori": "Al Gash Kassala",
+"paese": "Sudan",
+"lega": "Sudani Premier League",
+"gc": 1,
+"gf": 2,
+"htc": 1,
+"htf": 1
+},
+{
+"casa": "Binga",
+"fuori": "Bakaridjan",
+"paese": "Mali",
+"lega": "Première Division",
+"gc": 0,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Al-Karma",
+"fuori": "Al Talaba",
+"paese": "Iraq",
+"lega": "Iraqi League",
+"gc": 1,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Wisla Plock",
+"fuori": "Raków Częstochowa",
+"paese": "Poland",
+"lega": "Ekstraklasa",
+"gc": 1,
+"gf": 2,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Podbeskidzie",
+"fuori": "Miedz Legnica",
+"paese": "Poland",
+"lega": "I Liga",
+"gc": 1,
+"gf": 1,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Çorum FK",
+"fuori": "Amed",
+"paese": "Turkey",
+"lega": "Süper Lig",
+"gc": 0,
+"gf": 4,
+"htc": 0,
+"htf": 2
+},
+{
+"casa": "Antalyaspor",
+"fuori": "Manisa F.K.",
+"paese": "Turkey",
+"lega": "1. Lig",
+"gc": 2,
+"gf": 1,
+"htc": 1,
+"htf": 1
+},
+{
+"casa": "BFC Dynamo",
+"fuori": "Erzgebirge Aue",
+"paese": "Germany",
+"lega": "Regionalliga - Nordost",
+"gc": 0,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Doxa",
+"fuori": "Ethnikos Achna",
+"paese": "Cyprus",
+"lega": "2. Division",
+"gc": 1,
+"gf": 0,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "USM Alger",
+"fuori": "MC Oran",
+"paese": "Algeria",
+"lega": "Ligue 1",
+"gc": 2,
+"gf": 0,
+"htc": 2,
+"htf": 0
+},
+{
+"casa": "Entebbe UPPC",
+"fuori": "Kitara",
+"paese": "Uganda",
+"lega": "Premier League",
+"gc": 3,
+"gf": 0,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Mosta",
+"fuori": "Gzira United",
+"paese": "Malta",
+"lega": "Premier League",
+"gc": 1,
+"gf": 4,
+"htc": 1,
+"htf": 1
+},
+{
+"casa": "Al Fajr",
+"fuori": "Hilal El-Fasher",
+"paese": "Sudan",
+"lega": "Sudani Premier League",
+"gc": 1,
+"gf": 2,
+"htc": null,
+"htf": null
+},
+{
+"casa": "Admira Wacker",
+"fuori": "Floridsdorfer AC",
+"paese": "Austria",
+"lega": "2. Liga",
+"gc": 1,
+"gf": 1,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "SKU Amstetten",
+"fuori": "SV Kapfenberg",
+"paese": "Austria",
+"lega": "2. Liga",
+"gc": 0,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "First Vienna",
+"fuori": "Rapid Wien II",
+"paese": "Austria",
+"lega": "2. Liga",
+"gc": 2,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Arminia Bielefeld",
+"fuori": "1. FC Kaiserslautern",
+"paese": "Germany",
+"lega": "2. Bundesliga",
+"gc": 2,
+"gf": 2,
+"htc": 1,
+"htf": 1
+},
+{
+"casa": "1. FC Magdeburg",
+"fuori": "1. FC Nürnberg",
+"paese": "Germany",
+"lega": "2. Bundesliga",
+"gc": 1,
+"gf": 1,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Bayern Munich W",
+"fuori": "Nürnberg W",
+"paese": "Germany",
+"lega": "Frauen Bundesliga",
+"gc": 5,
+"gf": 0,
+"htc": 2,
+"htf": 0
+},
+{
+"casa": "Al-Ittihad FC",
+"fuori": "Al-Ahli Jeddah",
+"paese": "Saudi-Arabia",
+"lega": "Pro League",
+"gc": 1,
+"gf": 1,
+"htc": 0,
+"htf": 1
+},
+{
+"casa": "Cape Town City",
+"fuori": "Highbury",
+"paese": "South-Africa",
+"lega": "1st Division",
+"gc": 1,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Universitatea Cluj",
+"fuori": "CFR 1907 Cluj",
+"paese": "Romania",
+"lega": "Liga I",
+"gc": 2,
+"gf": 0,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Rayo Majadahonda",
+"fuori": "Huesca",
+"paese": "Spain",
+"lega": "Primera División RFEF - Group 2",
+"gc": 2,
+"gf": 0,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "FC Viktoria Köln",
+"fuori": "Fortuna Düsseldorf",
+"paese": "Germany",
+"lega": "3. Liga",
+"gc": 1,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Greifswalder FC",
+"fuori": "Hertha BSC II",
+"paese": "Germany",
+"lega": "Regionalliga - Nordost",
+"gc": 4,
+"gf": 1,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Lokomotive Leipzig",
+"fuori": "BFC Preussen",
+"paese": "Germany",
+"lega": "Regionalliga - Nordost",
+"gc": 2,
+"gf": 0,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Sportfreunde Siegen",
+"fuori": "Schalke 04 II",
+"paese": "Germany",
+"lega": "Regionalliga - West",
+"gc": 2,
+"gf": 1,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Mafra",
+"fuori": "Lusitano Évora 1911",
+"paese": "Portugal",
+"lega": "Liga 3",
+"gc": 3,
+"gf": 0,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Stade Briochin",
+"fuori": "Chauray",
+"paese": "France",
+"lega": "National 2 - Group B",
+"gc": 2,
+"gf": 2,
+"htc": 1,
+"htf": 1
+},
+{
+"casa": "Kawkab Marrakech",
+"fuori": "Moghreb Tetouan",
+"paese": "Morocco",
+"lega": "Botola Pro",
+"gc": 1,
+"gf": 0,
+"htc": 0,
+"htf": 0
+}
+]
+}
