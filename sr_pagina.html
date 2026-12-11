@@ -105,7 +105,7 @@ input[type="date"] { font: 500 14px Inter, sans-serif; color: var(--text); backg
 <header>
   <div class="top">
     <div class="logo"><div class="badge">SR</div><div><h1>SR <span>Partite</span></h1><div class="upd" id="upd"></div></div></div>
-    <div class="tools"><a href="SR_Archivio.xlsx" download>Scarica archivio Excel</a><a href="../">DC Tecnica</a><button class="tema" id="tema" type="button">Tema</button></div>
+    <div class="tools"><button type="button" class="tema" id="b-excel">Scarica archivio Excel</button><a href="../">DC Tecnica</a><button class="tema" id="tema" type="button">Tema</button></div>
   </div>
   <nav><button class="on" data-tab="partite" type="button">Partite</button><button data-tab="segnali" type="button">Segnali X</button><button data-tab="archivio" type="button">Archivio e resa</button></nav>
 </header>
@@ -150,7 +150,7 @@ input[type="date"] { font: 500 14px Inter, sans-serif; color: var(--text); backg
   var $ = function (id) { return document.getElementById(id); };
   var esc = function (s) { return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); };
   var f2 = function (x) { return x == null ? "" : Number(x).toFixed(2).replace(".", ","); };
-  var eur = function (x, segno) { if (x == null) return ""; var v = Number(x).toFixed(2).replace(".", ","); return (segno && x > 0 ? "+" : "") + v + " €"; };
+  var eur = function (x, segno) { if (x == null) return ""; var v = Number(x).toLocaleString("it-IT", { minimumFractionDigits: 2, maximumFractionDigits: 2 }); return (segno && x > 0 ? "+" : "") + v + " €"; };
   var sgn = function (x) { return x > 0 ? "pos" : x < 0 ? "neg" : ""; };
   var giorno = function (iso) { var p = iso.split("-"); return p[2] + "/" + p[1] + "/" + p[0]; };
   var nomeGiorno = function (iso) {
@@ -350,6 +350,23 @@ input[type="date"] { font: 500 14px Inter, sans-serif; color: var(--text); backg
   // ---------- Archivio e resa
   $("a-strat").innerHTML = $("f-strat").innerHTML;
   var concluse = D.partite.filter(function (p) { return p.pp != null; });
+  var storico = null;   // archivio dal 2020 (storico.js), caricato solo quando serve
+  function caricaStorico(fatto) {
+    if (storico) return fatto();
+    var usa = function () {
+      var S0 = window.STORICO || { campi: [], righe: [] }, c = S0.campi;
+      storico = S0.righe.map(function (r) { var o = {}; c.forEach(function (k, i) { o[k] = r[i]; }); o.sx = 250; o.x = false; return o; });
+      var primo = D.partite.reduce(function (m, p) { return p.d < m ? p.d : m; }, "9999");
+      storico = storico.filter(function (p) { return p.d < primo; });   // niente doppioni con le partite di GitHub
+      concluse = storico.filter(function (p) { return p.pp != null; }).concat(D.partite.filter(function (p) { return p.pp != null; }));
+      fatto();
+    };
+    if (window.STORICO) return usa();
+    $("a-tit").textContent = "Carico l'archivio…";
+    var sc = document.createElement("script"); sc.src = "storico.js?" + (D.aggiornato || "").replace(/\D/g, "");
+    sc.onload = usa; sc.onerror = function () { storico = []; fatto(); };
+    document.head.appendChild(sc);
+  }
   function filtroA() {
     var dal = $("a-dal").value, al = $("a-al").value, s = $("a-strat").value, pk = $("a-pick").value, sx = $("a-x").checked;
     return concluse.filter(function (p) {
@@ -357,13 +374,14 @@ input[type="date"] { font: 500 14px Inter, sans-serif; color: var(--text); backg
     });
   }
   function resa(lst) {
-    var r = { n: lst.length, vinte: 0, par: 0, st: 0, pp: 0, px: 0 };
+    var r = { n: lst.length, vinte: 0, par: 0, st: 0, pp: 0, px: 0, sx: 0 };
     lst.forEach(function (p) {
-      r.st += p.st; r.pp += p.pp; r.px += (p.px || 0);
+      r.st += p.st; r.pp += p.pp;
+      if (p.px != null) { r.px += p.px; r.sx += p.sx || p.st; }
       if (p.pp > 0) r.vinte++;
       if (p.gh === p.ga) r.par++;
     });
-    r.roiS = r.st ? r.pp / r.st * 100 : null; r.roiX = r.st ? r.px / r.st * 100 : null;
+    r.roiS = r.st ? r.pp / r.st * 100 : null; r.roiX = r.sx ? r.px / r.sx * 100 : null;
     return r;
   }
   var perc = function (a, b) { return b ? (a / b * 100).toFixed(0) + "%" : ""; };
@@ -400,7 +418,57 @@ input[type="date"] { font: 500 14px Inter, sans-serif; color: var(--text); backg
   }
   ["a-dal", "a-al", "a-strat", "a-pick", "a-x"].forEach(function (id) { $(id).onchange = disegnaArchivio; });
   $("a-reset").onclick = function () { $("a-dal").value = $("a-al").value = $("a-strat").value = $("a-pick").value = ""; $("a-x").checked = false; disegnaArchivio(); };
-  disegnaArchivio();
+  if (!$("tab-archivio").hidden) caricaStorico(disegnaArchivio); else disegnaArchivio();
+  document.querySelector('nav button[data-tab="archivio"]').addEventListener("click", function () { caricaStorico(disegnaArchivio); });
+
+  // ---------- Scarica archivio Excel (creato nel browser: tutte le partite, dal 2020 a oggi)
+  function scaricaExcel(btn) {
+    var testo0 = btn.textContent; btn.textContent = "Preparo l'Excel…";
+    var finito = function (msg) { btn.textContent = msg || testo0; if (msg) setTimeout(function () { btn.textContent = testo0; }, 4000); };
+    var costruisci = function () {
+      var tutte = (storico || []).concat(D.partite).slice().sort(function (a, b) {
+        return a.d < b.d ? -1 : a.d > b.d ? 1 : (a.o || "99:99") < (b.o || "99:99") ? -1 : (a.o || "99:99") > (b.o || "99:99") ? 1 : 0; });
+      var wb = new ExcelJS.Workbook(), ws = wb.addWorksheet("Partite", { views: [{ state: "frozen", ySplit: 1 }] });
+      var eur = '#,##0.00 "€"', q2 = "0.00";
+      ws.columns = [["Date", 11, "dd/mm/yyyy"], ["Cat", 8], ["Home", 24], ["Away", 24], ["1", 6, q2], ["X", 6, q2], ["2", 6, q2], ["Pick", 6],
+        ["Strategia", 19], ["ora", 7, "hh:mm"], ["quota", 7, q2], ["Ris", 5], ["Ris", 5], ["Stake", 11, eur], ["BKM", 11],
+        ["Profit", 12, eur], ["X", 6, q2], ["Profit", 12, eur]].map(function (c) {
+        return { header: c[0], width: c[1], style: c[2] ? { numFmt: c[2] } : {} }; });
+      tutte.forEach(function (p) {
+        var sr = p.sr || [], conc = p.gh != null && p.ga != null, d = p.d.split("-");
+        var ora = /^\d{1,2}:\d{2}$/.test(p.o || "") ? (+p.o.split(":")[0] * 60 + +p.o.split(":")[1]) / 1440 : (p.o || null);
+        ws.addRow([new Date(Date.UTC(+d[0], d[1] - 1, +d[2])), p.lg || null, p.h, p.a, sr[0], sr[1], sr[2],
+          p.p === "1" || p.p === "2" ? +p.p : p.p, p.s, ora, p.k, conc ? p.gh : null, conc ? p.ga : null,
+          p.k != null ? p.st : null, p.bk || null, conc ? p.pp : null, p.qx, conc ? p.px : null]);
+      });
+      var testa = ws.getRow(1);
+      testa.eachCell(function (c) { c.font = { bold: true, color: { argb: "FFFFFFFF" }, size: 12 };
+        c.fill = { type: "pattern", pattern: "solid", fgColor: { argb: "FF006100" } }; c.alignment = { horizontal: "center" }; });
+      ws.eachRow(function (row, i) {
+        if (i === 1) return;
+        row.eachCell({ includeEmpty: true }, function (c, n) {
+          c.alignment = { horizontal: n === 3 || n === 4 ? "left" : "center" };
+          if ((n === 16 || n === 18) && typeof c.value === "number") c.font = { color: { argb: c.value > 0 ? "FF006100" : c.value < 0 ? "FFC00000" : "FF000000" } };
+        });
+      });
+      ws.autoFilter = { from: "A1", to: "R1" };
+      wb.xlsx.writeBuffer().then(function (buf) {
+        var a = document.createElement("a");
+        a.href = URL.createObjectURL(new Blob([buf], { type: "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet" }));
+        a.download = "SR_Archivio_" + D.oggi + ".xlsx"; document.body.appendChild(a); a.click(); a.remove();
+        finito("Scaricato: " + tutte.length + " partite");
+      }, function () { finito("Errore nel creare l'Excel"); });
+    };
+    var conLibreria = function () {
+      if (window.ExcelJS) return caricaStorico(costruisci);
+      var sc = document.createElement("script");
+      sc.src = "https://cdnjs.cloudflare.com/ajax/libs/exceljs/4.4.0/exceljs.min.js";
+      sc.onload = function () { caricaStorico(costruisci); }; sc.onerror = function () { finito("Errore: libreria Excel non caricata"); };
+      document.head.appendChild(sc);
+    };
+    conLibreria();
+  }
+  $("b-excel").onclick = function () { scaricaExcel($("b-excel")); };
 })();
 </script>
 </body>
