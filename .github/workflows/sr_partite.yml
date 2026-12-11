@@ -31,7 +31,7 @@ jobs:
           python-version: "3.12"
 
       - name: Installa le librerie
-        run: pip install requests xlsxwriter
+        run: pip install requests pandas numpy
 
       - name: Partite delle strategie, quote BetRebels, Google Sheet e pagina web
         run: python sr_partite.py --strategie sr/strategie.txt --stato sr/stato.json --web docs/sr
