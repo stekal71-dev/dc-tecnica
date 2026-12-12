@@ -145,7 +145,7 @@
 "strategy": "50Percent"
 },
 "Baba Altay|2026-12-12|thanh pho dong nai|ninh binh": {
-"apifTriedAt": 1797057406517,
+"apifTriedAt": 1797082614869,
 "away": "Ninh Binh",
 "day": "2026-12-12",
 "error": "non trovata",
@@ -194,7 +194,7 @@
 "strategy": "CLR"
 },
 "CLR|2026-12-12|thanh pho dong nai|ninh binh": {
-"apifTriedAt": 1797057406517,
+"apifTriedAt": 1797082614869,
 "away": "Ninh Binh",
 "day": "2026-12-12",
 "error": "non trovata",
@@ -486,7 +486,7 @@
 "strategy": "Mat"
 },
 "Mat|2026-12-12|thanh pho dong nai|ninh binh": {
-"apifTriedAt": 1797057406517,
+"apifTriedAt": 1797082614869,
 "away": "Ninh Binh",
 "day": "2026-12-12",
 "error": "non trovata",
@@ -977,7 +977,7 @@
 "strategy": "Vincente"
 },
 "World|2026-12-12|thanh pho dong nai|ninh binh": {
-"apifTriedAt": 1797057406517,
+"apifTriedAt": 1797082614870,
 "away": "Ninh Binh",
 "day": "2026-12-12",
 "error": "non trovata",
