@@ -210,6 +210,33 @@
 ],
 "strategy": "CLR"
 },
+"CLR|2026-12-13|ssu politehnica timisoara|slatina": {
+"away": "CSM Slatina",
+"br": {
+"at": 1797071837550,
+"book": "Betrebels",
+"eventId": 18617244,
+"name": "Poli Timisoara vs. Slatina",
+"odds": [
+1.8889,
+3.25,
+3.6667
+],
+"start": "2026-12-13T09:00:00Z"
+},
+"day": "2026-12-13",
+"firstSeen": 1797071835085,
+"hk": "CLR|2026-12-13|ssu politehnica timisoara|slatina",
+"home": "SSU Politehnica Timisoara",
+"league": "RO2",
+"pick": "2",
+"sr": [
+1.82,
+3.3,
+3.7
+],
+"strategy": "CLR"
+},
 "CLR|2026-12-13|start kristiansand|kristiansund": {
 "away": "Kristiansund BK",
 "br": {
@@ -472,6 +499,33 @@
 4.2,
 3.7,
 1.65
+],
+"strategy": "Mat"
+},
+"Mat|2026-12-13|ssu politehnica timisoara|slatina": {
+"away": "CSM Slatina",
+"br": {
+"at": 1797071837550,
+"book": "Betrebels",
+"eventId": 18617244,
+"name": "Poli Timisoara vs. Slatina",
+"odds": [
+1.8889,
+3.25,
+3.6667
+],
+"start": "2026-12-13T09:00:00Z"
+},
+"day": "2026-12-13",
+"firstSeen": 1797071835085,
+"hk": "Mat|2026-12-13|ssu politehnica timisoara|slatina",
+"home": "SSU Politehnica Timisoara",
+"league": "RO2",
+"pick": "2",
+"sr": [
+1.82,
+3.3,
+3.7
 ],
 "strategy": "Mat"
 },
@@ -963,6 +1017,7 @@
 "Baba Altay|2026-12-12|thanh pho dong nai|ninh binh": "[\"12/12/2026\", \"VN1\", \"Thanh Pho Dong Nai\", \"Ninh Binh\", 4.2, 3.7, 1.65, \"1\", \"Baba Altay\", \"\", null, null, null, 250.0, \"\", null, null, null]",
 "CLR|2026-12-11|mc bayadh|arba": "[\"11/12/2026\", \"DZ2\", \"MC El Bayadh\", \"RC Arba\", 1.9, 2.9, 3.9, \"1\", \"CLR\", \"15:00\", 1.88, 2, 1, 250.0, \"Betrebels\", 220.0, 2.83, -250.0]",
 "CLR|2026-12-12|thanh pho dong nai|ninh binh": "[\"12/12/2026\", \"VN1\", \"Thanh Pho Dong Nai\", \"Ninh Binh\", 4.2, 3.7, 1.65, \"1\", \"CLR\", \"\", null, null, null, 250.0, \"\", null, null, null]",
+"CLR|2026-12-13|ssu politehnica timisoara|slatina": "[\"13/12/2026\", \"RO2\", \"SSU Politehnica Timisoara\", \"CSM Slatina\", 1.82, 3.3, 3.7, \"2\", \"CLR\", \"10:00\", 3.66, null, null, 250.0, \"Betrebels\", null, 3.25, null]",
 "CLR|2026-12-13|start kristiansand|kristiansund": "[\"13/12/2026\", \"NO1\", \"IK Start Kristiansand\", \"Kristiansund BK\", 3.8, 3.9, 1.72, \"1\", \"CLR\", \"17:00\", 3.66, null, null, 250.0, \"Betrebels\", null, 4.25, null]",
 "ClarencitoStrategy|2026-12-10|hajduk split|nordsjalland": "[\"10/12/2026\", \"ECLCU\", \"HNK Hajduk Split\", \"FC Nordsjälland\", 2.35, 3.4, 2.9, \"2\", \"ClarencitoStrategy\", \"21:00\", 2.7, 0, 4, 250.0, \"Bet365\", 425.0, 3.3, -250.0]",
 "ClarencitoStrategy|2026-12-13|slovan bratislava|dac dunajska streda": "[\"13/12/2026\", \"SK1\", \"Slovan Bratislava\", \"DAC Dunajska Streda\", 2.05, 3.6, 3.0, \"2\", \"ClarencitoStrategy\", \"18:00\", 2.75, null, null, 250.0, \"Betrebels\", null, 3.5, null]",
@@ -973,6 +1028,7 @@
 "Koala|2026-12-13|sandefjord fotball|valerenga oslo": "[\"13/12/2026\", \"NO1\", \"Sandefjord Fotball\", \"Valerenga Oslo\", 1.65, 4.33, 4.5, \"2\", \"Koala\", \"17:00\", 4.2, null, null, 250.0, \"Betrebels\", null, 4.75, null]",
 "Mat|2026-12-12|neom|al taawon": "[\"12/12/2026\", \"SA1\", \"NEOM SC\", \"Al Taawon\", 1.82, 3.5, 4.0, \"2\", \"Mat\", \"13:40\", 4.0, null, null, 250.0, \"Betrebels\", null, 3.4, null]",
 "Mat|2026-12-12|thanh pho dong nai|ninh binh": "[\"12/12/2026\", \"VN1\", \"Thanh Pho Dong Nai\", \"Ninh Binh\", 4.2, 3.7, 1.65, \"1\", \"Mat\", \"\", null, null, null, 250.0, \"\", null, null, null]",
+"Mat|2026-12-13|ssu politehnica timisoara|slatina": "[\"13/12/2026\", \"RO2\", \"SSU Politehnica Timisoara\", \"CSM Slatina\", 1.82, 3.3, 3.7, \"2\", \"Mat\", \"10:00\", 3.66, null, null, 250.0, \"Betrebels\", null, 3.25, null]",
 "Mat|2026-12-13|start kristiansand|kristiansund": "[\"13/12/2026\", \"NO1\", \"IK Start Kristiansand\", \"Kristiansund BK\", 3.8, 3.9, 1.72, \"1\", \"Mat\", \"17:00\", 3.66, null, null, 250.0, \"Betrebels\", null, 4.25, null]",
 "Tre|2026-12-12|neom|al taawon": "[\"12/12/2026\", \"SA1\", \"NEOM SC\", \"Al Taawon\", 1.8, 3.5, 3.9, \"2\", \"Tre\", \"13:40\", 4.0, null, null, 250.0, \"Betrebels\", null, 3.4, null]",
 "Tre|2026-12-13|slovan bratislava|dac dunajska streda": "[\"13/12/2026\", \"SK1\", \"Slovan Bratislava\", \"DAC Dunajska Streda\", 2.05, 3.6, 3.0, \"2\", \"Tre\", \"18:00\", 2.75, null, null, 250.0, \"Betrebels\", null, 3.5, null]",
