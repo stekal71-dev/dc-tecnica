@@ -21,6 +21,11 @@
 "home": "NEOM SC",
 "league": "SA1",
 "pick": "2",
+"res": {
+"a": 0,
+"h": 0,
+"src": "soccer-rating"
+},
 "sr": [
 1.8,
 3.5,
@@ -397,6 +402,11 @@
 "home": "FK Austria Wien II",
 "league": "AT2",
 "pick": "1",
+"res": {
+"a": 0,
+"h": 0,
+"src": "soccer-rating"
+},
 "sr": [
 3.1,
 3.5,
@@ -424,6 +434,11 @@
 "home": "CSC 1599 Selimbar",
 "league": "RO2",
 "pick": "1",
+"res": {
+"a": 1,
+"h": 0,
+"src": "soccer-rating"
+},
 "sr": [
 4.1,
 3.6,
@@ -451,6 +466,11 @@
 "home": "NEOM SC",
 "league": "SA1",
 "pick": "2",
+"res": {
+"a": 0,
+"h": 0,
+"src": "soccer-rating"
+},
 "sr": [
 1.8,
 3.5,
@@ -532,6 +552,11 @@
 "home": "NEOM SC",
 "league": "SA1",
 "pick": "2",
+"res": {
+"a": 0,
+"h": 0,
+"src": "soccer-rating"
+},
 "sr": [
 1.82,
 3.5,
@@ -630,6 +655,11 @@
 "home": "NEOM SC",
 "league": "SA1",
 "pick": "2",
+"res": {
+"a": 0,
+"h": 0,
+"src": "soccer-rating"
+},
 "sr": [
 1.8,
 3.5,
@@ -834,6 +864,11 @@
 "home": "ACD Ospitaletto",
 "league": "IT3A",
 "pick": "2",
+"res": {
+"a": 0,
+"h": 1,
+"src": "API-Football"
+},
 "sr": [
 1.53,
 3.6,
@@ -861,6 +896,11 @@
 "home": "Cardiff City",
 "league": "UK2",
 "pick": "1",
+"res": {
+"a": 1,
+"h": 4,
+"src": "API-Football"
+},
 "sr": [
 2.8,
 3.75,
@@ -888,6 +928,11 @@
 "home": "Oxford United",
 "league": "UK3",
 "pick": "2",
+"res": {
+"a": 1,
+"h": 3,
+"src": "API-Football"
+},
 "sr": [
 1.53,
 4.0,
@@ -969,6 +1014,11 @@
 "home": "NEOM SC",
 "league": "SA1",
 "pick": "2",
+"res": {
+"a": 0,
+"h": 0,
+"src": "soccer-rating"
+},
 "sr": [
 1.8,
 3.5,
@@ -1117,7 +1167,7 @@
 }
 },
 "sent": {
-"2020|2026-12-12|neom|al taawon": "[\"12/12/2026\", \"SA1\", \"NEOM SC\", \"Al Taawon\", 1.8, 3.5, 3.9, \"2\", \"2020\", \"13:40\", 4.0, null, null, 250.0, \"Betrebels\", null, 3.4, null]",
+"2020|2026-12-12|neom|al taawon": "[\"12/12/2026\", \"SA1\", \"NEOM SC\", \"Al Taawon\", 1.8, 3.5, 3.9, \"2\", \"2020\", \"13:40\", 4.0, 0, 0, 250.0, \"Betrebels\", -250.0, 3.4, 600.0]",
 "2020|2026-12-13|churchill brothers|goa": "[\"13/12/2026\", \"IN1\", \"Churchill Brothers\", \"FC Goa\", 3.7, 3.5, 1.8, \"1\", \"2020\", \"15:00\", 3.4, null, null, 250.0, \"Betrebels\", null, 3.5, null]",
 "2020|2026-12-13|slovan bratislava|dac dunajska streda": "[\"13/12/2026\", \"SK1\", \"Slovan Bratislava\", \"DAC Dunajska Streda\", 2.05, 3.6, 3.0, \"2\", \"2020\", \"18:00\", 2.75, null, null, 250.0, \"Betrebels\", null, 3.5, null]",
 "2020|2026-12-13|start kristiansand|kristiansund": "[\"13/12/2026\", \"NO1\", \"IK Start Kristiansand\", \"Kristiansund BK\", 4.5, 4.33, 1.65, \"1\", \"2020\", \"17:00\", 3.75, null, null, 250.0, \"Betrebels\", null, 4.33, null]",
@@ -1131,28 +1181,28 @@
 "ClarencitoStrategy|2026-12-10|hajduk split|nordsjalland": "[\"10/12/2026\", \"ECLCU\", \"HNK Hajduk Split\", \"FC Nordsjälland\", 2.35, 3.4, 2.9, \"2\", \"ClarencitoStrategy\", \"21:00\", 2.7, 0, 4, 250.0, \"Bet365\", 425.0, 3.3, -250.0]",
 "ClarencitoStrategy|2026-12-13|churchill brothers|goa": "[\"13/12/2026\", \"IN1\", \"Churchill Brothers\", \"FC Goa\", 3.7, 3.5, 1.8, \"1\", \"ClarencitoStrategy\", \"15:00\", 3.4, null, null, 250.0, \"Betrebels\", null, 3.5, null]",
 "ClarencitoStrategy|2026-12-13|slovan bratislava|dac dunajska streda": "[\"13/12/2026\", \"SK1\", \"Slovan Bratislava\", \"DAC Dunajska Streda\", 2.05, 3.6, 3.0, \"2\", \"ClarencitoStrategy\", \"18:00\", 2.75, null, null, 250.0, \"Betrebels\", null, 3.5, null]",
-"Ghiaccio Pareggi|2026-12-12|austria wien|wacker innsbruck": "[\"12/12/2026\", \"AT2\", \"FK Austria Wien II\", \"FC Wacker Innsbruck\", 3.1, 3.5, 2.05, \"1\", \"Ghiaccio Pareggi\", \"15:30\", 3.1, null, null, 250.0, \"Betrebels\", null, 3.5, null]",
-"Koala|2026-12-12|csc selimbar|acs bacau": "[\"12/12/2026\", \"RO2\", \"CSC 1599 Selimbar\", \"ACS FC Bacau\", 4.1, 3.6, 1.66, \"1\", \"Koala\", \"10:00\", 4.5, null, null, 250.0, \"Betrebels\", null, 3.4, null]",
-"Koala|2026-12-12|neom|al taawon": "[\"12/12/2026\", \"SA1\", \"NEOM SC\", \"Al Taawon\", 1.8, 3.5, 3.9, \"2\", \"Koala\", \"13:40\", 4.0, null, null, 250.0, \"Betrebels\", null, 3.4, null]",
+"Ghiaccio Pareggi|2026-12-12|austria wien|wacker innsbruck": "[\"12/12/2026\", \"AT2\", \"FK Austria Wien II\", \"FC Wacker Innsbruck\", 3.1, 3.5, 2.05, \"1\", \"Ghiaccio Pareggi\", \"15:30\", 3.1, 0, 0, 250.0, \"Betrebels\", -250.0, 3.5, 625.0]",
+"Koala|2026-12-12|csc selimbar|acs bacau": "[\"12/12/2026\", \"RO2\", \"CSC 1599 Selimbar\", \"ACS FC Bacau\", 4.1, 3.6, 1.66, \"1\", \"Koala\", \"10:00\", 4.5, 0, 1, 250.0, \"Betrebels\", -250.0, 3.4, -250.0]",
+"Koala|2026-12-12|neom|al taawon": "[\"12/12/2026\", \"SA1\", \"NEOM SC\", \"Al Taawon\", 1.8, 3.5, 3.9, \"2\", \"Koala\", \"13:40\", 4.0, 0, 0, 250.0, \"Betrebels\", -250.0, 3.4, 600.0]",
 "Koala|2026-12-13|brann bergen|aalesunds": "[\"13/12/2026\", \"NO1\", \"SK Brann Bergen\", \"Aalesunds FK\", 1.55, 4.5, 5.0, \"2\", \"Koala\", \"17:00\", 4.75, null, null, 250.0, \"Betrebels\", null, 5.0, null]",
 "Koala|2026-12-13|sandefjord fotball|valerenga oslo": "[\"13/12/2026\", \"NO1\", \"Sandefjord Fotball\", \"Valerenga Oslo\", 1.65, 4.33, 4.5, \"2\", \"Koala\", \"17:00\", 4.2, null, null, 250.0, \"Betrebels\", null, 4.75, null]",
-"Mat|2026-12-12|neom|al taawon": "[\"12/12/2026\", \"SA1\", \"NEOM SC\", \"Al Taawon\", 1.82, 3.5, 4.0, \"2\", \"Mat\", \"13:40\", 4.0, null, null, 250.0, \"Betrebels\", null, 3.4, null]",
+"Mat|2026-12-12|neom|al taawon": "[\"12/12/2026\", \"SA1\", \"NEOM SC\", \"Al Taawon\", 1.82, 3.5, 4.0, \"2\", \"Mat\", \"13:40\", 4.0, 0, 0, 250.0, \"Betrebels\", -250.0, 3.4, 600.0]",
 "Mat|2026-12-12|thanh pho dong nai|ninh binh": "[\"12/12/2026\", \"VN1\", \"Thanh Pho Dong Nai\", \"Ninh Binh\", 4.2, 3.7, 1.65, \"1\", \"Mat\", \"\", null, null, null, 250.0, \"\", null, null, null]",
 "Mat|2026-12-13|ssu politehnica timisoara|slatina": "[\"13/12/2026\", \"RO2\", \"SSU Politehnica Timisoara\", \"CSM Slatina\", 1.82, 3.3, 3.7, \"2\", \"Mat\", \"10:00\", 3.66, null, null, 250.0, \"Betrebels\", null, 3.25, null]",
 "Mat|2026-12-13|start kristiansand|kristiansund": "[\"13/12/2026\", \"NO1\", \"IK Start Kristiansand\", \"Kristiansund BK\", 3.8, 3.9, 1.72, \"1\", \"Mat\", \"17:00\", 3.66, null, null, 250.0, \"Betrebels\", null, 4.25, null]",
-"Tre|2026-12-12|neom|al taawon": "[\"12/12/2026\", \"SA1\", \"NEOM SC\", \"Al Taawon\", 1.8, 3.5, 3.9, \"2\", \"Tre\", \"13:40\", 4.0, null, null, 250.0, \"Betrebels\", null, 3.4, null]",
+"Tre|2026-12-12|neom|al taawon": "[\"12/12/2026\", \"SA1\", \"NEOM SC\", \"Al Taawon\", 1.8, 3.5, 3.9, \"2\", \"Tre\", \"13:40\", 4.0, 0, 0, 250.0, \"Betrebels\", -250.0, 3.4, 600.0]",
 "Tre|2026-12-13|churchill brothers|goa": "[\"13/12/2026\", \"IN1\", \"Churchill Brothers\", \"FC Goa\", 3.7, 3.5, 1.8, \"1\", \"Tre\", \"15:00\", 3.4, null, null, 250.0, \"Betrebels\", null, 3.5, null]",
 "Tre|2026-12-13|slovan bratislava|dac dunajska streda": "[\"13/12/2026\", \"SK1\", \"Slovan Bratislava\", \"DAC Dunajska Streda\", 2.05, 3.6, 3.0, \"2\", \"Tre\", \"18:00\", 2.75, null, null, 250.0, \"Betrebels\", null, 3.5, null]",
 "Tre|2026-12-13|start kristiansand|kristiansund": "[\"13/12/2026\", \"NO1\", \"IK Start Kristiansand\", \"Kristiansund BK\", 4.5, 4.33, 1.65, \"1\", \"Tre\", \"17:00\", 3.75, null, null, 250.0, \"Betrebels\", null, 4.33, null]",
 "VIPTurkey|2026-12-11|antalyaspor|manisa bbsk": "[\"11/12/2026\", \"TU2\", \"Antalyaspor\", \"Manisa BBSK\", 1.78, 3.6, 4.0, \"2\", \"VIPTurkey\", \"18:00\", 3.8, 2, 1, 250.0, \"Betrebels\", -250.0, 3.4, -250.0]",
 "VIPTurkey|2026-12-11|crotone|scafatese": "[\"11/12/2026\", \"IT3C\", \"FC Crotone\", \"Scafatese Calcio 1922\", 2.15, 3.2, 2.9, \"1\", \"VIPTurkey\", \"20:30\", 2.16, 3, 0, 250.0, \"Betrebels\", 290.0, 3.25, -250.0]",
 "VIPTurkey|2026-12-11|ms kiryat yam|maccabi jaffa": "[\"11/12/2026\", \"IL2\", \"MS Kiryat Yam\", \"Maccabi Jaffa\", 1.52, 4.1, 4.6, \"2\", \"VIPTurkey\", \"14:00\", 4.5, 4, 3, 250.0, \"Betrebels\", -250.0, 4.2, -250.0]",
-"VIPTurkey|2026-12-12|acd ospitaletto|giana erminio": "[\"12/12/2026\", \"IT3A\", \"ACD Ospitaletto\", \"GIANA Erminio\", 1.53, 3.6, 5.25, \"2\", \"VIPTurkey\", \"17:30\", 5.0, null, null, 250.0, \"Betrebels\", null, 3.75, null]",
-"VIPTurkey|2026-12-12|cardiff city|southampton": "[\"12/12/2026\", \"UK2\", \"Cardiff City\", \"Southampton FC\", 2.8, 3.75, 2.1, \"1\", \"VIPTurkey\", \"16:00\", 2.8, null, null, 250.0, \"Betrebels\", null, 4.0, null]",
-"VIPTurkey|2026-12-12|oxford united|blackpool": "[\"12/12/2026\", \"UK3\", \"Oxford United\", \"Blackpool FC\", 1.53, 4.0, 5.0, \"2\", \"VIPTurkey\", \"16:00\", 5.33, null, null, 250.0, \"Betrebels\", null, 4.0, null]",
+"VIPTurkey|2026-12-12|acd ospitaletto|giana erminio": "[\"12/12/2026\", \"IT3A\", \"ACD Ospitaletto\", \"GIANA Erminio\", 1.53, 3.6, 5.25, \"2\", \"VIPTurkey\", \"17:30\", 5.0, 1, 0, 250.0, \"Betrebels\", -250.0, 3.75, -250.0]",
+"VIPTurkey|2026-12-12|cardiff city|southampton": "[\"12/12/2026\", \"UK2\", \"Cardiff City\", \"Southampton FC\", 2.8, 3.75, 2.1, \"1\", \"VIPTurkey\", \"16:00\", 2.8, 4, 1, 250.0, \"Betrebels\", 450.0, 4.0, -250.0]",
+"VIPTurkey|2026-12-12|oxford united|blackpool": "[\"12/12/2026\", \"UK3\", \"Oxford United\", \"Blackpool FC\", 1.53, 4.0, 5.0, \"2\", \"VIPTurkey\", \"16:00\", 5.33, 3, 1, 250.0, \"Betrebels\", -250.0, 4.0, -250.0]",
 "VIPTurkey|2026-12-13|cremonese|carrarese": "[\"13/12/2026\", \"IT2\", \"US Cremonese\", \"Carrarese Calcio\", 2.1, 3.1, 3.2, \"2\", \"VIPTurkey\", \"15:00\", 3.4, null, null, 250.0, \"Betrebels\", null, 3.1, null]",
 "VIPTurkey|2026-12-13|sariyer gk|bursaspor": "[\"13/12/2026\", \"TU2\", \"Sariyer GK\", \"Bursaspor\", 5.75, 4.4, 1.46, \"1\", \"VIPTurkey\", \"17:00\", 5.75, null, null, 250.0, \"Betrebels\", null, 4.2, null]",
-"Vincente|2026-12-12|neom|al taawon": "[\"12/12/2026\", \"SA1\", \"NEOM SC\", \"Al Taawon\", 1.8, 3.5, 3.9, \"2\", \"Vincente\", \"13:40\", 4.0, null, null, 250.0, \"Betrebels\", null, 3.4, null]",
+"Vincente|2026-12-12|neom|al taawon": "[\"12/12/2026\", \"SA1\", \"NEOM SC\", \"Al Taawon\", 1.8, 3.5, 3.9, \"2\", \"Vincente\", \"13:40\", 4.0, 0, 0, 250.0, \"Betrebels\", -250.0, 3.4, 600.0]",
 "Vincente|2026-12-13|churchill brothers|goa": "[\"13/12/2026\", \"IN1\", \"Churchill Brothers\", \"FC Goa\", 3.7, 3.5, 1.8, \"1\", \"Vincente\", \"15:00\", 3.4, null, null, 250.0, \"Betrebels\", null, 3.5, null]",
 "Vincente|2026-12-13|sandefjord fotball|valerenga oslo": "[\"13/12/2026\", \"NO1\", \"Sandefjord Fotball\", \"Valerenga Oslo\", 1.65, 4.33, 4.5, \"2\", \"Vincente\", \"17:00\", 4.2, null, null, 250.0, \"Betrebels\", null, 4.75, null]",
 "Vincente|2026-12-13|slovan bratislava|dac dunajska streda": "[\"13/12/2026\", \"SK1\", \"Slovan Bratislava\", \"DAC Dunajska Streda\", 2.05, 3.6, 3.0, \"2\", \"Vincente\", \"18:00\", 2.75, null, null, 250.0, \"Betrebels\", null, 3.5, null]",
