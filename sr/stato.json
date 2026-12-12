@@ -144,6 +144,23 @@
 ],
 "strategy": "50Percent"
 },
+"Baba Altay|2026-12-12|thanh pho dong nai|ninh binh": {
+"apifTriedAt": 1797057406517,
+"away": "Ninh Binh",
+"day": "2026-12-12",
+"error": "non trovata",
+"firstSeen": 1797057401121,
+"hk": "Baba Altay|2026-12-12|thanh pho dong nai|ninh binh",
+"home": "Thanh Pho Dong Nai",
+"league": "VN1",
+"pick": "1",
+"sr": [
+4.2,
+3.7,
+1.65
+],
+"strategy": "Baba Altay"
+},
 "CLR|2026-12-11|mc bayadh|arba": {
 "away": "RC Arba",
 "br": {
@@ -173,6 +190,50 @@
 1.9,
 2.9,
 3.9
+],
+"strategy": "CLR"
+},
+"CLR|2026-12-12|thanh pho dong nai|ninh binh": {
+"apifTriedAt": 1797057406517,
+"away": "Ninh Binh",
+"day": "2026-12-12",
+"error": "non trovata",
+"firstSeen": 1797057401120,
+"hk": "CLR|2026-12-12|thanh pho dong nai|ninh binh",
+"home": "Thanh Pho Dong Nai",
+"league": "VN1",
+"pick": "1",
+"sr": [
+4.2,
+3.7,
+1.65
+],
+"strategy": "CLR"
+},
+"CLR|2026-12-13|start kristiansand|kristiansund": {
+"away": "Kristiansund BK",
+"br": {
+"at": 1797057404091,
+"book": "Betrebels",
+"eventId": 17666766,
+"name": "Start vs. Kristiansund",
+"odds": [
+3.6667,
+4.25,
+1.75
+],
+"start": "2026-12-13T16:00:00Z"
+},
+"day": "2026-12-13",
+"firstSeen": 1797057401120,
+"hk": "CLR|2026-12-13|start kristiansand|kristiansund",
+"home": "IK Start Kristiansand",
+"league": "NO1",
+"pick": "1",
+"sr": [
+3.8,
+3.9,
+1.72
 ],
 "strategy": "CLR"
 },
@@ -369,6 +430,77 @@
 4.5
 ],
 "strategy": "Koala"
+},
+"Mat|2026-12-12|neom|al taawon": {
+"away": "Al Taawon",
+"br": {
+"at": 1797057404797,
+"book": "Betrebels",
+"eventId": 18462333,
+"name": "Neom SC vs. AL Taawoun",
+"odds": [
+1.8667,
+3.4,
+4.0
+],
+"start": "2026-12-12T12:40:00Z"
+},
+"day": "2026-12-12",
+"firstSeen": 1797057401120,
+"hk": "Mat|2026-12-12|neom|al taawon",
+"home": "NEOM SC",
+"league": "SA1",
+"pick": "2",
+"sr": [
+1.82,
+3.5,
+4.0
+],
+"strategy": "Mat"
+},
+"Mat|2026-12-12|thanh pho dong nai|ninh binh": {
+"apifTriedAt": 1797057406517,
+"away": "Ninh Binh",
+"day": "2026-12-12",
+"error": "non trovata",
+"firstSeen": 1797057401120,
+"hk": "Mat|2026-12-12|thanh pho dong nai|ninh binh",
+"home": "Thanh Pho Dong Nai",
+"league": "VN1",
+"pick": "1",
+"sr": [
+4.2,
+3.7,
+1.65
+],
+"strategy": "Mat"
+},
+"Mat|2026-12-13|start kristiansand|kristiansund": {
+"away": "Kristiansund BK",
+"br": {
+"at": 1797057404091,
+"book": "Betrebels",
+"eventId": 17666766,
+"name": "Start vs. Kristiansund",
+"odds": [
+3.6667,
+4.25,
+1.75
+],
+"start": "2026-12-13T16:00:00Z"
+},
+"day": "2026-12-13",
+"firstSeen": 1797057401121,
+"hk": "Mat|2026-12-13|start kristiansand|kristiansund",
+"home": "IK Start Kristiansand",
+"league": "NO1",
+"pick": "1",
+"sr": [
+3.8,
+3.9,
+1.72
+],
+"strategy": "Mat"
 },
 "Tre|2026-12-12|neom|al taawon": {
 "away": "Al Taawon",
@@ -628,6 +760,60 @@
 ],
 "strategy": "VIPTurkey"
 },
+"VIPTurkey|2026-12-13|cremonese|carrarese": {
+"away": "Carrarese Calcio",
+"br": {
+"at": 1797057405494,
+"book": "Betrebels",
+"eventId": 17666832,
+"name": "Cremonese vs. Carrarese",
+"odds": [
+2.1667,
+3.1,
+3.4
+],
+"start": "2026-12-13T14:00:00Z"
+},
+"day": "2026-12-13",
+"firstSeen": 1797057401121,
+"hk": "VIPTurkey|2026-12-13|cremonese|carrarese",
+"home": "US Cremonese",
+"league": "IT2",
+"pick": "2",
+"sr": [
+2.1,
+3.1,
+3.2
+],
+"strategy": "VIPTurkey"
+},
+"VIPTurkey|2026-12-13|sariyer gk|bursaspor": {
+"away": "Bursaspor",
+"br": {
+"at": 1797057406023,
+"book": "Betrebels",
+"eventId": 18617141,
+"name": "Sariyer vs. Bursaspor",
+"odds": [
+5.75,
+4.2,
+1.4546
+],
+"start": "2026-12-13T16:00:00Z"
+},
+"day": "2026-12-13",
+"firstSeen": 1797057401121,
+"hk": "VIPTurkey|2026-12-13|sariyer gk|bursaspor",
+"home": "Sariyer GK",
+"league": "TU2",
+"pick": "1",
+"sr": [
+5.75,
+4.4,
+1.46
+],
+"strategy": "VIPTurkey"
+},
 "Vincente|2026-12-12|neom|al taawon": {
 "away": "Al Taawon",
 "br": {
@@ -735,6 +921,23 @@
 1.65
 ],
 "strategy": "Vincente"
+},
+"World|2026-12-12|thanh pho dong nai|ninh binh": {
+"apifTriedAt": 1797057406517,
+"away": "Ninh Binh",
+"day": "2026-12-12",
+"error": "non trovata",
+"firstSeen": 1797057401121,
+"hk": "World|2026-12-12|thanh pho dong nai|ninh binh",
+"home": "Thanh Pho Dong Nai",
+"league": "VN1",
+"pick": "1",
+"sr": [
+4.2,
+3.7,
+1.65
+],
+"strategy": "World"
 }
 },
 "segnali": {
@@ -757,7 +960,10 @@
 "2020|2026-12-13|start kristiansand|kristiansund": "[\"13/12/2026\", \"NO1\", \"IK Start Kristiansand\", \"Kristiansund BK\", 4.5, 4.33, 1.65, \"1\", \"2020\", \"17:00\", 3.75, null, null, 250.0, \"Betrebels\", null, 4.33, null]",
 "50Percent|2026-12-10|anderlecht|hoffenheim": "[\"10/12/2026\", \"ELCUP\", \"RSC Anderlecht\", \"1899 Hoffenheim\", 2.6, 3.8, 2.5, \"2\", \"50Percent\", \"18:45\", 2.55, 1, 4, 250.0, \"Bet365\", 387.5, 3.75, -250.0]",
 "50Percent|2026-12-10|olympique marseille|celta vigo": "[\"10/12/2026\", \"ELCUP\", \"Olympique Marseille\", \"Celta de Vigo\", 2.2, 3.7, 3.1, \"1\", \"50Percent\", \"18:45\", 2.3, 1, 1, 250.0, \"Bet365\", -250.0, 3.5, 625.0]",
+"Baba Altay|2026-12-12|thanh pho dong nai|ninh binh": "[\"12/12/2026\", \"VN1\", \"Thanh Pho Dong Nai\", \"Ninh Binh\", 4.2, 3.7, 1.65, \"1\", \"Baba Altay\", \"\", null, null, null, 250.0, \"\", null, null, null]",
 "CLR|2026-12-11|mc bayadh|arba": "[\"11/12/2026\", \"DZ2\", \"MC El Bayadh\", \"RC Arba\", 1.9, 2.9, 3.9, \"1\", \"CLR\", \"15:00\", 1.88, 2, 1, 250.0, \"Betrebels\", 220.0, 2.83, -250.0]",
+"CLR|2026-12-12|thanh pho dong nai|ninh binh": "[\"12/12/2026\", \"VN1\", \"Thanh Pho Dong Nai\", \"Ninh Binh\", 4.2, 3.7, 1.65, \"1\", \"CLR\", \"\", null, null, null, 250.0, \"\", null, null, null]",
+"CLR|2026-12-13|start kristiansand|kristiansund": "[\"13/12/2026\", \"NO1\", \"IK Start Kristiansand\", \"Kristiansund BK\", 3.8, 3.9, 1.72, \"1\", \"CLR\", \"17:00\", 3.66, null, null, 250.0, \"Betrebels\", null, 4.25, null]",
 "ClarencitoStrategy|2026-12-10|hajduk split|nordsjalland": "[\"10/12/2026\", \"ECLCU\", \"HNK Hajduk Split\", \"FC Nordsjälland\", 2.35, 3.4, 2.9, \"2\", \"ClarencitoStrategy\", \"21:00\", 2.7, 0, 4, 250.0, \"Bet365\", 425.0, 3.3, -250.0]",
 "ClarencitoStrategy|2026-12-13|slovan bratislava|dac dunajska streda": "[\"13/12/2026\", \"SK1\", \"Slovan Bratislava\", \"DAC Dunajska Streda\", 2.05, 3.6, 3.0, \"2\", \"ClarencitoStrategy\", \"18:00\", 2.75, null, null, 250.0, \"Betrebels\", null, 3.5, null]",
 "Ghiaccio Pareggi|2026-12-12|austria wien|wacker innsbruck": "[\"12/12/2026\", \"AT2\", \"FK Austria Wien II\", \"FC Wacker Innsbruck\", 3.1, 3.5, 2.05, \"1\", \"Ghiaccio Pareggi\", \"15:30\", 3.1, null, null, 250.0, \"Betrebels\", null, 3.5, null]",
@@ -765,6 +971,9 @@
 "Koala|2026-12-12|neom|al taawon": "[\"12/12/2026\", \"SA1\", \"NEOM SC\", \"Al Taawon\", 1.8, 3.5, 3.9, \"2\", \"Koala\", \"13:40\", 4.0, null, null, 250.0, \"Betrebels\", null, 3.4, null]",
 "Koala|2026-12-13|brann bergen|aalesunds": "[\"13/12/2026\", \"NO1\", \"SK Brann Bergen\", \"Aalesunds FK\", 1.55, 4.5, 5.0, \"2\", \"Koala\", \"17:00\", 4.75, null, null, 250.0, \"Betrebels\", null, 5.0, null]",
 "Koala|2026-12-13|sandefjord fotball|valerenga oslo": "[\"13/12/2026\", \"NO1\", \"Sandefjord Fotball\", \"Valerenga Oslo\", 1.65, 4.33, 4.5, \"2\", \"Koala\", \"17:00\", 4.2, null, null, 250.0, \"Betrebels\", null, 4.75, null]",
+"Mat|2026-12-12|neom|al taawon": "[\"12/12/2026\", \"SA1\", \"NEOM SC\", \"Al Taawon\", 1.82, 3.5, 4.0, \"2\", \"Mat\", \"13:40\", 4.0, null, null, 250.0, \"Betrebels\", null, 3.4, null]",
+"Mat|2026-12-12|thanh pho dong nai|ninh binh": "[\"12/12/2026\", \"VN1\", \"Thanh Pho Dong Nai\", \"Ninh Binh\", 4.2, 3.7, 1.65, \"1\", \"Mat\", \"\", null, null, null, 250.0, \"\", null, null, null]",
+"Mat|2026-12-13|start kristiansand|kristiansund": "[\"13/12/2026\", \"NO1\", \"IK Start Kristiansand\", \"Kristiansund BK\", 3.8, 3.9, 1.72, \"1\", \"Mat\", \"17:00\", 3.66, null, null, 250.0, \"Betrebels\", null, 4.25, null]",
 "Tre|2026-12-12|neom|al taawon": "[\"12/12/2026\", \"SA1\", \"NEOM SC\", \"Al Taawon\", 1.8, 3.5, 3.9, \"2\", \"Tre\", \"13:40\", 4.0, null, null, 250.0, \"Betrebels\", null, 3.4, null]",
 "Tre|2026-12-13|slovan bratislava|dac dunajska streda": "[\"13/12/2026\", \"SK1\", \"Slovan Bratislava\", \"DAC Dunajska Streda\", 2.05, 3.6, 3.0, \"2\", \"Tre\", \"18:00\", 2.75, null, null, 250.0, \"Betrebels\", null, 3.5, null]",
 "Tre|2026-12-13|start kristiansand|kristiansund": "[\"13/12/2026\", \"NO1\", \"IK Start Kristiansand\", \"Kristiansund BK\", 4.5, 4.33, 1.65, \"1\", \"Tre\", \"17:00\", 3.75, null, null, 250.0, \"Betrebels\", null, 4.33, null]",
@@ -774,9 +983,12 @@
 "VIPTurkey|2026-12-12|acd ospitaletto|giana erminio": "[\"12/12/2026\", \"IT3A\", \"ACD Ospitaletto\", \"GIANA Erminio\", 1.53, 3.6, 5.25, \"2\", \"VIPTurkey\", \"17:30\", 5.0, null, null, 250.0, \"Betrebels\", null, 3.75, null]",
 "VIPTurkey|2026-12-12|cardiff city|southampton": "[\"12/12/2026\", \"UK2\", \"Cardiff City\", \"Southampton FC\", 2.8, 3.75, 2.1, \"1\", \"VIPTurkey\", \"16:00\", 2.8, null, null, 250.0, \"Betrebels\", null, 4.0, null]",
 "VIPTurkey|2026-12-12|oxford united|blackpool": "[\"12/12/2026\", \"UK3\", \"Oxford United\", \"Blackpool FC\", 1.53, 4.0, 5.0, \"2\", \"VIPTurkey\", \"16:00\", 5.33, null, null, 250.0, \"Betrebels\", null, 4.0, null]",
+"VIPTurkey|2026-12-13|cremonese|carrarese": "[\"13/12/2026\", \"IT2\", \"US Cremonese\", \"Carrarese Calcio\", 2.1, 3.1, 3.2, \"2\", \"VIPTurkey\", \"15:00\", 3.4, null, null, 250.0, \"Betrebels\", null, 3.1, null]",
+"VIPTurkey|2026-12-13|sariyer gk|bursaspor": "[\"13/12/2026\", \"TU2\", \"Sariyer GK\", \"Bursaspor\", 5.75, 4.4, 1.46, \"1\", \"VIPTurkey\", \"17:00\", 5.75, null, null, 250.0, \"Betrebels\", null, 4.2, null]",
 "Vincente|2026-12-12|neom|al taawon": "[\"12/12/2026\", \"SA1\", \"NEOM SC\", \"Al Taawon\", 1.8, 3.5, 3.9, \"2\", \"Vincente\", \"13:40\", 4.0, null, null, 250.0, \"Betrebels\", null, 3.4, null]",
 "Vincente|2026-12-13|sandefjord fotball|valerenga oslo": "[\"13/12/2026\", \"NO1\", \"Sandefjord Fotball\", \"Valerenga Oslo\", 1.65, 4.33, 4.5, \"2\", \"Vincente\", \"17:00\", 4.2, null, null, 250.0, \"Betrebels\", null, 4.75, null]",
 "Vincente|2026-12-13|slovan bratislava|dac dunajska streda": "[\"13/12/2026\", \"SK1\", \"Slovan Bratislava\", \"DAC Dunajska Streda\", 2.05, 3.6, 3.0, \"2\", \"Vincente\", \"18:00\", 2.75, null, null, 250.0, \"Betrebels\", null, 3.5, null]",
-"Vincente|2026-12-13|start kristiansand|kristiansund": "[\"13/12/2026\", \"NO1\", \"IK Start Kristiansand\", \"Kristiansund BK\", 4.5, 4.33, 1.65, \"1\", \"Vincente\", \"17:00\", 3.75, null, null, 250.0, \"Betrebels\", null, 4.33, null]"
+"Vincente|2026-12-13|start kristiansand|kristiansund": "[\"13/12/2026\", \"NO1\", \"IK Start Kristiansand\", \"Kristiansund BK\", 4.5, 4.33, 1.65, \"1\", \"Vincente\", \"17:00\", 3.75, null, null, 250.0, \"Betrebels\", null, 4.33, null]",
+"World|2026-12-12|thanh pho dong nai|ninh binh": "[\"12/12/2026\", \"VN1\", \"Thanh Pho Dong Nai\", \"Ninh Binh\", 4.2, 3.7, 1.65, \"1\", \"World\", \"\", null, null, null, 250.0, \"\", null, null, null]"
 }
 }
