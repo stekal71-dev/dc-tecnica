@@ -1,5 +1,5 @@
 {
-"scaricato": "2026-12-13T07:42:28",
+"scaricato": "2026-12-13T11:41:30",
 "partite": [
 {
 "casa": "Green City",
@@ -619,6 +619,16 @@
 "gc": 2,
 "gf": 0,
 "htc": 2,
+"htf": 0
+},
+{
+"casa": "Yapei",
+"fuori": "VC Warriors",
+"paese": "Ghana",
+"lega": "Division One League",
+"gc": 1,
+"gf": 0,
+"htc": 0,
 "htf": 0
 },
 {
@@ -1382,6 +1392,26 @@
 "htf": 0
 },
 {
+"casa": "Riltzi",
+"fuori": "Aksakovo",
+"paese": "Bulgaria",
+"lega": "Third League - Northeast",
+"gc": 1,
+"gf": 3,
+"htc": 1,
+"htf": 2
+},
+{
+"casa": "Devnya 2005",
+"fuori": "Botev Novi Pazar",
+"paese": "Bulgaria",
+"lega": "Third League - Northeast",
+"gc": 1,
+"gf": 2,
+"htc": 0,
+"htf": 1
+},
+{
 "casa": "Gharraf",
 "fuori": "Zakho",
 "paese": "Iraq",
@@ -1429,6 +1459,146 @@
 "gc": 0,
 "gf": 0,
 "htc": 0,
+"htf": 0
+},
+{
+"casa": "Bradul Putna",
+"fuori": "Târgu Secuiesc",
+"paese": "Romania",
+"lega": "Liga III - Serie 1",
+"gc": 1,
+"gf": 1,
+"htc": 0,
+"htf": 1
+},
+{
+"casa": "Carpati Covasna",
+"fuori": "ARO Muscelul Câmpulung",
+"paese": "Romania",
+"lega": "Liga III - Serie 2",
+"gc": 1,
+"gf": 8,
+"htc": 1,
+"htf": 4
+},
+{
+"casa": "Săcele",
+"fuori": "Corona Braşov",
+"paese": "Romania",
+"lega": "Liga III - Serie 2",
+"gc": 0,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Tricolorul Breaza",
+"fuori": "ACS Mediaş 2022",
+"paese": "Romania",
+"lega": "Liga III - Serie 2",
+"gc": 1,
+"gf": 5,
+"htc": 1,
+"htf": 1
+},
+{
+"casa": "Berca",
+"fuori": "Blejoi",
+"paese": "Romania",
+"lega": "Liga III - Serie 3",
+"gc": 0,
+"gf": 3,
+"htc": 0,
+"htf": 2
+},
+{
+"casa": "Plopeni",
+"fuori": "Voința Crevedia",
+"paese": "Romania",
+"lega": "Liga III - Serie 3",
+"gc": 1,
+"gf": 1,
+"htc": 1,
+"htf": 1
+},
+{
+"casa": "Păuleşti",
+"fuori": "Viitorul Corbeanca",
+"paese": "Romania",
+"lega": "Liga III - Serie 3",
+"gc": 3,
+"gf": 1,
+"htc": 1,
+"htf": 1
+},
+{
+"casa": "Tunari",
+"fuori": "Flacăra Moreni",
+"paese": "Romania",
+"lega": "Liga III - Serie 3",
+"gc": 1,
+"gf": 0,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Axiopolis",
+"fuori": "Unirea Braniştea",
+"paese": "Romania",
+"lega": "Liga III - Serie 4",
+"gc": 1,
+"gf": 5,
+"htc": 0,
+"htf": 1
+},
+{
+"casa": "Progresul Fundulea",
+"fuori": "Recolta Gheorghe Doja",
+"paese": "Romania",
+"lega": "Liga III - Serie 4",
+"gc": 3,
+"gf": 0,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Dunărea 2020 Giurgiu",
+"fuori": "Omega Sport",
+"paese": "Romania",
+"lega": "Liga III - Serie 5",
+"gc": 0,
+"gf": 1,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Minerul Lupeni",
+"fuori": "Vulturii Fărcăşeşti",
+"paese": "Romania",
+"lega": "Liga III - Serie 6",
+"gc": 2,
+"gf": 1,
+"htc": 2,
+"htf": 1
+},
+{
+"casa": "Păușești",
+"fuori": "Filiaşi",
+"paese": "Romania",
+"lega": "Liga III - Serie 6",
+"gc": 3,
+"gf": 0,
+"htc": 2,
+"htf": 0
+},
+{
+"casa": "SCM Zalău",
+"fuori": "Sighetu Marmaţiei",
+"paese": "Romania",
+"lega": "Liga III - Serie 8",
+"gc": 3,
+"gf": 0,
+"htc": 1,
 "htf": 0
 },
 {
@@ -1500,6 +1670,16 @@
 "gf": 0,
 "htc": 1,
 "htf": 0
+},
+{
+"casa": "Nottingham Forest W",
+"fuori": "Sunderland W",
+"paese": "England",
+"lega": "FA Women's Cup",
+"gc": 3,
+"gf": 2,
+"htc": 1,
+"htf": 1
 },
 {
 "casa": "MAFCO",
@@ -2566,6 +2746,26 @@
 "fuori": "IRB Nezla",
 "paese": "Algeria",
 "lega": "Ligue 2",
+"gc": 1,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Manzini Sea Birds",
+"fuori": "Moneni Pirates",
+"paese": "Eswatini",
+"lega": "Premier League",
+"gc": 2,
+"gf": 2,
+"htc": 2,
+"htf": 1
+},
+{
+"casa": "Madlenya",
+"fuori": "Red Rhinos",
+"paese": "Eswatini",
+"lega": "Premier League",
 "gc": 1,
 "gf": 0,
 "htc": 0,
@@ -3892,6 +4092,16 @@
 "htf": 1
 },
 {
+"casa": "Fraserburgh",
+"fuori": "Buckie Thistle",
+"paese": "Scotland",
+"lega": "Football League - Highland League",
+"gc": 3,
+"gf": 1,
+"htc": 2,
+"htf": 1
+},
+{
 "casa": "Dundee Utd",
 "fuori": "ST Mirren",
 "paese": "Scotland",
@@ -4480,6 +4690,126 @@
 "gf": 1,
 "htc": 0,
 "htf": 1
+},
+{
+"casa": "Auchinleck Talbot",
+"fuori": "Clydebank",
+"paese": "Scotland",
+"lega": "Football League - Lowland League",
+"gc": 0,
+"gf": 2,
+"htc": 0,
+"htf": 2
+},
+{
+"casa": "Bo'ness United",
+"fuori": "Berwick Rangers",
+"paese": "Scotland",
+"lega": "Football League - Lowland League",
+"gc": 1,
+"gf": 3,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Bonnyrigg Rose Athletic",
+"fuori": "Linlithgow Rose",
+"paese": "Scotland",
+"lega": "Football League - Lowland League",
+"gc": 4,
+"gf": 1,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Brechin",
+"fuori": "Tranent Juniors",
+"paese": "Scotland",
+"lega": "Football League - Lowland League",
+"gc": 1,
+"gf": 2,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Caledonian Braves",
+"fuori": "Troon FC",
+"paese": "Scotland",
+"lega": "Football League - Lowland League",
+"gc": 4,
+"gf": 3,
+"htc": 2,
+"htf": 2
+},
+{
+"casa": "Celtic II",
+"fuori": "Largs Thistle",
+"paese": "Scotland",
+"lega": "Football League - Lowland League",
+"gc": 1,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Cumnock Juniors",
+"fuori": "Pollok",
+"paese": "Scotland",
+"lega": "Football League - Lowland League",
+"gc": 1,
+"gf": 3,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Dunipace",
+"fuori": "Cowdenbeath",
+"paese": "Scotland",
+"lega": "Football League - Lowland League",
+"gc": 1,
+"gf": 4,
+"htc": 0,
+"htf": 1
+},
+{
+"casa": "East Stirlingshire",
+"fuori": "Gala Fairydean Rovers",
+"paese": "Scotland",
+"lega": "Football League - Lowland League",
+"gc": 0,
+"gf": 2,
+"htc": 0,
+"htf": 2
+},
+{
+"casa": "Gretna 2008",
+"fuori": "Albion Rovers",
+"paese": "Scotland",
+"lega": "Football League - Lowland League",
+"gc": 1,
+"gf": 1,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Kilwinning Rangers",
+"fuori": " Johnstone Burgh",
+"paese": "Scotland",
+"lega": "Football League - Lowland League",
+"gc": 3,
+"gf": 0,
+"htc": 2,
+"htf": 0
+},
+{
+"casa": "Stirling University",
+"fuori": "Musselburgh Athletic",
+"paese": "Scotland",
+"lega": "Football League - Lowland League",
+"gc": 4,
+"gf": 2,
+"htc": 2,
+"htf": 2
 },
 {
 "casa": "Hallescher FC",
@@ -5162,6 +5492,56 @@
 "htf": 0
 },
 {
+"casa": "AS Cotonou",
+"fuori": "Damissa",
+"paese": "Benin",
+"lega": "Championnat National",
+"gc": 0,
+"gf": 2,
+"htc": 0,
+"htf": 1
+},
+{
+"casa": "Ayema",
+"fuori": "Espoir Savalou",
+"paese": "Benin",
+"lega": "Championnat National",
+"gc": 1,
+"gf": 1,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Coton Sport Ouidah",
+"fuori": "AS Sobemap",
+"paese": "Benin",
+"lega": "Championnat National",
+"gc": 2,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Loto Popo",
+"fuori": "ASVO",
+"paese": "Benin",
+"lega": "Championnat National",
+"gc": 1,
+"gf": 1,
+"htc": null,
+"htf": null
+},
+{
+"casa": "Panthères",
+"fuori": "Kraké",
+"paese": "Benin",
+"lega": "Championnat National",
+"gc": 0,
+"gf": 1,
+"htc": 0,
+"htf": 1
+},
+{
 "casa": "Aston Villa U21",
 "fuori": "Manchester United U21",
 "paese": "England",
@@ -5170,6 +5550,96 @@
 "gf": 5,
 "htc": 0,
 "htf": 2
+},
+{
+"casa": "Golden Kicks",
+"fuori": "Kotoku Royals",
+"paese": "Ghana",
+"lega": "Division One League",
+"gc": 3,
+"gf": 0,
+"htc": 2,
+"htf": 0
+},
+{
+"casa": "Golden Warriors",
+"fuori": "Hakla SC",
+"paese": "Ghana",
+"lega": "Division One League",
+"gc": 2,
+"gf": 0,
+"htc": null,
+"htf": null
+},
+{
+"casa": "Mighty Royals",
+"fuori": "Techiman Liberty",
+"paese": "Ghana",
+"lega": "Division One League",
+"gc": 2,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Nania",
+"fuori": "Great Olympics",
+"paese": "Ghana",
+"lega": "Division One League",
+"gc": 2,
+"gf": 2,
+"htc": null,
+"htf": null
+},
+{
+"casa": "Nations",
+"fuori": "Ebusua Dwarfs",
+"paese": "Ghana",
+"lega": "Division One League",
+"gc": 1,
+"gf": 0,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Northern City",
+"fuori": "Real Tamale",
+"paese": "Ghana",
+"lega": "Division One League",
+"gc": 1,
+"gf": 2,
+"htc": null,
+"htf": null
+},
+{
+"casa": "PAC Academy",
+"fuori": "Skyy",
+"paese": "Ghana",
+"lega": "Division One League",
+"gc": 1,
+"gf": 1,
+"htc": 1,
+"htf": 1
+},
+{
+"casa": "Pro-Sports Academy",
+"fuori": "Ebiemo FC",
+"paese": "Ghana",
+"lega": "Division One League",
+"gc": 4,
+"gf": 1,
+"htc": 2,
+"htf": 0
+},
+{
+"casa": "Rospak",
+"fuori": "Fettehman United",
+"paese": "Ghana",
+"lega": "Division One League",
+"gc": 1,
+"gf": 0,
+"htc": 0,
+"htf": 0
 },
 {
 "casa": "Siroki Brijeg",
@@ -7422,6 +7892,16 @@
 "htf": null
 },
 {
+"casa": "FAR Rabat W",
+"fuori": "Naegohyang W",
+"paese": "World",
+"lega": "FIFA Women Champions Cup",
+"gc": 0,
+"gf": 1,
+"htc": 0,
+"htf": 0
+},
+{
 "casa": "CR Belouizdad",
 "fuori": "Red Arrows",
 "paese": "World",
@@ -7660,6 +8140,16 @@
 "gf": 2,
 "htc": 1,
 "htf": 1
+},
+{
+"casa": "ASA",
+"fuori": "Falcon",
+"paese": "World",
+"lega": "Friendlies Clubs",
+"gc": 3,
+"gf": 1,
+"htc": 1,
+"htf": 0
 },
 {
 "casa": "GIL Vicente",

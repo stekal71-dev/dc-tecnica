@@ -1,5 +1,5 @@
 {
-"scaricato": "2026-12-13T07:42:36",
+"scaricato": "2026-12-13T11:41:31",
 "partite": [
 {
 "casa": "New England Revolution",
@@ -139,6 +139,276 @@
 "gc": 0,
 "gf": 1,
 "htc": 0,
+"htf": 0
+},
+{
+"casa": "Kagoshima United",
+"fuori": "Matsumoto Yamaga",
+"paese": "Japan",
+"lega": "J3 League",
+"gc": 2,
+"gf": 2,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Kamatamare Sanuki",
+"fuori": "Ehime FC",
+"paese": "Japan",
+"lega": "J3 League",
+"gc": 1,
+"gf": 2,
+"htc": 1,
+"htf": 2
+},
+{
+"casa": "Kochi United",
+"fuori": "Renofa Yamaguchi",
+"paese": "Japan",
+"lega": "J3 League",
+"gc": 2,
+"gf": 3,
+"htc": 1,
+"htf": 2
+},
+{
+"casa": "Tochigi SC",
+"fuori": "FC Gifu",
+"paese": "Japan",
+"lega": "J3 League",
+"gc": 3,
+"gf": 3,
+"htc": 1,
+"htf": 1
+},
+{
+"casa": "Kyoto Sanga",
+"fuori": "JEF United Chiba",
+"paese": "Japan",
+"lega": "J1 League",
+"gc": 1,
+"gf": 3,
+"htc": 0,
+"htf": 2
+},
+{
+"casa": "Fagiano Okayama",
+"fuori": "Kashiwa Reysol",
+"paese": "Japan",
+"lega": "J1 League",
+"gc": 0,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Sanfrecce Hiroshima",
+"fuori": "Kashima",
+"paese": "Japan",
+"lega": "J1 League",
+"gc": 3,
+"gf": 1,
+"htc": 0,
+"htf": 1
+},
+{
+"casa": "Jubilo Iwata",
+"fuori": "Albirex Niigata",
+"paese": "Japan",
+"lega": "J2 League",
+"gc": 0,
+"gf": 6,
+"htc": 0,
+"htf": 3
+},
+{
+"casa": "Shonan Bellmare",
+"fuori": "Imabari",
+"paese": "Japan",
+"lega": "J2 League",
+"gc": 2,
+"gf": 1,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Avispa Fukuoka",
+"fuori": "FC Tokyo",
+"paese": "Japan",
+"lega": "J1 League",
+"gc": 1,
+"gf": 3,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Nagoya Grampus",
+"fuori": "Mito Hollyhock",
+"paese": "Japan",
+"lega": "J1 League",
+"gc": 1,
+"gf": 1,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Urawa",
+"fuori": "Kawasaki Frontale",
+"paese": "Japan",
+"lega": "J1 League",
+"gc": 0,
+"gf": 3,
+"htc": 0,
+"htf": 1
+},
+{
+"casa": "Central Coast Mariners W",
+"fuori": "Brisbane Roar FC W",
+"paese": "Australia",
+"lega": "A-League Women",
+"gc": 2,
+"gf": 3,
+"htc": 1,
+"htf": 2
+},
+{
+"casa": "Shatin",
+"fuori": "Southern District",
+"paese": "Hong-Kong",
+"lega": "Premier League",
+"gc": 2,
+"gf": 0,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Hang Yuen",
+"fuori": "Kaohsiung",
+"paese": "Chinese-Taipei",
+"lega": "Taiwan Football Premier League",
+"gc": 1,
+"gf": 3,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Western Sydney Wanderers",
+"fuori": "Wellington Phoenix",
+"paese": "Australia",
+"lega": "A-League",
+"gc": 1,
+"gf": 6,
+"htc": 1,
+"htf": 2
+},
+{
+"casa": "Taichung Futuro",
+"fuori": "Taipower",
+"paese": "Chinese-Taipei",
+"lega": "Taiwan Football Premier League",
+"gc": 2,
+"gf": 1,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Champasak United",
+"fuori": "Lao Army",
+"paese": "Laos",
+"lega": "Lao League",
+"gc": 4,
+"gf": 2,
+"htc": 3,
+"htf": 1
+},
+{
+"casa": "Ezra",
+"fuori": "Luangprabang FC",
+"paese": "Laos",
+"lega": "Lao League",
+"gc": 2,
+"gf": 2,
+"htc": 2,
+"htf": 0
+},
+{
+"casa": "Namtha United",
+"fuori": "Lao Toyota",
+"paese": "Laos",
+"lega": "Lao League",
+"gc": 0,
+"gf": 1,
+"htc": 0,
+"htf": 1
+},
+{
+"casa": "Hong Kong FC",
+"fuori": "Kowloon City",
+"paese": "Hong-Kong",
+"lega": "Premier League",
+"gc": 1,
+"gf": 1,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Kirivong Sok Sen Chey",
+"fuori": "Boeung Ket",
+"paese": "Cambodia",
+"lega": "C-League",
+"gc": 1,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Java United",
+"fuori": "PSM Makassar",
+"paese": "Indonesia",
+"lega": "Liga 1",
+"gc": 0,
+"gf": 1,
+"htc": 0,
+"htf": 1
+},
+{
+"casa": "PSBS Biak Numfor",
+"fuori": "Persiba Balikpapan",
+"paese": "Indonesia",
+"lega": "Liga 2",
+"gc": 0,
+"gf": 4,
+"htc": 0,
+"htf": 2
+},
+{
+"casa": "Ngada",
+"fuori": "Pasuruan United",
+"paese": "Indonesia",
+"lega": "Liga Nusantara",
+"gc": 0,
+"gf": 4,
+"htc": 0,
+"htf": 2
+},
+{
+"casa": "Persikota Tangerang",
+"fuori": "Pekanbaru",
+"paese": "Indonesia",
+"lega": "Liga Nusantara",
+"gc": 0,
+"gf": 1,
+"htc": 0,
+"htf": 1
+},
+{
+"casa": "Persekabpas Pasuruan",
+"fuori": "Persikutim",
+"paese": "Indonesia",
+"lega": "Liga Nusantara",
+"gc": 2,
+"gf": 0,
+"htc": 1,
 "htf": 0
 }
 ]
