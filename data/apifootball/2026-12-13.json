@@ -1,0 +1,145 @@
+{
+"scaricato": "2026-12-13T07:42:36",
+"partite": [
+{
+"casa": "New England Revolution",
+"fuori": "Charlotte",
+"paese": "USA",
+"lega": "Major League Soccer",
+"gc": 2,
+"gf": 0,
+"htc": 2,
+"htf": 0
+},
+{
+"casa": "Firpo",
+"fuori": "Inter",
+"paese": "El-Salvador",
+"lega": "Primera Division",
+"gc": 1,
+"gf": 0,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Municipal",
+"fuori": "Mixco",
+"paese": "Guatemala",
+"lega": "Liga Nacional",
+"gc": 2,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Nacional",
+"fuori": "Estrella",
+"paese": "Aruba",
+"lega": "Division di Honor",
+"gc": 0,
+"gf": 2,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Monterrey W",
+"fuori": "Guadalajara W",
+"paese": "Mexico",
+"lega": "Liga MX Femenil",
+"gc": 1,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Auckland City",
+"fuori": "Wellington Olympic",
+"paese": "New-Zealand",
+"lega": "National League - Championship - Final",
+"gc": 3,
+"gf": 3,
+"htc": 3,
+"htf": 1
+},
+{
+"casa": "CD Olimpia",
+"fuori": "Real Espana",
+"paese": "Honduras",
+"lega": "Liga Nacional",
+"gc": 4,
+"gf": 2,
+"htc": 0,
+"htf": 1
+},
+{
+"casa": "Real Estelí",
+"fuori": "Managua",
+"paese": "Nicaragua",
+"lega": "Primera Division",
+"gc": 1,
+"gf": 2,
+"htc": 0,
+"htf": 1
+},
+{
+"casa": "Isidro Metapán",
+"fuori": "FAS",
+"paese": "El-Salvador",
+"lega": "Primera Division",
+"gc": 2,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Deportivo Saprissa",
+"fuori": "LD Alajuelense",
+"paese": "Costa-Rica",
+"lega": "Primera División",
+"gc": 1,
+"gf": 0,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Vancouver Whitecaps",
+"fuori": "St. Louis City",
+"paese": "USA",
+"lega": "Major League Soccer",
+"gc": 2,
+"gf": 0,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Roasso Kumamoto",
+"fuori": "Kanazawa",
+"paese": "Japan",
+"lega": "J3 League",
+"gc": 2,
+"gf": 0,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Yokohama F. Marinos",
+"fuori": "V-varen Nagasaki",
+"paese": "Japan",
+"lega": "J1 League",
+"gc": 1,
+"gf": 0,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Montedio Yamagata",
+"fuori": "Vanraure Hachinohe",
+"paese": "Japan",
+"lega": "J2 League",
+"gc": 0,
+"gf": 1,
+"htc": 0,
+"htf": 0
+}
+]
+}

@@ -1,5 +1,5 @@
 {
-"scaricato": "2026-12-12T21:04:40",
+"scaricato": "2026-12-13T07:42:29",
 "partite": [
 {
 "casa": "Broki",
@@ -1032,6 +1032,16 @@
 "htf": 0
 },
 {
+"casa": "Al Fajr",
+"fuori": "Hilal El-Fasher",
+"paese": "Sudan",
+"lega": "Sudani Premier League",
+"gc": 1,
+"gf": 2,
+"htc": null,
+"htf": null
+},
+{
 "casa": "Al Fallah",
 "fuori": "Al-Hilal Omdurman II",
 "paese": "Sudan",
@@ -1580,16 +1590,6 @@
 "gf": 4,
 "htc": 1,
 "htf": 1
-},
-{
-"casa": "Al Fajr",
-"fuori": "Hilal El-Fasher",
-"paese": "Sudan",
-"lega": "Sudani Premier League",
-"gc": 1,
-"gf": 2,
-"htc": null,
-"htf": null
 },
 {
 "casa": "Admira Wacker",
