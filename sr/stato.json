@@ -242,6 +242,33 @@
 ],
 "strategy": "CLR"
 },
+"CLR|2026-12-13|churchill brothers|goa": {
+"away": "FC Goa",
+"br": {
+"at": 1797143812452,
+"book": "Betrebels",
+"eventId": 18632911,
+"name": "Churchill Brothers vs. FC Goa",
+"odds": [
+3.5,
+3.4,
+1.9231
+],
+"start": "2026-12-13T14:00:00Z"
+},
+"day": "2026-12-13",
+"firstSeen": 1797143812108,
+"hk": "CLR|2026-12-13|churchill brothers|goa",
+"home": "Churchill Brothers",
+"league": "IN1",
+"pick": "1",
+"sr": [
+3.5,
+3.6,
+1.85
+],
+"strategy": "CLR"
+},
 "CLR|2026-12-13|ssu politehnica timisoara|slatina": {
 "away": "CSM Slatina",
 "br": {
@@ -578,6 +605,33 @@
 4.2,
 3.7,
 1.65
+],
+"strategy": "Mat"
+},
+"Mat|2026-12-13|churchill brothers|goa": {
+"away": "FC Goa",
+"br": {
+"at": 1797143812452,
+"book": "Betrebels",
+"eventId": 18632911,
+"name": "Churchill Brothers vs. FC Goa",
+"odds": [
+3.5,
+3.4,
+1.9231
+],
+"start": "2026-12-13T14:00:00Z"
+},
+"day": "2026-12-13",
+"firstSeen": 1797143812108,
+"hk": "Mat|2026-12-13|churchill brothers|goa",
+"home": "Churchill Brothers",
+"league": "IN1",
+"pick": "1",
+"sr": [
+3.5,
+3.6,
+1.85
 ],
 "strategy": "Mat"
 },
@@ -967,6 +1021,32 @@
 ],
 "strategy": "VIPTurkey"
 },
+"VIPTurkey|2026-12-13|panionios|hellas syrou": {
+"apifTriedAt": 1797143814659,
+"away": "Hellas Syrou",
+"br": {
+"book": "Bet365",
+"name": "Panionios - Ellas Syros",
+"odds": [
+1.7,
+3.4,
+4.75
+],
+"start": 1797165900000
+},
+"day": "2026-12-13",
+"firstSeen": 1797143812108,
+"hk": "VIPTurkey|2026-12-13|panionios|hellas syrou",
+"home": "Panionios",
+"league": "GR2",
+"pick": "1",
+"sr": [
+1.65,
+3.2,
+5.0
+],
+"strategy": "VIPTurkey"
+},
 "VIPTurkey|2026-12-13|sariyer gk|bursaspor": {
 "away": "Bursaspor",
 "br": {
@@ -991,6 +1071,33 @@
 5.75,
 4.4,
 1.46
+],
+"strategy": "VIPTurkey"
+},
+"VIPTurkey|2026-12-14|vanspor|erokspor": {
+"away": "Erokspor AS",
+"br": {
+"at": 1797143813899,
+"book": "Betrebels",
+"eventId": 18626871,
+"name": "Vanspor vs. Erokspor",
+"odds": [
+3.25,
+3.2,
+2.0834
+],
+"start": "2026-12-14T17:00:00Z"
+},
+"day": "2026-12-14",
+"firstSeen": 1797143812108,
+"hk": "VIPTurkey|2026-12-14|vanspor|erokspor",
+"home": "FK Vanspor",
+"league": "TU2",
+"pick": "2",
+"sr": [
+3.1,
+3.4,
+2.1
 ],
 "strategy": "VIPTurkey"
 },
@@ -1150,6 +1257,33 @@
 1.65
 ],
 "strategy": "World"
+},
+"World|2026-12-13|churchill brothers|goa": {
+"away": "FC Goa",
+"br": {
+"at": 1797143812452,
+"book": "Betrebels",
+"eventId": 18632911,
+"name": "Churchill Brothers vs. FC Goa",
+"odds": [
+3.5,
+3.4,
+1.9231
+],
+"start": "2026-12-13T14:00:00Z"
+},
+"day": "2026-12-13",
+"firstSeen": 1797143812108,
+"hk": "World|2026-12-13|churchill brothers|goa",
+"home": "Churchill Brothers",
+"league": "IN1",
+"pick": "1",
+"sr": [
+3.5,
+3.6,
+1.85
+],
+"strategy": "World"
 }
 },
 "segnali": {
@@ -1176,6 +1310,7 @@
 "Baba Altay|2026-12-12|thanh pho dong nai|ninh binh": "[\"12/12/2026\", \"VN1\", \"Thanh Pho Dong Nai\", \"Ninh Binh\", 4.2, 3.7, 1.65, \"1\", \"Baba Altay\", \"\", null, null, null, 250.0, \"\", null, null, null]",
 "CLR|2026-12-11|mc bayadh|arba": "[\"11/12/2026\", \"DZ2\", \"MC El Bayadh\", \"RC Arba\", 1.9, 2.9, 3.9, \"1\", \"CLR\", \"15:00\", 1.88, 2, 1, 250.0, \"Betrebels\", 220.0, 2.83, -250.0]",
 "CLR|2026-12-12|thanh pho dong nai|ninh binh": "[\"12/12/2026\", \"VN1\", \"Thanh Pho Dong Nai\", \"Ninh Binh\", 4.2, 3.7, 1.65, \"1\", \"CLR\", \"\", null, null, null, 250.0, \"\", null, null, null]",
+"CLR|2026-12-13|churchill brothers|goa": "[\"13/12/2026\", \"IN1\", \"Churchill Brothers\", \"FC Goa\", 3.5, 3.6, 1.85, \"1\", \"CLR\", \"15:00\", 3.5, null, null, 250.0, \"Betrebels\", null, 3.4, null]",
 "CLR|2026-12-13|ssu politehnica timisoara|slatina": "[\"13/12/2026\", \"RO2\", \"SSU Politehnica Timisoara\", \"CSM Slatina\", 1.82, 3.3, 3.7, \"2\", \"CLR\", \"10:00\", 3.66, null, null, 250.0, \"Betrebels\", null, 3.25, null]",
 "CLR|2026-12-13|start kristiansand|kristiansund": "[\"13/12/2026\", \"NO1\", \"IK Start Kristiansand\", \"Kristiansund BK\", 3.8, 3.9, 1.72, \"1\", \"CLR\", \"17:00\", 3.66, null, null, 250.0, \"Betrebels\", null, 4.25, null]",
 "ClarencitoStrategy|2026-12-10|hajduk split|nordsjalland": "[\"10/12/2026\", \"ECLCU\", \"HNK Hajduk Split\", \"FC Nordsjälland\", 2.35, 3.4, 2.9, \"2\", \"ClarencitoStrategy\", \"21:00\", 2.7, 0, 4, 250.0, \"Bet365\", 425.0, 3.3, -250.0]",
@@ -1188,6 +1323,7 @@
 "Koala|2026-12-13|sandefjord fotball|valerenga oslo": "[\"13/12/2026\", \"NO1\", \"Sandefjord Fotball\", \"Valerenga Oslo\", 1.65, 4.33, 4.5, \"2\", \"Koala\", \"17:00\", 4.2, null, null, 250.0, \"Betrebels\", null, 4.75, null]",
 "Mat|2026-12-12|neom|al taawon": "[\"12/12/2026\", \"SA1\", \"NEOM SC\", \"Al Taawon\", 1.82, 3.5, 4.0, \"2\", \"Mat\", \"13:40\", 4.0, 0, 0, 250.0, \"Betrebels\", -250.0, 3.4, 600.0]",
 "Mat|2026-12-12|thanh pho dong nai|ninh binh": "[\"12/12/2026\", \"VN1\", \"Thanh Pho Dong Nai\", \"Ninh Binh\", 4.2, 3.7, 1.65, \"1\", \"Mat\", \"\", null, null, null, 250.0, \"\", null, null, null]",
+"Mat|2026-12-13|churchill brothers|goa": "[\"13/12/2026\", \"IN1\", \"Churchill Brothers\", \"FC Goa\", 3.5, 3.6, 1.85, \"1\", \"Mat\", \"15:00\", 3.5, null, null, 250.0, \"Betrebels\", null, 3.4, null]",
 "Mat|2026-12-13|ssu politehnica timisoara|slatina": "[\"13/12/2026\", \"RO2\", \"SSU Politehnica Timisoara\", \"CSM Slatina\", 1.82, 3.3, 3.7, \"2\", \"Mat\", \"10:00\", 3.66, null, null, 250.0, \"Betrebels\", null, 3.25, null]",
 "Mat|2026-12-13|start kristiansand|kristiansund": "[\"13/12/2026\", \"NO1\", \"IK Start Kristiansand\", \"Kristiansund BK\", 3.8, 3.9, 1.72, \"1\", \"Mat\", \"17:00\", 3.66, null, null, 250.0, \"Betrebels\", null, 4.25, null]",
 "Tre|2026-12-12|neom|al taawon": "[\"12/12/2026\", \"SA1\", \"NEOM SC\", \"Al Taawon\", 1.8, 3.5, 3.9, \"2\", \"Tre\", \"13:40\", 4.0, 0, 0, 250.0, \"Betrebels\", -250.0, 3.4, 600.0]",
@@ -1201,12 +1337,15 @@
 "VIPTurkey|2026-12-12|cardiff city|southampton": "[\"12/12/2026\", \"UK2\", \"Cardiff City\", \"Southampton FC\", 2.8, 3.75, 2.1, \"1\", \"VIPTurkey\", \"16:00\", 2.8, 4, 1, 250.0, \"Betrebels\", 450.0, 4.0, -250.0]",
 "VIPTurkey|2026-12-12|oxford united|blackpool": "[\"12/12/2026\", \"UK3\", \"Oxford United\", \"Blackpool FC\", 1.53, 4.0, 5.0, \"2\", \"VIPTurkey\", \"16:00\", 5.33, 3, 1, 250.0, \"Betrebels\", -250.0, 4.0, -250.0]",
 "VIPTurkey|2026-12-13|cremonese|carrarese": "[\"13/12/2026\", \"IT2\", \"US Cremonese\", \"Carrarese Calcio\", 2.1, 3.1, 3.2, \"2\", \"VIPTurkey\", \"15:00\", 3.4, null, null, 250.0, \"Betrebels\", null, 3.1, null]",
+"VIPTurkey|2026-12-13|panionios|hellas syrou": "[\"13/12/2026\", \"GR2\", \"Panionios\", \"Hellas Syrou\", 1.65, 3.2, 5.0, \"1\", \"VIPTurkey\", \"13:45\", 1.7, null, null, 250.0, \"Bet365\", null, 3.4, null]",
 "VIPTurkey|2026-12-13|sariyer gk|bursaspor": "[\"13/12/2026\", \"TU2\", \"Sariyer GK\", \"Bursaspor\", 5.75, 4.4, 1.46, \"1\", \"VIPTurkey\", \"17:00\", 5.75, null, null, 250.0, \"Betrebels\", null, 4.2, null]",
+"VIPTurkey|2026-12-14|vanspor|erokspor": "[\"14/12/2026\", \"TU2\", \"FK Vanspor\", \"Erokspor AS\", 3.1, 3.4, 2.1, \"2\", \"VIPTurkey\", \"18:00\", 2.08, null, null, 250.0, \"Betrebels\", null, 3.2, null]",
 "Vincente|2026-12-12|neom|al taawon": "[\"12/12/2026\", \"SA1\", \"NEOM SC\", \"Al Taawon\", 1.8, 3.5, 3.9, \"2\", \"Vincente\", \"13:40\", 4.0, 0, 0, 250.0, \"Betrebels\", -250.0, 3.4, 600.0]",
 "Vincente|2026-12-13|churchill brothers|goa": "[\"13/12/2026\", \"IN1\", \"Churchill Brothers\", \"FC Goa\", 3.7, 3.5, 1.8, \"1\", \"Vincente\", \"15:00\", 3.4, null, null, 250.0, \"Betrebels\", null, 3.5, null]",
 "Vincente|2026-12-13|sandefjord fotball|valerenga oslo": "[\"13/12/2026\", \"NO1\", \"Sandefjord Fotball\", \"Valerenga Oslo\", 1.65, 4.33, 4.5, \"2\", \"Vincente\", \"17:00\", 4.2, null, null, 250.0, \"Betrebels\", null, 4.75, null]",
 "Vincente|2026-12-13|slovan bratislava|dac dunajska streda": "[\"13/12/2026\", \"SK1\", \"Slovan Bratislava\", \"DAC Dunajska Streda\", 2.05, 3.6, 3.0, \"2\", \"Vincente\", \"18:00\", 2.75, null, null, 250.0, \"Betrebels\", null, 3.5, null]",
 "Vincente|2026-12-13|start kristiansand|kristiansund": "[\"13/12/2026\", \"NO1\", \"IK Start Kristiansand\", \"Kristiansund BK\", 4.5, 4.33, 1.65, \"1\", \"Vincente\", \"17:00\", 3.75, null, null, 250.0, \"Betrebels\", null, 4.33, null]",
-"World|2026-12-12|thanh pho dong nai|ninh binh": "[\"12/12/2026\", \"VN1\", \"Thanh Pho Dong Nai\", \"Ninh Binh\", 4.2, 3.7, 1.65, \"1\", \"World\", \"\", null, null, null, 250.0, \"\", null, null, null]"
+"World|2026-12-12|thanh pho dong nai|ninh binh": "[\"12/12/2026\", \"VN1\", \"Thanh Pho Dong Nai\", \"Ninh Binh\", 4.2, 3.7, 1.65, \"1\", \"World\", \"\", null, null, null, 250.0, \"\", null, null, null]",
+"World|2026-12-13|churchill brothers|goa": "[\"13/12/2026\", \"IN1\", \"Churchill Brothers\", \"FC Goa\", 3.5, 3.6, 1.85, \"1\", \"World\", \"15:00\", 3.5, null, null, 250.0, \"Betrebels\", null, 3.4, null]"
 }
 }
