@@ -176,6 +176,33 @@
 ],
 "strategy": "50Percent"
 },
+"50Percent|2026-12-14|chrobry glogow|stal rzeszow": {
+"away": "Stal Rzeszow",
+"br": {
+"at": 1797187257466,
+"book": "Betrebels",
+"eventId": 18557804,
+"name": "Chrobry Glogow vs. Stal Rzeszow",
+"odds": [
+2.3,
+3.3334,
+2.9
+],
+"start": "2026-12-14T17:00:00Z"
+},
+"day": "2026-12-14",
+"firstSeen": 1797187255693,
+"hk": "50Percent|2026-12-14|chrobry glogow|stal rzeszow",
+"home": "Chrobry Glogow",
+"league": "PL2",
+"pick": "1",
+"sr": [
+2.2,
+3.25,
+2.8
+],
+"strategy": "50Percent"
+},
 "Baba Altay|2026-12-12|thanh pho dong nai|ninh binh": {
 "apifTriedAt": 1797185762545,
 "away": "Ninh Binh",
@@ -1440,6 +1467,7 @@ null
 "2020|2026-12-13|start kristiansand|kristiansund": "[\"13/12/2026\", \"NO1\", \"IK Start Kristiansand\", \"Kristiansund BK\", 4.5, 4.33, 1.65, \"1\", \"2020\", \"17:00\", 3.75, null, null, 250.0, \"Betrebels\", null, 4.33, null]",
 "50Percent|2026-12-10|anderlecht|hoffenheim": "[\"10/12/2026\", \"ELCUP\", \"RSC Anderlecht\", \"1899 Hoffenheim\", 2.6, 3.8, 2.5, \"2\", \"50Percent\", \"18:45\", 2.55, 1, 4, 250.0, \"Bet365\", 387.5, 3.75, -250.0]",
 "50Percent|2026-12-10|olympique marseille|celta vigo": "[\"10/12/2026\", \"ELCUP\", \"Olympique Marseille\", \"Celta de Vigo\", 2.2, 3.7, 3.1, \"1\", \"50Percent\", \"18:45\", 2.3, 1, 1, 250.0, \"Bet365\", -250.0, 3.5, 625.0]",
+"50Percent|2026-12-14|chrobry glogow|stal rzeszow": "[\"14/12/2026\", \"PL2\", \"Chrobry Glogow\", \"Stal Rzeszow\", 2.2, 3.25, 2.8, \"1\", \"50Percent\", \"18:00\", 2.3, null, null, 250.0, \"Betrebels\", null, 3.33, null]",
 "Baba Altay|2026-12-12|thanh pho dong nai|ninh binh": "[\"12/12/2026\", \"VN1\", \"Thanh Pho Dong Nai\", \"Ninh Binh\", 4.2, 3.7, 1.65, \"1\", \"Baba Altay\", \"12:00\", 5.0, 2, 3, 250.0, \"Palnetwin\", -250.0, 4.5, -250.0]",
 "CLR|2026-12-11|mc bayadh|arba": "[\"11/12/2026\", \"DZ2\", \"MC El Bayadh\", \"RC Arba\", 1.9, 2.9, 3.9, \"1\", \"CLR\", \"15:00\", 1.88, 2, 1, 250.0, \"Betrebels\", 220.0, 2.83, -250.0]",
 "CLR|2026-12-12|thanh pho dong nai|ninh binh": "[\"12/12/2026\", \"VN1\", \"Thanh Pho Dong Nai\", \"Ninh Binh\", 4.2, 3.7, 1.65, \"1\", \"CLR\", \"12:00\", 5.0, 2, 3, 250.0, \"Palnetwin\", -250.0, 4.5, -250.0]",
