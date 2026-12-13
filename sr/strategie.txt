@@ -13,3 +13,4 @@ World | https://www.soccer-rating.com/widget_bets.php?lid=1033&hash=489177ebf59d
 VIPTurkey | https://www.soccer-rating.com/widget_bets.php?lid=2393&hash=20361c3928b2ff4b109551653c058447&sid=5426&all=1
 Baba Altay | https://www.soccer-rating.com/widget_bets.php?lid=819&hash=e826ec16c26d2e85a795478fb6dd2fe6&sid=2941&all=1
 Toky2 | https://www.soccer-rating.com/tips/Toky-2/1668/?all=1
+FavValue2 | https://www.soccer-rating.com/widget_bets.php?lid=2206&hash=f83647b38d4d2da1df06b87a8c520ce4&sid=5728&all=1
