@@ -689,6 +689,33 @@
 ],
 "strategy": "Mat"
 },
+"Toky2|2026-12-15|adelaide united|brisbane roar": {
+"away": "Brisbane Roar",
+"br": {
+"at": 1797151016602,
+"book": "Betrebels",
+"eventId": 17793135,
+"name": "Adelaide United vs. Brisbane Roar",
+"odds": [
+2.0834,
+3.75,
+3.0
+],
+"start": "2026-12-15T08:30:00Z"
+},
+"day": "2026-12-15",
+"firstSeen": 1797151014953,
+"hk": "Toky2|2026-12-15|adelaide united|brisbane roar",
+"home": "Adelaide United",
+"league": "AU1",
+"pick": "2",
+"sr": [
+2.0,
+3.8,
+3.2
+],
+"strategy": "Toky2"
+},
 "Tre|2026-12-12|neom|al taawon": {
 "away": "Al Taawon",
 "br": {
@@ -1326,6 +1353,7 @@
 "Mat|2026-12-13|churchill brothers|goa": "[\"13/12/2026\", \"IN1\", \"Churchill Brothers\", \"FC Goa\", 3.5, 3.6, 1.85, \"1\", \"Mat\", \"15:00\", 3.5, null, null, 250.0, \"Betrebels\", null, 3.4, null]",
 "Mat|2026-12-13|ssu politehnica timisoara|slatina": "[\"13/12/2026\", \"RO2\", \"SSU Politehnica Timisoara\", \"CSM Slatina\", 1.82, 3.3, 3.7, \"2\", \"Mat\", \"10:00\", 3.66, null, null, 250.0, \"Betrebels\", null, 3.25, null]",
 "Mat|2026-12-13|start kristiansand|kristiansund": "[\"13/12/2026\", \"NO1\", \"IK Start Kristiansand\", \"Kristiansund BK\", 3.8, 3.9, 1.72, \"1\", \"Mat\", \"17:00\", 3.66, null, null, 250.0, \"Betrebels\", null, 4.25, null]",
+"Toky2|2026-12-15|adelaide united|brisbane roar": "[\"15/12/2026\", \"AU1\", \"Adelaide United\", \"Brisbane Roar\", 2.0, 3.8, 3.2, \"2\", \"Toky2\", \"09:30\", 3.0, null, null, 250.0, \"Betrebels\", null, 3.75, null]",
 "Tre|2026-12-12|neom|al taawon": "[\"12/12/2026\", \"SA1\", \"NEOM SC\", \"Al Taawon\", 1.8, 3.5, 3.9, \"2\", \"Tre\", \"13:40\", 4.0, 0, 0, 250.0, \"Betrebels\", -250.0, 3.4, 600.0]",
 "Tre|2026-12-13|churchill brothers|goa": "[\"13/12/2026\", \"IN1\", \"Churchill Brothers\", \"FC Goa\", 3.7, 3.5, 1.8, \"1\", \"Tre\", \"15:00\", 3.4, null, null, 250.0, \"Betrebels\", null, 3.5, null]",
 "Tre|2026-12-13|slovan bratislava|dac dunajska streda": "[\"13/12/2026\", \"SK1\", \"Slovan Bratislava\", \"DAC Dunajska Streda\", 2.05, 3.6, 3.0, \"2\", \"Tre\", \"18:00\", 2.75, null, null, 250.0, \"Betrebels\", null, 3.5, null]",
