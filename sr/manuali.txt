@@ -1,0 +1,4 @@
+# Dati scritti a mano per le partite che il bookmaker del programma non ha.
+# Una riga per partita (i campi vuoti si lasciano vuoti, tra le barre):
+# data | casa | ospite | ora | quota 1 | quota X | quota 2 | bookmaker | risultato
+12/12/2026 | Thanh Pho Dong Nai | Ninh Binh | 12:00 | 5.00 | 4.50 | | Palnetwin | 2-3
