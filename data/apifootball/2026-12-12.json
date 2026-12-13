@@ -1,5 +1,5 @@
 {
-"scaricato": "2026-12-13T11:41:30",
+"scaricato": "2026-12-13T21:04:54",
 "partite": [
 {
 "casa": "Green City",
@@ -3628,8 +3628,8 @@
 "lega": "Ligue 1",
 "gc": 1,
 "gf": 2,
-"htc": 1,
-"htf": 0
+"htc": 0,
+"htf": 1
 },
 {
 "casa": "Cailungo",
