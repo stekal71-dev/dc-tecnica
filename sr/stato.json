@@ -1311,6 +1311,33 @@
 1.85
 ],
 "strategy": "World"
+},
+"World|2026-12-13|doqarah|al faisaly amman": {
+"away": "Al Faisaly Amman",
+"br": {
+"at": 1797158224782,
+"book": "Betrebels",
+"eventId": 18633269,
+"name": "Doqarah FC vs. AL Faisaly",
+"odds": [
+6.0,
+3.8,
+1.4286
+],
+"start": "2026-12-13T15:00:00Z"
+},
+"day": "2026-12-13",
+"firstSeen": 1797158223116,
+"hk": "World|2026-12-13|doqarah|al faisaly amman",
+"home": "Doqarah FC",
+"league": "JO1",
+"pick": "1",
+"sr": [
+6.25,
+4.1,
+1.41
+],
+"strategy": "World"
 }
 },
 "segnali": {
@@ -1374,6 +1401,7 @@
 "Vincente|2026-12-13|slovan bratislava|dac dunajska streda": "[\"13/12/2026\", \"SK1\", \"Slovan Bratislava\", \"DAC Dunajska Streda\", 2.05, 3.6, 3.0, \"2\", \"Vincente\", \"18:00\", 2.75, null, null, 250.0, \"Betrebels\", null, 3.5, null]",
 "Vincente|2026-12-13|start kristiansand|kristiansund": "[\"13/12/2026\", \"NO1\", \"IK Start Kristiansand\", \"Kristiansund BK\", 4.5, 4.33, 1.65, \"1\", \"Vincente\", \"17:00\", 3.75, null, null, 250.0, \"Betrebels\", null, 4.33, null]",
 "World|2026-12-12|thanh pho dong nai|ninh binh": "[\"12/12/2026\", \"VN1\", \"Thanh Pho Dong Nai\", \"Ninh Binh\", 4.2, 3.7, 1.65, \"1\", \"World\", \"\", null, null, null, 250.0, \"\", null, null, null]",
-"World|2026-12-13|churchill brothers|goa": "[\"13/12/2026\", \"IN1\", \"Churchill Brothers\", \"FC Goa\", 3.5, 3.6, 1.85, \"1\", \"World\", \"15:00\", 3.5, null, null, 250.0, \"Betrebels\", null, 3.4, null]"
+"World|2026-12-13|churchill brothers|goa": "[\"13/12/2026\", \"IN1\", \"Churchill Brothers\", \"FC Goa\", 3.5, 3.6, 1.85, \"1\", \"World\", \"15:00\", 3.5, null, null, 250.0, \"Betrebels\", null, 3.4, null]",
+"World|2026-12-13|doqarah|al faisaly amman": "[\"13/12/2026\", \"JO1\", \"Doqarah FC\", \"Al Faisaly Amman\", 6.25, 4.1, 1.41, \"1\", \"World\", \"16:00\", 6.0, null, null, 250.0, \"Betrebels\", null, 3.8, null]"
 }
 }
