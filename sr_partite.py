@@ -526,9 +526,9 @@ def to_row(h, stake):
     if res and res.get("h") is not None and res.get("a") is not None:
         rh, ra = res["h"], res["a"]
         sign = "1" if rh > ra else "2" if rh < ra else "X"
-        if odds and pi is not None:
+        if odds and pi is not None and odds[pi]:
             p_profit = round(stake * (trunc2(odds[pi]) - 1), 2) if sign == h["pick"] else -stake
-        if odds:
+        if odds and odds[1]:
             x_profit = round(stake * (trunc2(odds[1]) - 1), 2) if sign == "X" else -stake
     ora = ""
     start = (h.get("br") or {}).get("start")
@@ -537,8 +537,8 @@ def to_row(h, stake):
             if isinstance(start, str) else dt.datetime.fromtimestamp(start / 1000, TZ).strftime("%H:%M")
     sr = (h.get("sr") or [None, None, None]) + [None] * 3
     return [it_day(h["day"]), h.get("league", ""), h["home"], h["away"], sr[0], sr[1], sr[2], h.get("pick", ""),
-            h["strategy"], ora, trunc2(odds[pi]) if odds and pi is not None else None, rh, ra, stake,
-            (br.get("book") or BOOKMAKER) if odds else "", p_profit, trunc2(odds[1]) if odds else None, x_profit]
+            h["strategy"], ora, trunc2(odds[pi]) if odds and pi is not None and odds[pi] else None, rh, ra, stake,
+            (br.get("book") or BOOKMAKER) if odds else "", p_profit, trunc2(odds[1]) if odds and odds[1] else None, x_profit]
 
 
 # ---------------------------------------------------------------------------
@@ -700,6 +700,78 @@ def save_state(path, st):
     os.replace(path + ".tmp", path)
 
 
+def leggi_manuali(path):
+    """sr/manuali.txt: dati scritti a mano per le partite che il bookmaker non ha.
+    Una riga per partita:  data | casa | ospite | ora | quota 1 | quota X | quota 2 | bookmaker | risultato
+    I campi vuoti lasciano quello che c'e' gia'."""
+    out = []
+    if not os.path.exists(path):
+        return out
+    for riga in open(path, encoding="utf-8"):
+        riga = riga.strip()
+        if not riga or riga.startswith("#"):
+            continue
+        c = [x.strip() for x in riga.split("|")] + [""] * 9
+        day = parse_date(c[0])
+        if not day or not c[1] or not c[2]:
+            print(f"Manuali: riga non valida: {riga}")
+            continue
+        q = [num(x.replace(",", ".")) if x else None for x in c[4:7]]
+        res = re.fullmatch(r"(\d+)\s*[-:]\s*(\d+)", c[8])
+        out.append({"day": day, "home": c[1], "away": c[2], "ora": c[3] if re.fullmatch(r"\d{1,2}:\d{2}", c[3]) else "",
+                    "odds": q, "book": c[7], "res": (int(res[1]), int(res[2])) if res else None})
+    return out
+
+
+def applica_manuali(st, manuali, stake):
+    """Applica i dati manuali alle partite in memoria e a quelle gia' in archivio."""
+    n = 0
+    for mm in manuali:
+        def stessa(day, h, a):
+            return day == mm["day"] and team_score(h, mm["home"]) >= 0.55 and team_score(a, mm["away"]) >= 0.55
+        for h in st["hist"].values():
+            if not stessa(h["day"], h["home"], h["away"]):
+                continue
+            br = dict(h.get("br") or {})
+            if any(mm["odds"]):
+                vecchie = br.get("odds") or [None, None, None]
+                br["odds"] = [mm["odds"][i] if mm["odds"][i] else vecchie[i] for i in range(3)]
+                br["book"] = mm["book"] or br.get("book") or "manuale"
+            if mm["ora"]:
+                hh, mi = [int(x) for x in mm["ora"].split(":")]
+                d = dt.date.fromisoformat(mm["day"])
+                br["start"] = dt.datetime(d.year, d.month, d.day, hh, mi, tzinfo=TZ).isoformat()
+            h["br"] = br
+            h.pop("error", None)
+            if mm["res"]:
+                h["res"] = {"h": mm["res"][0], "a": mm["res"][1], "src": "manuale"}
+            n += 1
+        for k, r in st.get("archivio", {}).items():
+            if not stessa(r["d"], r["h"], r["a"]):
+                continue
+            o = mm["odds"]
+            pi = {"1": 0, "X": 1, "2": 2}.get(r["p"])
+            if pi is not None and o[pi]:
+                r["k"] = trunc2(o[pi])
+            if o[1]:
+                r["qx"] = trunc2(o[1])
+            if mm["book"]:
+                r["bk"] = mm["book"]
+            if mm["ora"]:
+                r["o"] = mm["ora"]
+            if mm["res"]:
+                r["gh"], r["ga"] = mm["res"]
+            if r.get("gh") is not None:
+                seg = "1" if r["gh"] > r["ga"] else "2" if r["gh"] < r["ga"] else "X"
+                if r.get("k"):
+                    r["pp"] = round(stake * (r["k"] - 1), 2) if seg == r["p"] else -stake
+                if r.get("qx"):
+                    r["px"] = round(stake * (r["qx"] - 1), 2) if seg == "X" else -stake
+            n += 1
+    if manuali:
+        print(f"Dati manuali: {len(manuali)} righe, {n} partite aggiornate")
+
+
 def find_same(hist, p, strategy):
     tk = teams_key(p)
     return next((h for h in hist.values() if h["strategy"] == strategy and teams_key(h) == tk and days_apart(h["day"], p["day"]) <= 2), None)
@@ -840,6 +912,7 @@ def run(args):
 
     # 4) invio al Google Sheet
     stake = float(os.environ.get("SR_STAKE", "250"))
+    applica_manuali(st, leggi_manuali(os.path.join(os.path.dirname(args.strategie) or ".", "manuali.txt")), stake)
     out, sigs = [], {}
     for h in hist.values():
         cells = to_row(h, stake)
