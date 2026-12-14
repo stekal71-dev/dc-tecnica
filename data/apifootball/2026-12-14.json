@@ -1,5 +1,5 @@
 {
-"scaricato": "2026-12-14T21:05:27",
+"scaricato": "2026-12-15T00:22:53",
 "partite": [
 {
 "casa": "Freemansville",
@@ -218,8 +218,8 @@
 "lega": "Division 2",
 "gc": 3,
 "gf": 1,
-"htc": null,
-"htf": null
+"htc": 1,
+"htf": 1
 },
 {
 "casa": "Al Taraji",
@@ -228,8 +228,8 @@
 "lega": "Division 2",
 "gc": 1,
 "gf": 2,
-"htc": null,
-"htf": null
+"htc": 1,
+"htf": 2
 },
 {
 "casa": "Police Tero",
@@ -278,8 +278,8 @@
 "lega": "Division 2",
 "gc": 0,
 "gf": 0,
-"htc": null,
-"htf": null
+"htc": 0,
+"htf": 0
 },
 {
 "casa": "Al Saqer",
@@ -378,8 +378,8 @@
 "lega": "Division 2",
 "gc": 0,
 "gf": 1,
-"htc": null,
-"htf": null
+"htc": 0,
+"htf": 0
 },
 {
 "casa": "Baish",
@@ -388,8 +388,8 @@
 "lega": "Division 2",
 "gc": 1,
 "gf": 0,
-"htc": null,
-"htf": null
+"htc": 1,
+"htf": 0
 },
 {
 "casa": "Ajman U23",
@@ -448,8 +448,8 @@
 "lega": "Ligi kuu Bara",
 "gc": 1,
 "gf": 1,
-"htc": null,
-"htf": null
+"htc": 0,
+"htf": 0
 },
 {
 "casa": "Turan",
@@ -528,8 +528,8 @@
 "lega": "Sudani Premier League",
 "gc": 3,
 "gf": 1,
-"htc": null,
-"htf": null
+"htc": 2,
+"htf": 1
 },
 {
 "casa": "AS Gabes",
@@ -608,8 +608,8 @@
 "lega": "Sudani Premier League",
 "gc": 1,
 "gf": 3,
-"htc": null,
-"htf": null
+"htc": 1,
+"htf": 1
 },
 {
 "casa": "Chievo",
@@ -658,8 +658,8 @@
 "lega": "Ligue 1",
 "gc": 1,
 "gf": 1,
-"htc": null,
-"htf": null
+"htc": 0,
+"htf": 0
 },
 {
 "casa": "Vita Club",
@@ -798,8 +798,8 @@
 "lega": "LFA First Division",
 "gc": 4,
 "gf": 0,
-"htc": null,
-"htf": null
+"htc": 1,
+"htf": 0
 },
 {
 "casa": "Al Sahel",
@@ -1010,6 +1010,246 @@
 "gf": 3,
 "htc": 2,
 "htf": 1
+},
+{
+"casa": "Beitar Jerusalem",
+"fuori": "Hapoel Tel Aviv",
+"paese": "Israel",
+"lega": "Ligat Ha'al",
+"gc": 1,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Ferencvarosi TC",
+"fuori": "Puskas Academy",
+"paese": "Hungary",
+"lega": "NB I",
+"gc": 1,
+"gf": 0,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Felgueiras 1932",
+"fuori": "Torreense",
+"paese": "Portugal",
+"lega": "Segunda Liga",
+"gc": 1,
+"gf": 1,
+"htc": 1,
+"htf": 1
+},
+{
+"casa": "Emmen",
+"fuori": "Helmond Sport",
+"paese": "Netherlands",
+"lega": "Eerste Divisie",
+"gc": 2,
+"gf": 3,
+"htc": 0,
+"htf": 1
+},
+{
+"casa": "FC Volendam",
+"fuori": "FC Eindhoven",
+"paese": "Netherlands",
+"lega": "Eerste Divisie",
+"gc": 4,
+"gf": 0,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Chelsea U21",
+"fuori": "Wolves U21",
+"paese": "England",
+"lega": "Premier League 2 Division One",
+"gc": 3,
+"gf": 1,
+"htc": 3,
+"htf": 1
+},
+{
+"casa": "West Bromwich Albion U21",
+"fuori": "Brighton U21",
+"paese": "England",
+"lega": "Premier League 2 Division One",
+"gc": 0,
+"gf": 1,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Birmingham City U21",
+"fuori": "Manchester City U21",
+"paese": "England",
+"lega": "Premier League 2 Division One",
+"gc": 0,
+"gf": 3,
+"htc": 0,
+"htf": 2
+},
+{
+"casa": "Blackburn Rovers U21",
+"fuori": "Norwich City U21",
+"paese": "England",
+"lega": "Premier League 2 Division One",
+"gc": 1,
+"gf": 1,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "AFC Bournemouth U21",
+"fuori": "Sunderland U21",
+"paese": "England",
+"lega": "Premier League 2 Division One",
+"gc": 2,
+"gf": 2,
+"htc": 1,
+"htf": 2
+},
+{
+"casa": "Crystal Palace U21",
+"fuori": "Burnley U21",
+"paese": "England",
+"lega": "Premier League 2 Division One",
+"gc": 2,
+"gf": 2,
+"htc": 2,
+"htf": 1
+},
+{
+"casa": "Derby County U21",
+"fuori": "Fulham U21",
+"paese": "England",
+"lega": "Premier League 2 Division One",
+"gc": 0,
+"gf": 4,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Leeds United U21",
+"fuori": "Brentford U21",
+"paese": "England",
+"lega": "Premier League 2 Division One",
+"gc": 2,
+"gf": 2,
+"htc": 2,
+"htf": 1
+},
+{
+"casa": "Reading U21",
+"fuori": "West Ham United U21",
+"paese": "England",
+"lega": "Premier League 2 Division One",
+"gc": 1,
+"gf": 2,
+"htc": 1,
+"htf": 1
+},
+{
+"casa": "Eldense",
+"fuori": "FC Andorra",
+"paese": "Spain",
+"lega": "Segunda División",
+"gc": 1,
+"gf": 2,
+"htc": 1,
+"htf": 1
+},
+{
+"casa": "Barletta",
+"fuori": "Sorrento",
+"paese": "Italy",
+"lega": "Serie C - Girone C",
+"gc": 0,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Juventus",
+"fuori": "Monza",
+"paese": "Italy",
+"lega": "Serie A",
+"gc": 1,
+"gf": 2,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Sochaux",
+"fuori": "Montpellier",
+"paese": "France",
+"lega": "Ligue 2",
+"gc": 0,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Aveley",
+"fuori": "Enfield Town",
+"paese": "England",
+"lega": "Non League Premier - Isthmian",
+"gc": 3,
+"gf": 1,
+"htc": 2,
+"htf": 1
+},
+{
+"casa": "Latina",
+"fuori": "Livorno",
+"paese": "Italy",
+"lega": "Serie C - Girone B",
+"gc": 3,
+"gf": 0,
+"htc": 2,
+"htf": 0
+},
+{
+"casa": "AC Douane",
+"fuori": "Pompiers",
+"paese": "Mauritania",
+"lega": "Premier League",
+"gc": 1,
+"gf": 1,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Hull City",
+"fuori": "Tottenham",
+"paese": "England",
+"lega": "Premier League",
+"gc": 2,
+"gf": 0,
+"htc": 2,
+"htf": 0
+},
+{
+"casa": "Espanyol",
+"fuori": "Celta Vigo",
+"paese": "Spain",
+"lega": "La Liga",
+"gc": 1,
+"gf": 1,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Benfica",
+"fuori": "SC Braga",
+"paese": "Portugal",
+"lega": "Primeira Liga",
+"gc": 3,
+"gf": 2,
+"htc": 1,
+"htf": 0
 }
 ]
 }
