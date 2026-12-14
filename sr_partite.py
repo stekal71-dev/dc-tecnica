@@ -229,6 +229,12 @@ def rows_of(table):
 
 
 def parse_date(s):
+    m = re.search(r"\b(20\d\d)-(\d{1,2})-(\d{1,2})\b", s)   # pagine 4tips: 2026-12-13
+    if m:
+        try:
+            return dt.date(int(m[1]), int(m[2]), int(m[3])).isoformat()
+        except ValueError:
+            return None
     m = re.search(r"(\d{1,2})/(\d{1,2})(?:/(\d{2,4}))?", s)
     if not m:
         return None
@@ -257,7 +263,7 @@ def picks_table(page):
         if not rs:
             continue
         ths = [c["text"] for r in rs for c in r if c["tag"] == "th"]
-        if "Betting Picks" in ths:
+        if "Betting Picks" in ths and "Matches" not in ths:   # salta la tabella del bilancio (pagine 4tips)
             return rs
     for t in tables(page):
         rs = rows_of(t)
@@ -283,13 +289,22 @@ def read_picks(page):
         if not day:
             continue
         team_td = next((c for c in tds if len(re.findall(r"<a\b", c["html"], re.I)) >= 2), None)
-        if not team_td:
-            continue
-        teams = [cell_text(a) for a in re.findall(r"<a\b[^>]*>(.*?)</a>", team_td["html"], flags=re.S | re.I)]
+        if team_td:
+            teams = [cell_text(a) for a in re.findall(r"<a\b[^>]*>(.*?)</a>", team_td["html"], flags=re.S | re.I)]
+            hrefs = re.findall(r"<a\b[^>]*href=\"([^\"]+)\"", team_td["html"], flags=re.I)
+            last_td = team_td
+        else:
+            # pagine 4tips: casa e ospite in due celle separate, con un link ciascuna
+            one = [c for c in tds if len(re.findall(r"<a\b", c["html"], re.I)) == 1][:2]
+            if len(one) < 2:
+                continue
+            teams = [cell_text(re.search(r"<a\b[^>]*>(.*?)</a>", c["html"], flags=re.S | re.I)[1]) for c in one]
+            hrefs = [x for c in one for x in re.findall(r"<a\b[^>]*href=\"([^\"]+)\"", c["html"], flags=re.I)[:1]]
+            last_td = one[1]
         teams = [t for t in teams if t]
         if len(teams) < 2:
             continue
-        after = tds[tds.index(team_td) + 1:]
+        after = tds[tds.index(last_td) + 1:]
         odd_tds = [c for c in after if ODD_RE.match(c["text"])][:3]
         if len(odd_tds) < 3:
             continue
@@ -302,10 +317,45 @@ def read_picks(page):
             p = next((c for c in rest if re.fullmatch(r"[1X2]", c["text"], re.I)), None)
             if p:
                 pick = p["text"].upper()
-        league = next((c["text"] for c in tds if re.search(r'class="[^"]*\bnomobil\b', c["attrs"])), "")
-        picks.append({"day": day, "league": league, "home": teams[0], "away": teams[1],
-                      "sr": [num(c["text"]) for c in odd_tds], "pick": pick})
+        league = next((c["text"] for c in tds if re.search(r'class="[^"]*\bnomobil\b', c["attrs"])), "") or \
+            next((c["text"] for c in tds[:tds.index(last_td)] if re.fullmatch(r"[A-Z]{2,4}\d{0,2}", c["text"])), "")
+        p = {"day": day, "league": league, "home": teams[0], "away": teams[1],
+             "sr": [num(c["text"]) for c in odd_tds], "pick": pick}
+        if len(hrefs) == 2 and all(h.startswith("/") for h in hrefs):
+            p["links"] = hrefs
+        picks.append(p)
     return picks
+
+
+def risultato_da_squadra(h, cache):
+    """Cerca il risultato nella pagina della squadra di casa su soccer-rating (per le partite
+    che non compaiono nello storico di nessuna strategia, es. quelle delle pagine 4tips)."""
+    d0 = dt.date.fromisoformat(h["day"])
+    link = h["links"][0]
+    if link not in cache:
+        try:
+            cache[link] = get(SR_BASE + link, timeout=60).text
+        except Exception:  # noqa: BLE001
+            cache[link] = ""
+        time.sleep(1)
+    for t in tables(cache[link]):
+        for row in rows_of(t):
+            tx = [c["text"] for c in row]
+            j = " | ".join(tx)
+            md = re.search(r"\b(\d\d)\.(\d\d)\.(\d\d)\b", j)
+            rs = re.search(r"\|\s*(\d+)\s*:\s*(\d+)\s*$", j)
+            tm = next((x for x in tx if " - " in x), None)
+            if not (md and rs and tm):
+                continue
+            try:
+                d = dt.date(2000 + int(md[3]), int(md[2]), int(md[1]))
+            except ValueError:
+                continue
+            ch, ca = [re.sub(r"[↑↓]", "", x).strip() for x in tm.split(" - ", 1)]
+            ch = re.sub(r"^\S+\s+[A-Z]{2,4}\d{0,2}\s+", "", ch) if re.match(r"^\d\d\.\d\d\.\d\d", ch) else ch
+            if abs((d - d0).days) <= 2 and team_score(h["home"], ch) >= 0.55 and team_score(h["away"], ca) >= 0.55:
+                return {"h": int(rs[1]), "a": int(rs[2]), "src": "soccer-rating squadra"}
+    return None
 
 
 def read_results(page):
@@ -811,6 +861,8 @@ def run(args):
             e = hist[hk] = {"hk": hk, "strategy": name, "firstSeen": int(time.time() * 1000)}
             added += 1
         e.update({"day": p["day"], "league": p["league"], "home": p["home"], "away": p["away"], "sr": p["sr"], "pick": p["pick"]})
+        if p.get("links"):
+            e["links"] = p["links"]
     print(f"Partite nuove: {added}")
 
     by_day = {}
@@ -831,6 +883,23 @@ def run(args):
             got += 1
     print(f"Risultati da soccer-rating: {got}")
 
+    # risultati mancanti (di solito partite viste solo nelle pagine 4tips): pagina della squadra
+    cache, got = {}, 0
+    ieri = iso_day(now() - dt.timedelta(days=1))
+    settimana = iso_day(now() - dt.timedelta(days=10))
+    for h in sorted(hist.values(), key=lambda x: x["day"], reverse=True):
+        if len(cache) >= 10:
+            break
+        if h.get("res") or not h.get("links") or not (settimana <= h["day"] <= ieri):
+            continue
+        r = risultato_da_squadra(h, cache)
+        if r:
+            for x in hist.values():   # stessa partita anche nelle altre strategie
+                if not x.get("res") and teams_key(x) == teams_key(h) and days_apart(x["day"], h["day"]) <= 2:
+                    x["res"] = dict(r)
+                    got += 1
+    print(f"Risultati dalle pagine delle squadre: {got}")
+
     # 2) quote BetRebels per le partite non ancora iniziate
     def is_br(h):
         return bool(odds_for(h)) and h["br"].get("book") == BOOKMAKER
@@ -838,6 +907,16 @@ def run(args):
     def started(h):
         s = (h.get("br") or {}).get("start")
         return bool(s) and isinstance(s, str) and dt.datetime.fromisoformat(s.replace("Z", "+00:00")) < dt.datetime.now(dt.timezone.utc)
+    # stessa partita già quotata in un'altra strategia (es. Koala e Koala 4h): copia le quote
+    quotate = {}
+    for h in hist.values():
+        if is_br(h):
+            quotate.setdefault(match_key(h), h["br"])
+    for h in hist.values():
+        if not odds_for(h) and match_key(h) in quotate:
+            h["br"] = dict(quotate[match_key(h)])
+            h.pop("error", None)
+
     todo = {}
     for h in hist.values():
         if is_br(h) or h["day"] < today or started(h):
