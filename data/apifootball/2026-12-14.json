@@ -1,5 +1,5 @@
 {
-"scaricato": "2026-12-14T07:40:11",
+"scaricato": "2026-12-14T11:39:46",
 "partite": [
 {
 "casa": "Freemansville",
@@ -70,6 +70,46 @@
 "gf": 2,
 "htc": 0,
 "htf": 1
+},
+{
+"casa": "Guadalajara Chivas",
+"fuori": "Cruz Azul",
+"paese": "Mexico",
+"lega": "Liga MX",
+"gc": 1,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "New Jack",
+"fuori": "Maniema Union",
+"paese": "Congo-DR",
+"lega": "Ligue 1",
+"gc": 1,
+"gf": 1,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Persita",
+"fuori": "Bhayangkara FC",
+"paese": "Indonesia",
+"lega": "Liga 1",
+"gc": 1,
+"gf": 1,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "PSIM Yogyakarta",
+"fuori": "Arema FC",
+"paese": "Indonesia",
+"lega": "Liga 1",
+"gc": 2,
+"gf": 0,
+"htc": 1,
+"htf": 0
 }
 ]
 }
