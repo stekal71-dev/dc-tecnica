@@ -1,5 +1,5 @@
 {
-"scaricato": "2026-12-13T21:04:51",
+"scaricato": "2026-12-14T07:40:03",
 "partite": [
 {
 "casa": "New England Revolution",
@@ -2332,6 +2332,16 @@
 "htf": 0
 },
 {
+"casa": "Norwich City W",
+"fuori": "Bristol City W",
+"paese": "England",
+"lega": "FA Women's Cup",
+"gc": 1,
+"gf": 2,
+"htc": 1,
+"htf": 0
+},
+{
 "casa": "Perseden Denpasar",
 "fuori": "Persinab Nabire",
 "paese": "Indonesia",
@@ -3582,6 +3592,46 @@
 "htf": 0
 },
 {
+"casa": "Chester-le-Street Town W",
+"fuori": "Halifax W",
+"paese": "England",
+"lega": "FA Women's Cup",
+"gc": 1,
+"gf": 3,
+"htc": 0,
+"htf": 2
+},
+{
+"casa": "Derby County W",
+"fuori": "Leeds W",
+"paese": "England",
+"lega": "FA Women's Cup",
+"gc": 4,
+"gf": 1,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Durham W",
+"fuori": "Stoke City W",
+"paese": "England",
+"lega": "FA Women's Cup",
+"gc": 2,
+"gf": 1,
+"htc": 2,
+"htf": 0
+},
+{
+"casa": "Sheffield United W",
+"fuori": "Burnley W",
+"paese": "England",
+"lega": "FA Women's Cup",
+"gc": 0,
+"gf": 1,
+"htc": 0,
+"htf": 1
+},
+{
 "casa": "Spaeri",
 "fuori": "Samtredia",
 "paese": "Georgia",
@@ -3590,6 +3640,16 @@
 "gf": 1,
 "htc": 0,
 "htf": 1
+},
+{
+"casa": "Mbabane Swallows",
+"fuori": "Rangers FC",
+"paese": "Eswatini",
+"lega": "Premier League",
+"gc": 1,
+"gf": 0,
+"htc": 0,
+"htf": 0
 },
 {
 "casa": "Lifofane",
@@ -4442,6 +4502,16 @@
 "htf": 2
 },
 {
+"casa": "Ipswich Town W",
+"fuori": "Southampton W",
+"paese": "England",
+"lega": "FA Women's Cup",
+"gc": 2,
+"gf": 2,
+"htc": 0,
+"htf": 0
+},
+{
 "casa": "Cracovia Krakow",
 "fuori": "Lech Poznan",
 "paese": "Poland",
@@ -4989,6 +5059,106 @@
 "gc": 2,
 "gf": 0,
 "htc": 0,
+"htf": 0
+},
+{
+"casa": "AFC Wimbledon W",
+"fuori": "Lewes W",
+"paese": "England",
+"lega": "FA Women's Cup",
+"gc": 0,
+"gf": 1,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Brentford W",
+"fuori": "Leicester City FC W",
+"paese": "England",
+"lega": "FA Women's Cup",
+"gc": 0,
+"gf": 5,
+"htc": 0,
+"htf": 2
+},
+{
+"casa": "Dulwich Hamlet W",
+"fuori": "Moneyfields W",
+"paese": "England",
+"lega": "FA Women's Cup",
+"gc": 1,
+"gf": 1,
+"htc": 0,
+"htf": 1
+},
+{
+"casa": "Fulham W",
+"fuori": "Watford W",
+"paese": "England",
+"lega": "FA Women's Cup",
+"gc": 1,
+"gf": 5,
+"htc": 0,
+"htf": 3
+},
+{
+"casa": "Mancunian Unity W",
+"fuori": "Newcastle United W",
+"paese": "England",
+"lega": "FA Women's Cup",
+"gc": 0,
+"gf": 13,
+"htc": 0,
+"htf": 5
+},
+{
+"casa": "Middlesbrough W",
+"fuori": "Crewe Alexandra W",
+"paese": "England",
+"lega": "FA Women's Cup",
+"gc": 5,
+"gf": 0,
+"htc": 2,
+"htf": 0
+},
+{
+"casa": "Oxford United W",
+"fuori": "Keynsham Town W",
+"paese": "England",
+"lega": "FA Women's Cup",
+"gc": 3,
+"gf": 0,
+"htc": 2,
+"htf": 0
+},
+{
+"casa": "Portsmouth W",
+"fuori": "Milton Keynes Dons W",
+"paese": "England",
+"lega": "FA Women's Cup",
+"gc": 2,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Stockport County W",
+"fuori": "Loughborough Lightning W",
+"paese": "England",
+"lega": "FA Women's Cup",
+"gc": 2,
+"gf": 2,
+"htc": 1,
+"htf": 2
+},
+{
+"casa": "Wolverhampton W",
+"fuori": "Cambridge United W",
+"paese": "England",
+"lega": "FA Women's Cup",
+"gc": 4,
+"gf": 0,
+"htc": 2,
 "htf": 0
 },
 {
@@ -5742,6 +5912,46 @@
 "htf": 0
 },
 {
+"casa": "ASPAC",
+"fuori": "Buffles",
+"paese": "Benin",
+"lega": "Championnat National",
+"gc": 3,
+"gf": 1,
+"htc": 0,
+"htf": 1
+},
+{
+"casa": "Djeffa",
+"fuori": "Dragons",
+"paese": "Benin",
+"lega": "Championnat National",
+"gc": 5,
+"gf": 0,
+"htc": null,
+"htf": null
+},
+{
+"casa": "Dynamo Abomey",
+"fuori": "Bani Gansè",
+"paese": "Benin",
+"lega": "Championnat National",
+"gc": 0,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Hodio",
+"fuori": "Cavaliers",
+"paese": "Benin",
+"lega": "Championnat National",
+"gc": 1,
+"gf": 2,
+"htc": null,
+"htf": null
+},
+{
 "casa": "Fidelis Andria",
 "fuori": "Martina Franca",
 "paese": "Italy",
@@ -5818,6 +6028,96 @@
 "lega": "Campeonato de Portugal Prio - Group D",
 "gc": 0,
 "gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Berekum City",
+"fuori": "Steadfast",
+"paese": "Ghana",
+"lega": "Division One League",
+"gc": 1,
+"gf": 3,
+"htc": 0,
+"htf": 2
+},
+{
+"casa": "Eleven Wonders",
+"fuori": "Dormaa",
+"paese": "Ghana",
+"lega": "Division One League",
+"gc": 1,
+"gf": 2,
+"htc": null,
+"htf": null
+},
+{
+"casa": "Elmina Sharks",
+"fuori": "King Faisal",
+"paese": "Ghana",
+"lega": "Division One League",
+"gc": 3,
+"gf": 1,
+"htc": 2,
+"htf": 1
+},
+{
+"casa": "Future Stars FC",
+"fuori": "New Edubiase",
+"paese": "Ghana",
+"lega": "Division One League",
+"gc": 3,
+"gf": 2,
+"htc": null,
+"htf": null
+},
+{
+"casa": "Nukunu",
+"fuori": "7th Wave",
+"paese": "Ghana",
+"lega": "Division One League",
+"gc": 1,
+"gf": 1,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Okwawu",
+"fuori": "Accra Lions",
+"paese": "Ghana",
+"lega": "Division One League",
+"gc": 1,
+"gf": 3,
+"htc": 0,
+"htf": 2
+},
+{
+"casa": "Sefwi All Stars",
+"fuori": "Ebony FC",
+"paese": "Ghana",
+"lega": "Division One League",
+"gc": 2,
+"gf": 2,
+"htc": null,
+"htf": null
+},
+{
+"casa": "Koforidua",
+"fuori": "Home Stars",
+"paese": "Ghana",
+"lega": "Division One League",
+"gc": 5,
+"gf": 2,
+"htc": 4,
+"htf": 2
+},
+{
+"casa": "Soccer Intellectuals",
+"fuori": "Nsuopun Fidelity",
+"paese": "Ghana",
+"lega": "Division One League",
+"gc": 1,
+"gf": 1,
 "htc": 0,
 "htf": 0
 },
@@ -5908,6 +6208,16 @@
 "lega": "Cup",
 "gc": 2,
 "gf": 7,
+"htc": 1,
+"htf": 2
+},
+{
+"casa": "Leafield Athletic W",
+"fuori": "Rugby Borough W",
+"paese": "England",
+"lega": "FA Women's Cup",
+"gc": 1,
+"gf": 6,
 "htc": 1,
 "htf": 2
 },
@@ -6852,6 +7162,16 @@
 "htf": null
 },
 {
+"casa": "LISCR",
+"fuori": "NPA Anchors",
+"paese": "Liberia",
+"lega": "LFA First Division",
+"gc": 2,
+"gf": 1,
+"htc": 1,
+"htf": 0
+},
+{
 "casa": "LPRC Oilers",
 "fuori": "Downtown",
 "paese": "Liberia",
@@ -7380,6 +7700,366 @@
 "gf": 1,
 "htc": 2,
 "htf": 0
+},
+{
+"casa": "Wydad AC",
+"fuori": "Maghreb Fès",
+"paese": "Morocco",
+"lega": "Botola Pro",
+"gc": 0,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Gent",
+"fuori": "St. Truiden",
+"paese": "Belgium",
+"lega": "Jupiler Pro League",
+"gc": 2,
+"gf": 2,
+"htc": 0,
+"htf": 1
+},
+{
+"casa": "Lokeren-Temse",
+"fuori": "Club Brugge II",
+"paese": "Belgium",
+"lega": "Challenger Pro League",
+"gc": 1,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Rapid",
+"fuori": "Uta Arad",
+"paese": "Romania",
+"lega": "Liga I",
+"gc": 2,
+"gf": 2,
+"htc": 0,
+"htf": 2
+},
+{
+"casa": "Werder Bremen",
+"fuori": "Bayer Leverkusen",
+"paese": "Germany",
+"lega": "Bundesliga",
+"gc": 0,
+"gf": 3,
+"htc": 0,
+"htf": 1
+},
+{
+"casa": "Hansa Rostock",
+"fuori": "Verl",
+"paese": "Germany",
+"lega": "3. Liga",
+"gc": 1,
+"gf": 1,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Modena",
+"fuori": "Catanzaro",
+"paese": "Italy",
+"lega": "Serie B",
+"gc": 1,
+"gf": 0,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "College 1975",
+"fuori": "Hound Dogs",
+"paese": "Gibraltar",
+"lega": "Premier Division",
+"gc": 1,
+"gf": 0,
+"htc": null,
+"htf": null
+},
+{
+"casa": "Ajax",
+"fuori": "Cambuur",
+"paese": "Netherlands",
+"lega": "Eredivisie",
+"gc": 2,
+"gf": 1,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Crystal Palace",
+"fuori": "Manchester United",
+"paese": "England",
+"lega": "Premier League",
+"gc": 2,
+"gf": 1,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Independiente del Valle",
+"fuori": "Barcelona SC",
+"paese": "Ecuador",
+"lega": "Liga Pro",
+"gc": 1,
+"gf": 1,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Club Sando",
+"fuori": "Carnbee/Mt. Pleasant",
+"paese": "Trinidad-And-Tobago",
+"lega": "Pro League",
+"gc": 1,
+"gf": 0,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Hércules",
+"fuori": "Ibiza",
+"paese": "Spain",
+"lega": "Primera División RFEF - Group 2",
+"gc": 2,
+"gf": 0,
+"htc": 2,
+"htf": 0
+},
+{
+"casa": "Napoli",
+"fuori": "AC Milan",
+"paese": "Italy",
+"lega": "Serie A",
+"gc": 1,
+"gf": 1,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Lyon",
+"fuori": "Marseille",
+"paese": "France",
+"lega": "Ligue 1",
+"gc": 1,
+"gf": 2,
+"htc": 1,
+"htf": 2
+},
+{
+"casa": "Valladolid",
+"fuori": "Tenerife",
+"paese": "Spain",
+"lega": "Segunda División",
+"gc": 2,
+"gf": 1,
+"htc": 2,
+"htf": 0
+},
+{
+"casa": "Real Madrid",
+"fuori": "Osasuna",
+"paese": "Spain",
+"lega": "La Liga",
+"gc": 5,
+"gf": 0,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "UTS Rabat",
+"fuori": "FAR Rabat",
+"paese": "Morocco",
+"lega": "Botola Pro",
+"gc": 0,
+"gf": 1,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Vega Real",
+"fuori": "Moca",
+"paese": "Dominican-Republic",
+"lega": "Liga Mayor",
+"gc": 2,
+"gf": 1,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Berazategui",
+"fuori": "Estrella Del Sur",
+"paese": "Argentina",
+"lega": "Primera C",
+"gc": 1,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Cipolletti",
+"fuori": "Olimpo Bahia Blanca",
+"paese": "Argentina",
+"lega": "Torneo Federal A",
+"gc": 2,
+"gf": 0,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Real Potosí",
+"fuori": "Always Ready",
+"paese": "Bolivia",
+"lega": "Primera División",
+"gc": 1,
+"gf": 3,
+"htc": 1,
+"htf": 2
+},
+{
+"casa": "San Antonio Bulo Bulo",
+"fuori": "Bolívar",
+"paese": "Bolivia",
+"lega": "Primera División",
+"gc": 1,
+"gf": 1,
+"htc": 0,
+"htf": 1
+},
+{
+"casa": "Deportivo Camioneros",
+"fuori": "Arsenal Sarandi",
+"paese": "Argentina",
+"lega": "Primera B Metropolitana",
+"gc": 0,
+"gf": 1,
+"htc": 0,
+"htf": 1
+},
+{
+"casa": "Deportiva Agropecuaria",
+"fuori": "Carlos A. Mannucci",
+"paese": "Peru",
+"lega": "Segunda División",
+"gc": 0,
+"gf": 2,
+"htc": 0,
+"htf": 1
+},
+{
+"casa": "Tivoli Gardens",
+"fuori": "Portmore United",
+"paese": "Jamaica",
+"lega": "Premier League",
+"gc": 1,
+"gf": 2,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Treasure Beach",
+"fuori": "Mount Pleasant Academy",
+"paese": "Jamaica",
+"lega": "Premier League",
+"gc": 1,
+"gf": 7,
+"htc": 1,
+"htf": 5
+},
+{
+"casa": "FC Porto",
+"fuori": "Estrela",
+"paese": "Portugal",
+"lega": "Primeira Liga",
+"gc": 3,
+"gf": 2,
+"htc": 1,
+"htf": 1
+},
+{
+"casa": "USA",
+"fuori": "Jamaica",
+"paese": "World",
+"lega": "Friendlies",
+"gc": 4,
+"gf": 0,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "All Saints United",
+"fuori": "Pigotts Bullets",
+"paese": "Antigua-And-Barbuda",
+"lega": "Premier Division",
+"gc": 0,
+"gf": 1,
+"htc": null,
+"htf": null
+},
+{
+"casa": "CD Marathon",
+"fuori": "CD Motagua",
+"paese": "Honduras",
+"lega": "Liga Nacional",
+"gc": 2,
+"gf": 1,
+"htc": 1,
+"htf": 1
+},
+{
+"casa": "Colo Colo",
+"fuori": "Universidad de Chile",
+"paese": "Chile",
+"lega": "Copa Chile",
+"gc": 1,
+"gf": 1,
+"htc": 0,
+"htf": 1
+},
+{
+"casa": "Macara",
+"fuori": "Aucas",
+"paese": "Ecuador",
+"lega": "Liga Pro",
+"gc": 0,
+"gf": 3,
+"htc": 0,
+"htf": 2
+},
+{
+"casa": "Universidad Catolica",
+"fuori": "LDU de Quito",
+"paese": "Ecuador",
+"lega": "Liga Pro",
+"gc": 1,
+"gf": 2,
+"htc": 0,
+"htf": 2
+},
+{
+"casa": "Alianza Lima",
+"fuori": "Universitario",
+"paese": "Peru",
+"lega": "Primera División",
+"gc": 0,
+"gf": 1,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Central",
+"fuori": "Morvant Caledonia United",
+"paese": "Trinidad-And-Tobago",
+"lega": "Pro League",
+"gc": 1,
+"gf": 1,
+"htc": 0,
+"htf": 1
 }
 ]
 }

@@ -1,5 +1,5 @@
 {
-"scaricato": "2026-12-13T21:04:54",
+"scaricato": "2026-12-14T07:40:04",
 "partite": [
 {
 "casa": "Green City",
@@ -1098,8 +1098,8 @@
 "lega": "Premier League 2",
 "gc": 2,
 "gf": 1,
-"htc": 0,
-"htf": 1
+"htc": 1,
+"htf": 0
 },
 {
 "casa": "Young Lions II",
@@ -2948,8 +2948,8 @@
 "lega": "Derde Divisie",
 "gc": 3,
 "gf": 2,
-"htc": 1,
-"htf": 2
+"htc": 2,
+"htf": 1
 },
 {
 "casa": "Excelsior Maassluis",
@@ -2958,8 +2958,8 @@
 "lega": "Derde Divisie",
 "gc": 2,
 "gf": 1,
-"htc": 0,
-"htf": 1
+"htc": 1,
+"htf": 0
 },
 {
 "casa": "Staphorst",
@@ -3538,8 +3538,8 @@
 "lega": "Derde Divisie",
 "gc": 3,
 "gf": 4,
-"htc": 2,
-"htf": 1
+"htc": 1,
+"htf": 2
 },
 {
 "casa": "Sportlust '46",
@@ -3548,8 +3548,8 @@
 "lega": "Derde Divisie",
 "gc": 2,
 "gf": 1,
-"htc": 0,
-"htf": 1
+"htc": 1,
+"htf": 0
 },
 {
 "casa": "TEC",
@@ -4708,8 +4708,8 @@
 "lega": "Football League - Lowland League",
 "gc": 1,
 "gf": 3,
-"htc": 1,
-"htf": 0
+"htc": 0,
+"htf": 1
 },
 {
 "casa": "Bonnyrigg Rose Athletic",
@@ -4758,8 +4758,8 @@
 "lega": "Football League - Lowland League",
 "gc": 1,
 "gf": 3,
-"htc": 1,
-"htf": 0
+"htc": 0,
+"htf": 1
 },
 {
 "casa": "Dunipace",
@@ -4800,6 +4800,16 @@
 "gf": 0,
 "htc": 2,
 "htf": 0
+},
+{
+"casa": "Newton Stewart",
+"fuori": "Beith",
+"paese": "Scotland",
+"lega": "Football League - Lowland League",
+"gc": 3,
+"gf": 1,
+"htc": 2,
+"htf": 1
 },
 {
 "casa": "Stirling University",
@@ -5570,6 +5580,16 @@
 "gf": 0,
 "htc": null,
 "htf": null
+},
+{
+"casa": "Kalibi SC",
+"fuori": "Wa Power",
+"paese": "Ghana",
+"lega": "Division One League",
+"gc": 0,
+"gf": 1,
+"htc": 0,
+"htf": 0
 },
 {
 "casa": "Mighty Royals",
@@ -7178,8 +7198,8 @@
 "lega": "Tercera División RFEF - Group 3",
 "gc": 2,
 "gf": 1,
-"htc": 0,
-"htf": 1
+"htc": 1,
+"htf": 0
 },
 {
 "casa": "Arandina",
@@ -7880,16 +7900,6 @@
 "gf": 3,
 "htc": 0,
 "htf": 0
-},
-{
-"casa": "Voorwaarts",
-"fuori": "Transvaal",
-"paese": "Suriname",
-"lega": "Eerste Divisie",
-"gc": 0,
-"gf": 1,
-"htc": null,
-"htf": null
 },
 {
 "casa": "FAR Rabat W",

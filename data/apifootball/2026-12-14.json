@@ -1,0 +1,75 @@
+{
+"scaricato": "2026-12-14T07:40:11",
+"partite": [
+{
+"casa": "Freemansville",
+"fuori": "Old Road",
+"paese": "Antigua-And-Barbuda",
+"lega": "Premier Division",
+"gc": 6,
+"gf": 1,
+"htc": 4,
+"htf": 1
+},
+{
+"casa": "Colon Santa Fe",
+"fuori": "Deportivo Madryn",
+"paese": "Argentina",
+"lega": "Primera Nacional",
+"gc": 1,
+"gf": 1,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "San Luis",
+"fuori": "Antofagasta",
+"paese": "Chile",
+"lega": "Primera B",
+"gc": 0,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Santa Fe",
+"fuori": "Bucaramanga",
+"paese": "Colombia",
+"lega": "Primera A",
+"gc": 0,
+"gf": 2,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Britannia",
+"fuori": "Dakota",
+"paese": "Aruba",
+"lega": "Division di Honor",
+"gc": 2,
+"gf": 3,
+"htc": 0,
+"htf": 1
+},
+{
+"casa": "Antigua GFC",
+"fuori": "Xelajú",
+"paese": "Guatemala",
+"lega": "Liga Nacional",
+"gc": 2,
+"gf": 1,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Point Fortin",
+"fuori": "Defence Force",
+"paese": "Trinidad-And-Tobago",
+"lega": "Pro League",
+"gc": 0,
+"gf": 2,
+"htc": 0,
+"htf": 1
+}
+]
+}
