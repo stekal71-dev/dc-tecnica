@@ -1204,6 +1204,11 @@ null
 "/Brisbane-Roar/w81/"
 ],
 "pick": "2",
+"res": {
+"a": 1,
+"h": 0,
+"src": "soccer-rating"
+},
 "sr": [
 2.0,
 3.8,
@@ -1297,6 +1302,11 @@ null
 "/Brisbane-Roar/w81/"
 ],
 "pick": "2",
+"res": {
+"a": 1,
+"h": 0,
+"src": "soccer-rating"
+},
 "sr": [
 2.0,
 3.8,
@@ -2377,10 +2387,10 @@ null
 "Mat|2026-12-13|ssu politehnica timisoara|slatina": "[\"13/12/2026\", \"RO2\", \"SSU Politehnica Timisoara\", \"CSM Slatina\", 1.82, 3.3, 3.7, \"2\", \"Mat\", \"10:00\", 3.66, 1, 1, 250.0, \"Betrebels\", -250.0, 3.25, 562.5]",
 "Mat|2026-12-13|start kristiansand|kristiansund": "[\"13/12/2026\", \"NO1\", \"IK Start Kristiansand\", \"Kristiansund BK\", 3.8, 3.9, 1.72, \"1\", \"Mat\", \"17:00\", 3.66, 1, 3, 250.0, \"Betrebels\", -250.0, 4.25, -250.0]",
 "Mat|2026-12-16|atromitos athinon|aek athens": "[\"16/12/2026\", \"GR1\", \"Atromitos Athinon\", \"AEK Athens\", 5.25, 4.1, 1.53, \"1\", \"Mat\", \"18:00\", 6.33, null, null, 250.0, \"Betrebels\", null, 4.33, null]",
-"Toky2-4Hrs|2026-12-15|adelaide united|brisbane roar": "[\"15/12/2026\", \"AU1\", \"Adelaide United\", \"Brisbane Roar\", 2.0, 3.8, 3.2, \"2\", \"Toky2-4Hrs\", \"09:30\", 3.0, null, null, 250.0, \"Betrebels\", null, 3.75, null]",
+"Toky2-4Hrs|2026-12-15|adelaide united|brisbane roar": "[\"15/12/2026\", \"AU1\", \"Adelaide United\", \"Brisbane Roar\", 2.0, 3.8, 3.2, \"2\", \"Toky2-4Hrs\", \"09:30\", 3.0, 0, 1, 250.0, \"Betrebels\", 500.0, 3.75, -250.0]",
 "Toky2-4Hrs|2026-12-16|al shabab riyadh|neom": "[\"16/12/2026\", \"SA1\", \"Al Shabab Riyadh\", \"NEOM SC\", 2.0, 3.5, 3.25, \"2\", \"Toky2-4Hrs\", \"15:45\", 3.4, null, null, 250.0, \"Betrebels\", null, 3.5, null]",
 "Toky2-4Hrs|2026-12-16|kashima antlers|machida zelvia": "[\"16/12/2026\", \"JP1\", \"Kashima Antlers\", \"FC Machida Zelvia\", 2.4, 3.3, 2.75, \"1\", \"Toky2-4Hrs\", \"11:00\", 2.4, null, null, 250.0, \"Betrebels\", null, 3.2, null]",
-"Toky2|2026-12-15|adelaide united|brisbane roar": "[\"15/12/2026\", \"AU1\", \"Adelaide United\", \"Brisbane Roar\", 2.0, 3.8, 3.2, \"2\", \"Toky2\", \"09:30\", 3.0, null, null, 250.0, \"Betrebels\", null, 3.75, null]",
+"Toky2|2026-12-15|adelaide united|brisbane roar": "[\"15/12/2026\", \"AU1\", \"Adelaide United\", \"Brisbane Roar\", 2.0, 3.8, 3.2, \"2\", \"Toky2\", \"09:30\", 3.0, 0, 1, 250.0, \"Betrebels\", 500.0, 3.75, -250.0]",
 "Toky2|2026-12-16|al shabab riyadh|neom": "[\"16/12/2026\", \"SA1\", \"Al Shabab Riyadh\", \"NEOM SC\", 2.0, 3.5, 3.25, \"2\", \"Toky2\", \"15:45\", 3.4, null, null, 250.0, \"Betrebels\", null, 3.5, null]",
 "Toky2|2026-12-16|kashima antlers|machida zelvia": "[\"16/12/2026\", \"JP1\", \"Kashima Antlers\", \"FC Machida Zelvia\", 2.4, 3.3, 2.75, \"1\", \"Toky2\", \"11:00\", 2.4, null, null, 250.0, \"Betrebels\", null, 3.2, null]",
 "Tre4Hrs|2026-12-16|al shabab riyadh|neom": "[\"16/12/2026\", \"SA1\", \"Al Shabab Riyadh\", \"NEOM SC\", 2.0, 3.5, 3.25, \"2\", \"Tre4Hrs\", \"15:45\", 3.4, null, null, 250.0, \"Betrebels\", null, 3.5, null]",
