@@ -1,4 +1,45 @@
 {
-"scaricato": "2026-12-15T00:23:12",
-"partite": []
+"scaricato": "2026-12-15T07:39:37",
+"partite": [
+{
+"casa": "Hoppers",
+"fuori": "Potters Tigers",
+"paese": "Antigua-And-Barbuda",
+"lega": "Premier Division",
+"gc": 2,
+"gf": 2,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "U. Catolica",
+"fuori": "Everton de Vina",
+"paese": "Chile",
+"lega": "Primera División",
+"gc": 1,
+"gf": 3,
+"htc": 0,
+"htf": 1
+},
+{
+"casa": "RCA",
+"fuori": "Bubali",
+"paese": "Aruba",
+"lega": "Division di Honor",
+"gc": 2,
+"gf": 1,
+"htc": 1,
+"htf": 1
+},
+{
+"casa": "América W",
+"fuori": "Pumas UNAM W",
+"paese": "Mexico",
+"lega": "Liga MX Femenil",
+"gc": 4,
+"gf": 0,
+"htc": 0,
+"htf": 0
+}
+]
 }

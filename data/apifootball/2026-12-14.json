@@ -1,5 +1,5 @@
 {
-"scaricato": "2026-12-15T00:22:53",
+"scaricato": "2026-12-15T07:39:33",
 "partite": [
 {
 "casa": "Freemansville",
@@ -739,6 +739,26 @@
 "gc": 1,
 "gf": 0,
 "htc": 1,
+"htf": 0
+},
+{
+"casa": "Inter Allies",
+"fuori": "WAFA",
+"paese": "Ghana",
+"lega": "Division One League",
+"gc": 1,
+"gf": 1,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Tamale City",
+"fuori": "Sankara Nationals",
+"paese": "Ghana",
+"lega": "Division One League",
+"gc": 1,
+"gf": 2,
+"htc": 0,
 "htf": 0
 },
 {
