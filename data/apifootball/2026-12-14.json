@@ -1,5 +1,5 @@
 {
-"scaricato": "2026-12-15T11:39:45",
+"scaricato": "2026-12-15T14:43:17",
 "partite": [
 {
 "casa": "Freemansville",
@@ -260,6 +260,17 @@
 "gf": 1,
 "htc": 3,
 "htf": 0
+},
+{
+"casa": "Hong Kong FC U22",
+"fuori": "Shatin U22",
+"paese": "Hong-Kong",
+"lega": "Premier League U22",
+"gc": null,
+"gf": null,
+"htc": null,
+"htf": null,
+"stato": "PST"
 },
 {
 "casa": "Equity Bank",
@@ -790,6 +801,17 @@
 "gf": 0,
 "htc": 1,
 "htf": 0
+},
+{
+"casa": "Zlin",
+"fuori": "Plzen",
+"paese": "Czech-Republic",
+"lega": "Czech Liga",
+"gc": null,
+"gf": null,
+"htc": null,
+"htf": null,
+"stato": "PST"
 },
 {
 "casa": "Karpaty",

@@ -1,5 +1,5 @@
 {
-"scaricato": "2026-12-15T11:39:48",
+"scaricato": "2026-12-15T14:43:23",
 "partite": [
 {
 "casa": "Hoppers",
@@ -52,6 +52,16 @@
 "htf": 0
 },
 {
+"casa": "Udon Banjan United",
+"fuori": "Phitsanulok",
+"paese": "Thailand",
+"lega": "FA Cup",
+"gc": 0,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
 "casa": "Adelaide United",
 "fuori": "Brisbane Roar",
 "paese": "Australia",
@@ -80,6 +90,100 @@
 "gf": 3,
 "htc": 1,
 "htf": 1
+},
+{
+"casa": "Phetchaburi",
+"fuori": "Khon Kaen United",
+"paese": "Thailand",
+"lega": "FA Cup",
+"gc": 1,
+"gf": 3,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Chanmari",
+"fuori": "Gokulam",
+"paese": "India",
+"lega": "I-League",
+"gc": 2,
+"gf": 3,
+"htc": 1,
+"htf": 2
+},
+{
+"casa": "Genoa U20",
+"fuori": "Cagliari U20",
+"paese": "Italy",
+"lega": "Campionato Primavera - 1",
+"gc": 6,
+"gf": 0,
+"htc": 2,
+"htf": 0
+},
+{
+"casa": "Farense U23",
+"fuori": "Felgueiras U23",
+"paese": "Portugal",
+"lega": "Liga Revelação U23",
+"gc": 1,
+"gf": 1,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Sisaket United",
+"fuori": "Samui United",
+"paese": "Thailand",
+"lega": "FA Cup",
+"gc": 2,
+"gf": 0,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Maccabi K. Ata Bialik",
+"fuori": "Tzeirei Umm al-Fahm",
+"paese": "Israel",
+"lega": "Liga Alef",
+"gc": null,
+"gf": null,
+"htc": null,
+"htf": null,
+"stato": "CANC"
+},
+{
+"casa": "CS Manika",
+"fuori": "Lubumbashi Sport",
+"paese": "Congo-DR",
+"lega": "Ligue 1",
+"gc": null,
+"gf": null,
+"htc": null,
+"htf": null,
+"stato": "PST"
+},
+{
+"casa": "Mamelodi Sundowns",
+"fuori": "Sekhukhune United",
+"paese": "South-Africa",
+"lega": "Premier Soccer League",
+"gc": null,
+"gf": null,
+"htc": null,
+"htf": null,
+"stato": "PST"
+},
+{
+"casa": "Salisbury",
+"fuori": "Dorking Wanderers",
+"paese": "England",
+"lega": "National League - South",
+"gc": null,
+"gf": null,
+"htc": null,
+"htf": null,
+"stato": "PST"
 }
 ]
 }
