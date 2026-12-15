@@ -1,5 +1,5 @@
 {
-"scaricato": "2026-12-15T07:39:37",
+"scaricato": "2026-12-15T11:39:48",
 "partite": [
 {
 "casa": "Hoppers",
@@ -40,6 +40,46 @@
 "gf": 0,
 "htc": 0,
 "htf": 0
+},
+{
+"casa": "Bahamas W",
+"fuori": "British Virgin Islands W",
+"paese": "World",
+"lega": "Friendlies Women",
+"gc": 2,
+"gf": 1,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Adelaide United",
+"fuori": "Brisbane Roar",
+"paese": "Australia",
+"lega": "A-League",
+"gc": 0,
+"gf": 1,
+"htc": 0,
+"htf": 1
+},
+{
+"casa": "Dhaka Wanderers",
+"fuori": "Bangladesh Police",
+"paese": "Bangladesh",
+"lega": "Federation Cup",
+"gc": 0,
+"gf": 6,
+"htc": 0,
+"htf": 2
+},
+{
+"casa": "PWD Sports Club",
+"fuori": "Arambagh",
+"paese": "Bangladesh",
+"lega": "Federation Cup",
+"gc": 1,
+"gf": 3,
+"htc": 1,
+"htf": 1
 }
 ]
 }

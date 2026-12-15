@@ -1,5 +1,5 @@
 {
-"scaricato": "2026-12-15T07:39:33",
+"scaricato": "2026-12-15T11:39:45",
 "partite": [
 {
 "casa": "Freemansville",
@@ -599,6 +599,26 @@
 "gc": 0,
 "gf": 1,
 "htc": 0,
+"htf": 1
+},
+{
+"casa": "Al-Merreikh II",
+"fuori": "Haidob En Nahud",
+"paese": "Sudan",
+"lega": "Sudani Premier League",
+"gc": 4,
+"gf": 0,
+"htc": 2,
+"htf": 0
+},
+{
+"casa": "Al Ahli Obied",
+"fuori": "Al Nasr Omdurman",
+"paese": "Sudan",
+"lega": "Sudani Premier League",
+"gc": 1,
+"gf": 3,
+"htc": 1,
 "htf": 1
 },
 {
