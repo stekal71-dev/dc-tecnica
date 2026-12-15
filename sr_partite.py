@@ -753,7 +753,7 @@ def save_state(path, st):
 def leggi_manuali(path):
     """sr/manuali.txt: dati scritti a mano per le partite che il bookmaker non ha.
     Una riga per partita:  data | casa | ospite | ora | quota 1 | quota X | quota 2 | bookmaker | risultato
-    I campi vuoti lasciano quello che c'e' gia'."""
+    I campi vuoti lasciano quello che c'e' gia'. Risultato "rinviata": la partita esce dall'archivio."""
     out = []
     if not os.path.exists(path):
         return out
@@ -769,16 +769,30 @@ def leggi_manuali(path):
         q = [num(x.replace(",", ".")) if x else None for x in c[4:7]]
         res = re.fullmatch(r"(\d+)\s*[-:]\s*(\d+)", c[8])
         out.append({"day": day, "home": c[1], "away": c[2], "ora": c[3] if re.fullmatch(r"\d{1,2}:\d{2}", c[3]) else "",
-                    "odds": q, "book": c[7], "res": (int(res[1]), int(res[2])) if res else None})
+                    "odds": q, "book": c[7], "res": (int(res[1]), int(res[2])) if res else None,
+                    "rinviata": c[8].lower() in ("rinviata", "rinviato", "rinv", "r", "postponed")})
     return out
 
 
 def applica_manuali(st, manuali, stake):
     """Applica i dati manuali alle partite in memoria e a quelle gia' in archivio."""
-    n = 0
+    n = tolte = 0
     for mm in manuali:
         def stessa(day, h, a):
             return day == mm["day"] and team_score(h, mm["home"]) >= 0.55 and team_score(a, mm["away"]) >= 0.55
+        if mm.get("rinviata"):
+            # partita rinviata: esce dalla memoria, dall'archivio e dai segnali (il recupero avra' un'altra data)
+            for k in [k for k, h in st["hist"].items() if stessa(h["day"], h["home"], h["away"])]:
+                st["hist"].pop(k)
+                tolte += 1
+            arch = st.get("archivio", {})
+            for k in [k for k, r in arch.items() if stessa(r["d"], r["h"], r["a"])]:
+                arch.pop(k)
+                tolte += 1
+            seg = st.get("segnali", {})
+            for k in [k for k, s in seg.items() if stessa(s["day"], s["home"], s["away"])]:
+                seg.pop(k)
+            continue
         for h in st["hist"].values():
             if not stessa(h["day"], h["home"], h["away"]):
                 continue
@@ -819,7 +833,7 @@ def applica_manuali(st, manuali, stake):
                     r["px"] = round(stake * (r["qx"] - 1), 2) if seg == "X" else -stake
             n += 1
     if manuali:
-        print(f"Dati manuali: {len(manuali)} righe, {n} partite aggiornate")
+        print(f"Dati manuali: {len(manuali)} righe, {n} partite aggiornate, {tolte} rinviate tolte")
 
 
 def find_same(hist, p, strategy):

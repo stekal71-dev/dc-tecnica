@@ -108,6 +108,29 @@ input[type="date"] { font: 500 14px Inter, sans-serif; color: var(--text); backg
 input[type="search"] { font: 500 14px Inter, sans-serif; color: var(--text); background: var(--panel2); border: 1px solid var(--line); border-radius: 10px; padding: 8px 10px; width: 160px; }
 .empty { padding: 24px 16px; text-align: center; color: var(--muted); }
 @media (max-width: 640px) { .step { grid-template-columns: 1fr; gap: 4px; } h1 { font-size: 22px; } }
+.ed { border: 1px solid var(--line); background: var(--panel2); color: var(--muted); border-radius: 8px; padding: 1px 6px; margin-left: 4px;
+  font: 600 12px Inter, sans-serif; cursor: pointer; white-space: nowrap; }
+.ed:hover { color: var(--accent); border-color: var(--accent); }
+.ed.add { color: var(--accent); border-color: var(--accent); }
+.pend { color: var(--accent); font-size: 11px; font-weight: 600; display: block; white-space: nowrap; }
+dialog.ris { border: 1px solid var(--line); border-radius: 16px; background: var(--panel); color: var(--text); padding: 0;
+  width: min(440px, calc(100vw - 32px)); box-shadow: var(--shadow); }
+dialog.ris::backdrop { background: rgba(5, 8, 18, .6); }
+dialog.ris h3 { margin: 0; padding: 14px 16px; font: 700 18px/1.2 "Barlow Condensed", sans-serif; letter-spacing: .4px; text-transform: uppercase;
+  border-bottom: 1px solid var(--line); color: var(--accent); }
+dialog.ris .corpo { padding: 14px 16px; display: grid; gap: 12px; }
+dialog.ris .squadre { display: grid; grid-template-columns: 1fr auto; gap: 8px 10px; align-items: center; font-weight: 600; }
+dialog.ris .squadre input { width: 72px; text-align: center; font: 700 20px "Barlow Condensed", sans-serif; background: var(--panel2);
+  color: var(--text); border: 1px solid var(--line); border-radius: 8px; padding: 4px; }
+dialog.ris .info { color: var(--muted); font-size: 12px; }
+dialog.ris .tok { display: grid; gap: 6px; padding: 10px 12px; border: 1px dashed var(--line); border-radius: 12px; background: var(--panel2); }
+dialog.ris .tok input { width: 100%; background: var(--panel); color: var(--text); border: 1px solid var(--line); border-radius: 8px; padding: 6px 8px; }
+dialog.ris .azioni { display: flex; flex-wrap: wrap; gap: 8px; justify-content: flex-end; padding: 12px 16px; border-top: 1px solid var(--line); }
+dialog.ris .sec { border: 1px solid var(--line); background: transparent; color: var(--text); border-radius: 999px; padding: 6px 14px;
+  font: 600 13px Inter, sans-serif; cursor: pointer; }
+dialog.ris .lnk { border: 0; background: none; color: var(--accent); font: inherit; font-weight: 700; cursor: pointer; padding: 0; text-decoration: underline; }
+dialog.ris .msg { font-size: 13px; }
+dialog.ris .msg.err { color: var(--bad); } dialog.ris .msg.ok { color: var(--good); }
 </style>
 </head>
 <body>
@@ -125,6 +148,7 @@ input[type="search"] { font: 500 14px Inter, sans-serif; color: var(--text); bac
       <label>Giorno <select id="f-giorno"></select></label>
       <label>Strategia <select id="f-strat"></select></label>
       <label class="chk"><input type="checkbox" id="f-x"> solo GIOCA X</label>
+      <label class="chk"><input type="checkbox" id="f-nr"> solo senza risultato</label>
       <span class="copia"><label>Decimali <select id="f-dec"><option value=".">punto 2.15</option><option value=",">virgola 2,15</option></select></label>
       <button type="button" class="btn" id="b-copia">Copia per Excel</button><span class="msg" id="m-copia"></span></span>
     </div>
@@ -167,6 +191,7 @@ input[type="search"] { font: 500 14px Inter, sans-serif; color: var(--text); bac
     <div class="card"><h2>Tutti i segnali X</h2><div class="wrap"><table id="tb-segnali"></table></div></div>
   </section>
 </main>
+<dialog class="ris" id="dlgRis"></dialog>
 <script>
   // dati sempre freschi: GitHub Pages fa tenere i file al browser per 10 minuti
   document.write('<script src="dati.js?t=' + Date.now() + '"><\/script>');
@@ -223,9 +248,11 @@ input[type="search"] { font: 500 14px Inter, sans-serif; color: var(--text); bac
   function esito(gh, ga) { return gh == null || ga == null ? "" : gh > ga ? "1" : gh < ga ? "2" : "X"; }
 
   function filtrate() {
-    var g = $("f-giorno").value, s = $("f-strat").value, sx = $("f-x").checked;
+    var g = $("f-giorno").value, s = $("f-strat").value, sx = $("f-x").checked, nr = $("f-nr").checked;
+    if (nr) g = "tutto";
     return D.partite.filter(function (p) {
-      return (g === "tutto" || (g === "prossimi" ? p.d >= D.oggi : p.d === g)) && (!s || p.s === s) && (!sx || p.x);
+      return (g === "tutto" || (g === "prossimi" ? p.d >= D.oggi : p.d === g)) && (!s || p.s === s) && (!sx || p.x) &&
+        (!nr || (p.gh == null && p.d <= D.oggi));
     });
   }
 
@@ -286,10 +313,120 @@ input[type="search"] { font: 500 14px Inter, sans-serif; color: var(--text); bac
   };
 
 
+
+  // ---------- risultato scritto dalla pagina: aggiunge una riga a sr/manuali.txt su GitHub e avvia un giro
+  // Il token e' lo stesso della pagina DC Tecnica (stesso sito, stesso repository): si incolla una volta per dispositivo.
+  D.partite.forEach(function (p, i) { p._i = i; });
+  var REPO = (function () {
+    var m = location.hostname.match(/^([^.]+)\.github\.io$/), parti = location.pathname.split("/").filter(Boolean);
+    return m && parti.length ? m[1] + "/" + parti[0] : "stekal71-dev/dc-tecnica";
+  })();
+  var API = "https://api.github.com/repos/" + REPO, FILE_MAN = "sr/manuali.txt", TOK = "dc_gh_token";
+  function token() { return leggi(TOK, ""); }
+  function matita(p) {
+    if (p._i == null || p.d > D.oggi) return "";
+    var nuovo = p.gh == null;
+    return '<button class="ed' + (nuovo ? " add" : "") + '" type="button" data-ed="' + p._i + '" title="' +
+      (nuovo ? "Inserisci il risultato" : "Correggi il risultato") + '">✎' + (nuovo ? " Inserisci" : "") + "</button>" +
+      (p.pend ? '<span class="pend">in arrivo…</span>' : "");
+  }
+  document.addEventListener("click", function (ev) {
+    var b = ev.target.closest && ev.target.closest("button[data-ed]");
+    if (b) apriRisultato(D.partite[+b.dataset.ed]);
+  });
+  function b64enc(s) { return btoa(unescape(encodeURIComponent(s))); }
+  function b64dec(s) { return decodeURIComponent(escape(atob(s.replace(/\s/g, "")))); }
+  function gh(metodo, url, corpo) {
+    return fetch(url, { method: metodo, cache: "no-store", headers: { Authorization: "Bearer " + token(), Accept: "application/vnd.github+json",
+      "X-GitHub-Api-Version": "2022-11-28", "Content-Type": "application/json" }, body: corpo ? JSON.stringify(corpo) : undefined });
+  }
+  function erroreGh(r, dove) {
+    if (r.status === 401) return "Il token non è valido o è scaduto: inseriscine uno nuovo.";
+    if (r.status === 403 || r.status === 404) return "Il token non ha il permesso (" + dove + "): servono Contents e Actions in lettura e scrittura sul repository " + REPO + ".";
+    return "GitHub ha risposto " + r.status + " (" + dove + ").";
+  }
+  function pulito(s) { return String(s).replace(/[|\r\n]/g, " ").trim(); }
+  function scriviRiga(riga, descr) {
+    var tentativi = 0;
+    function prova() {
+      tentativi++;
+      return gh("GET", API + "/contents/" + FILE_MAN + "?ref=main").then(function (r) {
+        if (r.status === 404) return { testo: "# data | casa | ospite | ora | quota 1 | quota X | quota 2 | bookmaker | risultato\n", sha: null };
+        if (!r.ok) throw new Error(erroreGh(r, "lettura del file"));
+        return r.json().then(function (j) { return { testo: b64dec(j.content), sha: j.sha }; });
+      }).then(function (f) {
+        var corpo = { message: "Risultato a mano: " + descr, content: b64enc(f.testo.replace(/\s*$/, "\n") + riga + "\n"), branch: "main" };
+        if (f.sha) corpo.sha = f.sha;
+        return gh("PUT", API + "/contents/" + FILE_MAN, corpo);
+      }).then(function (r) {
+        if ((r.status === 409 || r.status === 422) && tentativi < 3) return prova();
+        if (!r.ok) throw new Error(erroreGh(r, "salvataggio"));
+      });
+    }
+    return prova().then(function () {
+      return gh("POST", API + "/actions/workflows/sr_partite.yml/dispatches", { ref: "main" }).then(function (r) { return r.ok; }, function () { return false; });
+    });
+  }
+  function ricalcola(p) {
+    var e = esito(p.gh, p.ga), st = p.st || 250;
+    if (p.k) p.pp = e === p.p ? Math.round(st * (p.k - 1) * 100) / 100 : -st;
+    if (p.qx) p.px = e === "X" ? Math.round(st * (p.qx - 1) * 100) / 100 : -st;
+  }
+  var dlg = $("dlgRis");
+  function apriRisultato(p) {
+    if (!p) return;
+    var data = giorno(p.d), uguali = D.partite.filter(function (x) { return x.d === p.d && x.h === p.h && x.a === p.a; });
+    dlg.innerHTML = "<h3>" + (p.gh == null ? "Inserisci il risultato" : "Correggi il risultato") + "</h3>" +
+      '<div class="corpo"><div class="info">' + data + (p.lg ? " · " + esc(p.lg) : "") + " · " +
+      esc(uguali.map(function (x) { return x.s + " (" + x.p + ")"; }).join(", ")) + "</div>" +
+      '<div class="squadre"><span>' + esc(p.h) + '</span><input type="number" min="0" max="30" inputmode="numeric" id="rGh" value="' + (p.gh == null ? "" : p.gh) + '">' +
+      "<span>" + esc(p.a) + '</span><input type="number" min="0" max="30" inputmode="numeric" id="rGa" value="' + (p.ga == null ? "" : p.ga) + '"></div>' +
+      (token() ? '<div class="info">Token salvato su questo dispositivo · <button class="lnk" id="rTokDel" type="button">dimentica</button></div>' :
+        '<div class="tok"><b>Token GitHub (una volta sola su questo dispositivo)</b><input type="password" id="rTok" autocomplete="off" placeholder="github_pat_…">' +
+        '<span class="info">È lo stesso token della pagina DC Tecnica: se l\'hai già messo lì su questo browser, qui non te lo chiede. ' +
+        "Resta salvato solo nel browser, non nel sito.</span></div>") +
+      '<div class="msg" id="rMsg"></div></div>' +
+      '<div class="azioni"><button class="sec" id="rAnn" type="button">Annulla</button><button class="sec" id="rRinv" type="button">Rinviata</button>' +
+      '<button class="btn" id="rSalva" type="button">Salva risultato</button></div>';
+    var msg = dlg.querySelector("#rMsg");
+    function chiudi() { if (dlg.close) dlg.close(); else dlg.removeAttribute("open"); }
+    dlg.querySelector("#rAnn").onclick = chiudi;
+    var del = dlg.querySelector("#rTokDel");
+    if (del) del.onclick = function () { try { localStorage.removeItem(TOK); } catch (e) {} apriRisultato(p); };
+    function invia(rinviata) {
+      var t = dlg.querySelector("#rTok");
+      if (t) { if (!t.value.trim()) { msg.className = "msg err"; msg.textContent = "Incolla prima il token GitHub."; return; } salva(TOK, t.value.trim()); }
+      var gh_ = dlg.querySelector("#rGh").value, ga_ = dlg.querySelector("#rGa").value;
+      if (!rinviata && (gh_ === "" || ga_ === "" || +gh_ < 0 || +ga_ < 0)) { msg.className = "msg err"; msg.textContent = "Scrivi i gol di tutte e due le squadre."; return; }
+      var ris = rinviata ? "rinviata" : Number(gh_) + "-" + Number(ga_);
+      var riga = [data, pulito(p.h), pulito(p.a), "", "", "", "", "", ris].join(" | ");
+      dlg.querySelectorAll("button").forEach(function (b) { b.disabled = true; });
+      msg.className = "msg"; msg.textContent = "Salvataggio su GitHub…";
+      scriviRiga(riga, p.h + " - " + p.a + " " + ris).then(function (avviato) {
+        if (rinviata) D.partite = D.partite.filter(function (x) { return uguali.indexOf(x) < 0; });
+        else uguali.forEach(function (x) { x.gh = Number(gh_); x.ga = Number(ga_); ricalcola(x); x.pend = true; });
+        D.partite.forEach(function (x, i) { x._i = i; });
+        msg.className = "msg ok";
+        msg.textContent = "Salvato. " + (avviato ? "Aggiornamento avviato: tra 5–10 minuti è sul sito, nel Google Sheet e nell'archivio (ricarica la pagina)." :
+          "Sarà sul sito al prossimo giro automatico.");
+        dlg.querySelector(".azioni").innerHTML = '<button class="btn" id="rOk" type="button">Chiudi</button>';
+        dlg.querySelector("#rOk").onclick = function () { chiudi(); disegnaPartite(); };
+      }).catch(function (e) {
+        msg.className = "msg err"; msg.textContent = (e && e.message) || "Salvataggio non riuscito: controlla la connessione.";
+        if (/non è valido o è scaduto/.test(msg.textContent)) { try { localStorage.removeItem(TOK); } catch (x) {} }
+        dlg.querySelectorAll("button").forEach(function (b) { b.disabled = false; });
+      });
+    }
+    dlg.querySelector("#rSalva").onclick = function () { invia(false); };
+    dlg.querySelector("#rRinv").onclick = function () { if (confirm("Segnare la partita come rinviata? Esce dall'archivio e dai conti.")) invia(true); };
+    if (dlg.showModal) dlg.showModal(); else dlg.setAttribute("open", "");
+    var primo = dlg.querySelector(p.gh == null ? "#rGh" : "#rSalva"); if (primo) primo.focus();
+  }
+
   function disegnaPartite() {
     var g = $("f-giorno").value, s = $("f-strat").value, sx = $("f-x").checked;
     var lst = filtrate();
-    $("t-partite").textContent = (g === "prossimi" ? "Oggi e prossimi giorni" : g === "tutto" ? "Tutto lo storico" : nomeGiorno(g)) + " · " + lst.length + " partite";
+    $("t-partite").textContent = ($("f-nr").checked ? "Partite giocate senza risultato" : g === "prossimi" ? "Oggi e prossimi giorni" : g === "tutto" ? "Tutto lo storico" : nomeGiorno(g)) + " · " + lst.length + " partite";
     if (!lst.length) { $("tb-partite").innerHTML = '<tbody><tr><td class="empty">Nessuna partita</td></tr></tbody>'; return; }
     var h = "<thead><tr><th>Data</th><th>Ora</th><th>Cat.</th><th class='l'>Partita</th><th>Strategia</th><th>Cons.</th>" +
       "<th>1<small class='sub'>SR</small></th><th>X<small class='sub'>SR</small></th><th>2<small class='sub'>SR</small></th>" +
@@ -307,7 +444,7 @@ input[type="search"] { font: 500 14px Inter, sans-serif; color: var(--text); bac
         '<td class="l match"><b>' + esc(p.h) + " – " + esc(p.a) + "</b>" + (p.bk ? "<small>" + esc(p.bk) + "</small>" : "") + "</td>" +
         "<td>" + esc(p.s) + "</td><td><b>" + esc(p.p) + "</b></td>" +
         "<td>" + f2(q[0]) + "</td><td>" + f2(q[1]) + "</td><td>" + f2(q[2]) + "</td><td><b>" + f2(p.k) + "</b></td><td><b>" + f2(p.qx) +
-        "</b></td><td>" + ris + "</td>" +
+        "</b></td><td>" + ris + matita(p) + "</td>" +
         "<td>" + (p.bk ? eur(p.st) : "") + '</td><td class="' + sgn(p.pp) + '">' + eur(p.pp, true) +
         '</td><td class="' + sgn(p.px) + '">' + eur(p.px, true) + "</td>" +
         '<td class="l">' + regola + "</td></tr>";
@@ -318,7 +455,7 @@ input[type="search"] { font: 500 14px Inter, sans-serif; color: var(--text); bac
       "</b></td><td></td></tr>";
     $("tb-partite").innerHTML = h + "</tbody>";
   }
-  ["f-giorno", "f-strat", "f-x"].forEach(function (id) { $(id).onchange = disegnaPartite; });
+  ["f-giorno", "f-strat", "f-x", "f-nr"].forEach(function (id) { $(id).onchange = disegnaPartite; });
   disegnaPartite();
 
   // segnali X
@@ -449,7 +586,7 @@ input[type="search"] { font: 500 14px Inter, sans-serif; color: var(--text); bac
           '</td><td class="l match"><b>' + esc(p.h) + " – " + esc(p.a) + "</b>" + (p.bk ? "<small>" + esc(p.bk) + "</small>" : "") +
           "</td><td>" + esc(p.s) + "</td><td><b>" + esc(p.p) + "</b></td><td>" + f2(sr[0]) + "</td><td>" + f2(sr[1]) + "</td><td>" + f2(sr[2]) +
           "</td><td><b>" + f2(p.k) + "</b></td><td><b>" + f2(p.qx) + '</b></td><td class="' + (e ? (vinto ? "res-w" : "res-l") : "") + '">' +
-          (e ? p.gh + "-" + p.ga : "") + "</td><td>" + eur(p.st) + '</td><td class="' + sgn(p.pp) + '">' + eur(p.pp, true) +
+          (e ? p.gh + "-" + p.ga : "") + matita(p) + "</td><td>" + eur(p.st) + '</td><td class="' + sgn(p.pp) + '">' + eur(p.pp, true) +
           '</td><td class="' + sgn(p.px) + '">' + eur(p.px, true) + "</td></tr>";
       }).join("") + "</tbody>";
   }
