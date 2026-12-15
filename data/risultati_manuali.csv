@@ -1,0 +1,7 @@
+# RISULTATI SCRITTI A MANO
+# Una riga per partita: data;squadra di casa;squadra in trasferta;gol casa;gol trasferta
+# I nomi come compaiono sul sito DC Tecnica (basta che si somiglino). Esempio:
+# 14/12/2026;Obolon Kiev;Epicentre Kamianets-Podilskyi;3;1
+# Partita rinviata: al posto dei gol scrivere rinviata (esce dall'archivio e dai conti). Esempio:
+# 12/12/2026;Zamora CF;Barakaldo CF;rinviata
+# Le righe che iniziano con # non contano. Un risultato scritto qui ha la precedenza su quello del sito.
