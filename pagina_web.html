@@ -168,6 +168,28 @@ tr.sel td { background: var(--accent-soft); font-weight: 600; }
 details summary { cursor: pointer; padding: 14px 16px; font: 700 18px/1.2 "Barlow Condensed", sans-serif; letter-spacing: .4px; text-transform: uppercase; }
 .empty { padding: 28px; text-align: center; color: var(--muted); }
 .ftoggle { display: none; }
+
+/* ---------- inserimento risultato */
+.ed { border: 1px solid var(--line); background: var(--panel2); color: var(--muted); border-radius: 8px; padding: 2px 7px; margin-left: 6px;
+  font: 600 12px Inter, sans-serif; cursor: pointer; }
+.ed:hover { color: var(--accent); border-color: var(--accent); }
+.ed.add { color: var(--accent); border-color: color-mix(in srgb, var(--accent) 50%, transparent); }
+.pend { color: var(--accent); font-size: 11px; font-weight: 600; display: block; }
+dialog.ris { border: 1px solid var(--line); border-radius: 16px; background: var(--panel); color: var(--text); padding: 0; width: min(440px, calc(100vw - 32px));
+  box-shadow: 0 20px 60px rgba(0,0,0,.45); }
+dialog.ris::backdrop { background: rgba(5, 8, 18, .6); }
+dialog.ris h3 { margin: 0; padding: 14px 16px; font: 700 18px/1.2 "Barlow Condensed", sans-serif; letter-spacing: .4px; text-transform: uppercase;
+  border-bottom: 1px solid var(--line); }
+dialog.ris .corpo { padding: 14px 16px; display: grid; gap: 12px; }
+dialog.ris .squadre { display: grid; grid-template-columns: 1fr auto; gap: 8px 10px; align-items: center; font-weight: 600; }
+dialog.ris .squadre input { width: 72px; text-align: center; font: 700 20px "Barlow Condensed", sans-serif; }
+dialog.ris .info { color: var(--muted); font-size: 12px; }
+dialog.ris .tok { display: grid; gap: 6px; padding: 10px 12px; border: 1px dashed var(--line); border-radius: 12px; background: var(--panel2); }
+dialog.ris .tok input { width: 100%; }
+dialog.ris .azioni { display: flex; flex-wrap: wrap; gap: 8px; justify-content: flex-end; padding: 12px 16px; border-top: 1px solid var(--line); }
+dialog.ris .sec { border: 1px solid var(--line); background: transparent; color: var(--text); border-radius: 999px; padding: 6px 14px; font: 600 13px Inter, sans-serif; cursor: pointer; }
+dialog.ris .msg { font-size: 13px; }
+dialog.ris .msg.err { color: var(--bad); } dialog.ris .msg.ok { color: var(--good); }
 @media (max-width: 760px) {
   header { position: static; }
   .ftoggle { display: flex; width: 100%; align-items: center; justify-content: space-between; margin-bottom: 12px; padding: 12px 14px;
@@ -190,7 +212,7 @@ details summary { cursor: pointer; padding: 14px 16px; font: 700 18px/1.2 "Barlo
   <div class="top">
     <div class="logo"><div class="badge">DC</div><h1>DC <span>Tecnica</span></h1></div>
     <span class="upd"><span class="live"></span><span id="upd"></span></span>
-    <div class="tools"><span class="dl" id="dl"></span><a class="tema" href="sr/">SR Partite</a><button class="tema" id="tema" type="button"></button></div>
+    <div class="tools"><span class="dl" id="dl"></span><button class="tema" id="tema" type="button"></button></div>
   </div>
   <nav>
     <button data-tab="pron" class="on">Pronostici</button>
@@ -203,6 +225,7 @@ details summary { cursor: pointer; padding: 14px 16px; font: 700 18px/1.2 "Barlo
   <div class="filters" id="filters"></div>
   <div id="view"></div>
 </main>
+<dialog class="ris" id="dlgRis"></dialog>
 <script src="dati.js"></script>
 <script>
 (function () {
@@ -613,7 +636,11 @@ details summary { cursor: pointer; padding: 14px 16px; font: 700 18px/1.2 "Barlo
       { k: "dx2", t: "X-2", v: function (r) { return r.s[1] - r.s[2]; } },
       colPron,
       { k: "ris", t: "Risultato", v: function (r) { return r.gc != null ? r.gc + ":" + r.gf : r.e; },
-        f: function (r) { return r.gc != null ? r.gc + " – " + r.gf : r.e ? '<span title="Esito ricavato dalla classifica">' + esc(r.e) + "*</span>" : ""; } },
+        f: function (r) {
+          var t = r.gc != null ? r.gc + " – " + r.gf : r.e ? '<span title="Esito ricavato dalla classifica">' + esc(r.e) + "*</span>" : "";
+          return t + '<button class="ed' + (r.gc == null ? " add" : "") + '" data-ed="' + r._i + '" title="' + (r.gc == null ? "Inserisci il risultato" : "Correggi il risultato") + '">✎' +
+            (r.gc == null ? " Inserisci" : "") + "</button>" + (r.pend ? '<span class="pend">in arrivo sul sito…</span>' : "");
+        } },
       { k: "ok", t: "Esito", v: function (r) { return r.ok; }, f: function (r) { return r.ok === 1 ? '<span class="ok">✓</span>' : r.ok === 0 ? '<span class="ko">✗</span>' : ""; } },
       { k: "qdc", t: "Q DC", v: function (r) { return r.qdc; }, f: function (r) { return r.qdc == null ? "" : odd(r.qdc, "", r.ok === 1 ? "hl" : ""); } },
       { k: "v", t: "Vincita", v: vincita, f: function (r) { return eur(vincita(r)); } },
@@ -622,6 +649,105 @@ details summary { cursor: pointer; padding: 14px 16px; font: 700 18px/1.2 "Barlo
     h += '<div class="card"><h2>Partite (' + righe.length + ')</h2>' + tabella("arch", cols, righe, { sort: { k: "d", asc: false }, limit: 300 }) +
       '<div class="note">* esito ricavato dal confronto delle classifiche: il sito non ha pubblicato il punteggio.</div></div>';
     view.innerHTML = h;
+    view.querySelectorAll("button[data-ed]").forEach(function (b) {
+      b.addEventListener("click", function (ev) { ev.stopPropagation(); apriRisultato(D.archivio.filter(function (r) { return r._i === Number(b.getAttribute("data-ed")); })[0]); });
+    });
+  }
+
+  // ---------- inserimento del risultato dalla pagina (scrive data/risultati_manuali.csv su GitHub)
+  var REPO = (function () {
+    var m = location.hostname.match(/^([^.]+)\.github\.io$/), parti = location.pathname.split("/").filter(Boolean);
+    return m && parti.length ? m[1] + "/" + parti[0] : "stekal71-dev/dc-tecnica";
+  })();
+  var API = "https://api.github.com/repos/" + REPO;
+  var FILE_MAN = "data/risultati_manuali.csv";
+  D.archivio.forEach(function (r, i) { r._i = i; });
+  var dlg = document.getElementById("dlgRis");
+  function token() { return load("gh_token", ""); }
+  function b64enc(t) { return btoa(unescape(encodeURIComponent(t))); }
+  function b64dec(t) { return decodeURIComponent(escape(atob(t.replace(/\s/g, "")))); }
+  function gh(metodo, url, corpo) {
+    return fetch(url, { method: metodo, cache: "no-store", headers: { Authorization: "Bearer " + token(), Accept: "application/vnd.github+json",
+      "X-GitHub-Api-Version": "2022-11-28", "Content-Type": "application/json" }, body: corpo ? JSON.stringify(corpo) : undefined });
+  }
+  function erroreGh(r, dove) {
+    if (r.status === 401) return "Il token non è valido o è scaduto: inseriscine uno nuovo.";
+    if (r.status === 403 || r.status === 404) return "Il token non ha il permesso (" + dove + "): servono Contents e Actions in lettura e scrittura sul repository " + REPO + ".";
+    return "GitHub ha risposto " + r.status + " (" + dove + ").";
+  }
+  function pulito(t) { return String(t).replace(/[;\r\n]/g, " ").trim(); }
+  function scriviRiga(riga, descr) {
+    var tentativi = 0;
+    function prova() {
+      tentativi++;
+      return gh("GET", API + "/contents/" + FILE_MAN + "?ref=main").then(function (r) {
+        if (r.status === 404) return { testo: "# RISULTATI SCRITTI A MANO\n# data;casa;trasferta;gol casa;gol trasferta  oppure  data;casa;trasferta;rinviata\n", sha: null };
+        if (!r.ok) throw new Error(erroreGh(r, "lettura del file"));
+        return r.json().then(function (j) { return { testo: b64dec(j.content), sha: j.sha }; });
+      }).then(function (f) {
+        var testo = f.testo.replace(/\s*$/, "\n") + riga + "\n";
+        var corpo = { message: "Risultato a mano: " + descr, content: b64enc(testo), branch: "main" };
+        if (f.sha) corpo.sha = f.sha;
+        return gh("PUT", API + "/contents/" + FILE_MAN, corpo);
+      }).then(function (r) {
+        if ((r.status === 409 || r.status === 422) && tentativi < 3) return prova();
+        if (!r.ok) throw new Error(erroreGh(r, "salvataggio"));
+      });
+    }
+    return prova().then(function () {
+      return gh("POST", API + "/actions/workflows/aggiorna.yml/dispatches", { ref: "main" }).then(function (r) { return r.ok; });
+    });
+  }
+  function presa(r) {
+    if (r.p === "No Bet" || r.gc == null) return null;
+    return (r.p === "1X" && r.gc >= r.gf) || (r.p === "12" && r.gc !== r.gf) || (r.p === "X2" && r.gc <= r.gf) ? 1 : 0;
+  }
+  function apriRisultato(r) {
+    if (!r) return;
+    var p = r.d.split("-"), data = p[2] + "/" + p[1] + "/" + p[0];
+    dlg.innerHTML = "<h3>" + (r.gc == null ? "Inserisci il risultato" : "Correggi il risultato") + "</h3>" +
+      '<div class="corpo"><div class="info">' + data + " · " + esc(r.c) + " · pronostico " + esc(r.p) + "</div>" +
+      '<div class="squadre"><span>' + esc(r.h) + '</span><input type="number" min="0" max="30" inputmode="numeric" id="rGc" value="' + (r.gc == null ? "" : r.gc) + '">' +
+      "<span>" + esc(r.a) + '</span><input type="number" min="0" max="30" inputmode="numeric" id="rGf" value="' + (r.gf == null ? "" : r.gf) + '"></div>' +
+      (token() ? '<div class="info">Token salvato su questo dispositivo · <button class="lnk" id="rTokDel" type="button">dimentica</button></div>' :
+        '<div class="tok"><b>Token GitHub (una volta sola su questo dispositivo)</b><input type="password" id="rTok" autocomplete="off" placeholder="github_pat_…">' +
+        '<span class="info">Resta salvato solo in questo browser, non nel sito. Serve un token fine-grained con accesso solo a ' + esc(REPO) +
+        " e permessi Contents e Actions in lettura e scrittura.</span></div>") +
+      '<div class="msg" id="rMsg"></div></div>' +
+      '<div class="azioni"><button class="sec" id="rAnn" type="button">Annulla</button><button class="sec" id="rRinv" type="button">Rinviata</button>' +
+      '<button class="btn" id="rSalva" type="button">Salva risultato</button></div>';
+    var msg = dlg.querySelector("#rMsg");
+    function chiudi() { if (dlg.close) dlg.close(); else dlg.removeAttribute("open"); }
+    dlg.querySelector("#rAnn").addEventListener("click", chiudi);
+    var del = dlg.querySelector("#rTokDel");
+    if (del) del.addEventListener("click", function () { try { localStorage.removeItem("dc_gh_token"); } catch (e) {} apriRisultato(r); });
+    function invia(rinviata) {
+      var t = dlg.querySelector("#rTok");
+      if (t) { if (!t.value.trim()) { msg.className = "msg err"; msg.textContent = "Incolla prima il token GitHub."; return; } save("gh_token", t.value.trim()); }
+      var gc = dlg.querySelector("#rGc").value, gf = dlg.querySelector("#rGf").value;
+      if (!rinviata && (gc === "" || gf === "" || gc < 0 || gf < 0)) { msg.className = "msg err"; msg.textContent = "Scrivi i gol di tutte e due le squadre."; return; }
+      var riga = [data, pulito(r.h), pulito(r.a)].concat(rinviata ? ["rinviata"] : [Number(gc), Number(gf)]).join(";");
+      var descr = r.h + " - " + r.a + " " + (rinviata ? "rinviata" : gc + "-" + gf);
+      dlg.querySelectorAll("button").forEach(function (b) { b.disabled = true; });
+      msg.className = "msg"; msg.textContent = "Salvataggio su GitHub…";
+      scriviRiga(riga, descr).then(function (avviato) {
+        if (rinviata) { D.archivio = D.archivio.filter(function (x) { return x !== r; }); }
+        else { r.gc = Number(gc); r.gf = Number(gf); r.e = null; r.ok = presa(r); r.pend = true; }
+        msg.className = "msg ok";
+        msg.textContent = "Salvato. " + (avviato ? "Aggiornamento avviato: tra 5–10 minuti è sul sito (ricarica la pagina)." :
+          "Sarà sul sito al prossimo aggiornamento automatico.");
+        dlg.querySelector(".azioni").innerHTML = '<button class="btn" id="rOk" type="button">Chiudi</button>';
+        dlg.querySelector("#rOk").addEventListener("click", function () { chiudi(); draw(); });
+      }).catch(function (e) {
+        msg.className = "msg err"; msg.textContent = e.message || "Salvataggio non riuscito: controlla la connessione.";
+        if (/token/i.test(msg.textContent) && /valido|scaduto/.test(msg.textContent)) { try { localStorage.removeItem("dc_gh_token"); } catch (x) {} }
+        dlg.querySelectorAll("button").forEach(function (b) { b.disabled = false; });
+      });
+    }
+    dlg.querySelector("#rSalva").addEventListener("click", function () { invia(false); });
+    dlg.querySelector("#rRinv").addEventListener("click", function () { if (confirm("Segnare la partita come rinviata? Uscirà dall'archivio e dai conti.")) invia(true); });
+    if (dlg.showModal) dlg.showModal(); else dlg.setAttribute("open", "");
+    var primo = dlg.querySelector(r.gc == null ? "#rGc" : "#rSalva"); if (primo) primo.focus();
   }
 
   function vistaMetodi() {

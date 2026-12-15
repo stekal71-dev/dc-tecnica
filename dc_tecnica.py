@@ -170,6 +170,71 @@ def pronostico(s1, sx, s2):
     return "No Bet"
 
 
+# Squadre che soccer-rating tiene con due schede: una nel calendario, l'altra (con i numeri) in classifica.
+# Quelle con nomi simili si abbinano da sole; per le altre si aggiunge una riga in data/squadre_abbinate.csv.
+MODELLO_ABBINATE = """# SQUADRE CON DUE SCHEDE SU SOCCER-RATING
+# Una riga: codice lega;nome nel calendario;nome in classifica
+# (i nomi si leggono nel foglio "Senza classifica" dell'Excel del giorno e nel foglio "Classifiche")
+UA1;Epicentre Kamianets-Podilskyi;Epicenter Dunaivtsi
+"""
+_abbinate = {}
+
+
+def squadre_abbinate():
+    if "righe" not in _abbinate:
+        percorso = os.path.join(_abbinate.get("cartella") or os.path.dirname(os.path.abspath(__file__)),
+                                "squadre_abbinate.csv")
+        if not os.path.exists(percorso):
+            with open(percorso, "w", encoding="utf-8") as f:
+                f.write(MODELLO_ABBINATE)
+        righe = {}
+        with open(percorso, encoding="utf-8-sig") as f:
+            for riga in f:
+                pezzi = [x.strip() for x in re.split(r"[;\t]", riga.strip())]
+                if len(pezzi) >= 3 and not pezzi[0].startswith("#"):
+                    righe[(pezzi[0].upper(), pezzi[1].lower())] = pezzi[2].lower()
+        _abbinate["righe"] = righe
+    return _abbinate["righe"]
+
+
+def stessa_squadra(a, b):
+    """True se i due nomi indicano la stessa squadra: ogni parola significativa (4+ lettere, non numeri)
+    di ciascun nome ha una parola quasi uguale nell'altro, e nessuno dei due e' una squadra B/giovanile
+    se l'altro non lo e'."""
+    from difflib import SequenceMatcher
+    riserve = re.compile(r"\b(2|3|b|ii|iii)\s*$", re.I)  # "Kolos Kovalivka 2" e' la squadra riserve
+    for t in (GIOVANILI, riserve):
+        if bool(t.search(str(a))) != bool(t.search(str(b))):
+            return False
+    # sigle corte (PSV, AZ...) devono esserci in tutti e due; quelle di forma societaria si ignorano
+    sigle = lambda n: {w for w in parole(n) if len(w) <= 3 and w.isalpha()} - {"mks", "ssd", "oaf", "bgc", "asd", "fbc", "nk", "ks", "gks"}
+    if sigle(a) ^ sigle(b):
+        return False
+    pa = [w for w in parole(a) if len(w) >= 4 and not w.isdigit()]
+    pb = [w for w in parole(b) if len(w) >= 4 and not w.isdigit()]
+    if not pa or not pb:
+        return False
+    simile = lambda w, altre: max(SequenceMatcher(None, w, x).ratio() for x in altre) >= 0.85
+    return all(simile(w, pb) for w in pa) and all(simile(w, pa) for w in pb)
+
+
+def abbina_schede_doppie(codice, partite, classifica):
+    """Se una squadra del calendario non e' in classifica, cerca la sua seconda scheda in classifica."""
+    nel_calendario = {p["id_casa"] for p in partite} | {p["id_fuori"] for p in partite}
+    liberi = {i: c for i, c in classifica.items() if i not in nel_calendario}
+    manuali = squadre_abbinate()
+    for p in partite:
+        for lato in ("casa", "fuori"):
+            if p["id_" + lato] in classifica:
+                continue
+            nome = p[lato]
+            scelta = manuali.get((codice.upper(), str(nome).lower()))
+            trovati = [i for i, c in liberi.items()
+                       if (c["nome"].lower() == scelta if scelta else stessa_squadra(nome, c["nome"]))]
+            if len(trovati) == 1:
+                p["id_" + lato] = trovati[0]
+
+
 def raccogli():
     oggi = dt.date.today()
     h = scarica("/football-country-ranking/")
@@ -193,6 +258,7 @@ def raccogli():
                 t = re.search(r"<title>(.*?)</title>", hl, flags=re.S)
                 nome = testo(t.group(1)).replace(" Ratings", "") if t else codice
             DATA_CLASSIFICA[codice] = leggi_data_classifica(hl)
+            abbina_schede_doppie(codice, partite, classifica)
             for p in partite:
                 p["cl_del"] = DATA_CLASSIFICA[codice]
             if classifica or partite:
@@ -561,9 +627,13 @@ def crea_archivio(cartella, cartella_archivio=None):
     Se una partita compare in piu' file vale il pronostico piu' recente, cioe' con la classifica piu' aggiornata."""
     oggi = dt.date.today()
     partite = {}
+    rinviate = set()
     for f in file_settimanali(cartella):
         for p in leggi_file_settimanale(f):
             if p["data"] > oggi:
+                continue
+            if risultato_manuale(cartella, p["data"], p["casa"], p["fuori"]) == RINVIATA:
+                rinviate.add((p["data"], p["casa"], p["fuori"]))
                 continue
             chiave = (p["link_casa"], p["link_fuori"])
             vecchie = partite.setdefault(chiave, [])
@@ -578,6 +648,8 @@ def crea_archivio(cartella, cartella_archivio=None):
             else:
                 vecchie.append(p)
     righe = sorted((p for v in partite.values() for p in v), key=lambda p: (p["data"], p["codice"], p["casa"]))
+    if rinviate:
+        print(f"Partite rinviate tolte dall'archivio (risultati_manuali.csv): {len(rinviate)}")
     percorso = os.path.join(cartella_archivio or cartella, "DC_Tecnica_Archivio.xlsx")
     try:
         wb = xlsxwriter.Workbook(percorso)
@@ -732,6 +804,102 @@ def esporta_web(cartella, cartella_web, righe_archivio):
         shutil.copy2(modello, os.path.join(cartella_web, "index.html"))
     print(f"Pagina web aggiornata: {len(pronostici)} pronostici, {len(dati['archivio'])} partite in archivio ->",
           os.path.join(cartella_web, "index.html"))
+    try:
+        invia_messaggi(cartella, pronostici, adesso)
+    except Exception as e:  # il messaggio e' un di piu': non deve mai fermare l'aggiornamento
+        print("Messaggio: invio non riuscito:", e)
+
+
+# ---- Messaggio del mattino con le partite del giorno (Telegram e/o WhatsApp) ----
+# Si attiva mettendo nei secret di GitHub:
+#   Telegram:          TELEGRAM_TOKEN (dal BotFather) e TELEGRAM_CHAT_ID
+#   WhatsApp (CallMeBot): CALLMEBOT_PHONE e CALLMEBOT_APIKEY
+# Senza secret il messaggio semplicemente non parte.
+MSG_QUOTA_MIN, MSG_QUOTA_MAX = 1.50, 1.90   # fascia di quota DC
+MSG_MAX_PARTITE = 4                          # partite al massimo nel messaggio
+MSG_DALLE_ORE = 7                            # il messaggio parte al primo giro dopo quest'ora
+MSG_PAGINA = "https://stekal71-dev.github.io/dc-tecnica/"
+
+
+def scegli_partite_messaggio(pronostici, adesso):
+    """Partite di oggi non ancora iniziate con quota DC nella fascia; se sono troppe,
+    tiene quelle con la quota DC piu' bassa (le piu' probabili). Ordinate per orario."""
+    oggi, ora = adesso.date().isoformat(), adesso.strftime("%H:%M")
+    scelte = [r for r in pronostici if r["d"] == oggi and r["p"] != "No Bet" and r["qdc"]
+              and MSG_QUOTA_MIN - 1e-9 <= r["qdc"] <= MSG_QUOTA_MAX + 1e-9 and (r["o"] or "99") > ora]
+    scelte = sorted(scelte, key=lambda r: r["qdc"])[:MSG_MAX_PARTITE]
+    return sorted(scelte, key=lambda r: (r["o"] or "99", r["lg"], r["h"]))
+
+
+def testo_messaggio(scelte, adesso, grassetto=lambda t: f"*{t}*"):
+    virgola = lambda v: f"{v:.2f}".replace(".", ",")
+    righe = [grassetto(f"DC Tecnica - {adesso:%d/%m}"), f"Quota DC {virgola(MSG_QUOTA_MIN)}-{virgola(MSG_QUOTA_MAX)}", ""]
+    if not scelte:
+        righe += ["Oggi nessuna partita in questa fascia.", ""]
+    for r in scelte:
+        righe += [f"{r['o'] or 'ora ?'} - {r['c']}", f"{r['h']} - {r['a']}", f"{grassetto(r['p'])} a {virgola(r['qdc'])}", ""]
+    righe.append(MSG_PAGINA)
+    return "\n".join(righe)
+
+
+def manda_telegram(scelte, adesso):
+    token, chat = os.environ.get("TELEGRAM_TOKEN", "").strip(), os.environ.get("TELEGRAM_CHAT_ID", "").strip()
+    if not token or not chat:
+        return None
+    esc = lambda t: html.escape(str(t), quote=False)
+    testo = testo_messaggio([{k: esc(v) if isinstance(v, str) else v for k, v in r.items()} for r in scelte],
+                            adesso, grassetto=lambda t: f"<b>{t}</b>")
+    r = requests.post(f"https://api.telegram.org/bot{token}/sendMessage", timeout=60,
+                      data=dict(chat_id=chat, text=testo, parse_mode="HTML", disable_web_page_preview="true"))
+    if r.status_code == 200 and r.json().get("ok"):
+        return True, ""
+    try:
+        motivo = r.json().get("description", "")
+    except ValueError:
+        motivo = r.text[:200]
+    return False, f"{r.status_code} {motivo}"
+
+
+def manda_whatsapp(scelte, adesso):
+    telefono, chiave = os.environ.get("CALLMEBOT_PHONE", "").strip(), os.environ.get("CALLMEBOT_APIKEY", "").strip()
+    if not telefono or not chiave:
+        return None
+    r = requests.get("https://api.callmebot.com/whatsapp.php", timeout=60,
+                     params=dict(phone=telefono, text=testo_messaggio(scelte, adesso), apikey=chiave))
+    risposta = " ".join(re.sub(r"<[^>]+>", " ", r.text).split())
+    if r.status_code == 200 and re.search(r"queued|sent", risposta, re.I):
+        return True, ""
+    return False, f"{r.status_code} {risposta[:200]}"
+
+
+def invia_messaggi(cartella, pronostici, adesso):
+    import json
+    percorso = os.path.join(cartella, "messaggi_inviati.json")
+    try:
+        with open(percorso, encoding="utf-8") as f:
+            inviati = json.load(f)
+    except (OSError, ValueError):
+        inviati = {}
+    oggi = adesso.date().isoformat()
+    scelte = None
+    for nome, manda in (("Telegram", manda_telegram), ("WhatsApp", manda_whatsapp)):
+        if inviati.get(nome) == oggi:
+            print(f"{nome}: messaggio di oggi gia' inviato")
+            continue
+        if adesso.hour < MSG_DALLE_ORE:
+            continue
+        if scelte is None:
+            scelte = scegli_partite_messaggio(pronostici, adesso)
+        esito = manda(scelte, adesso)
+        if esito is None:
+            print(f"{nome}: non impostato (facoltativo)")
+        elif esito[0]:
+            inviati[nome] = oggi
+            print(f"{nome}: messaggio inviato con {len(scelte)} partite")
+        else:
+            print(f"{nome}: invio non riuscito, risposta:", esito[1])
+    with open(percorso, "w", encoding="utf-8") as f:
+        json.dump(inviati, f)
 
 
 _foto = {}  # data -> {link o (lega, nome): ((vc, nc, pc), (vf, nf, pf))}
@@ -845,7 +1013,7 @@ PAROLE_VUOTE = {"fc", "cf", "sc", "ac", "afc", "cd", "ud", "sd", "fk", "sk", "nk
                 "sporting", "real", "athletic", "atletico", "ksc", "kaa", "krc", "kv", "rsc", "osc", "ogc", "aj", "sa", "spa", "tc", "se", "rfc", "afc", "rkav", "vv", "hhc", "sfc"}
 SINONIMI = {"utd": "united", "man": "manchester", "wolves": "wolverhampton", "spurs": "tottenham", "nottm": "nottingham",
             "cp": "lisboa", "lisbon": "lisboa", "lissabon": "lisboa", "pafos": "paphos", "bucuresti": "bukarest",
-            "munich": "munchen", "milan": "mailand", "rom": "roma", "seresien": "seraing", "tirol": "wattens"}
+            "munich": "munchen", "milan": "mailand", "rom": "roma", "seresien": "seraing", "tirol": "wattens", "maiou": "may"}
 GIOVANILI = re.compile(r"\b(u\d\d|w|women|femenino|feminin|frauen|ii|iii|b|reserves?|youth|jong)\b", re.I)
 
 
@@ -926,6 +1094,11 @@ def partite_api(cartella, data):
         partite = []
         for x in j.get("response", []):
             stato = x["fixture"]["status"]["short"]
+            if stato in ("PST", "CANC"):  # rinviata o annullata
+                partite.append(dict(casa=x["teams"]["home"]["name"], fuori=x["teams"]["away"]["name"],
+                                    paese=x["league"].get("country"), lega=x["league"].get("name"),
+                                    gc=None, gf=None, htc=None, htf=None, stato=stato))
+                continue
             if stato not in ("FT", "AET", "PEN"):
                 continue
             ft, ht = x["score"].get("fulltime") or {}, x["score"].get("halftime") or {}
@@ -943,7 +1116,8 @@ def partite_api(cartella, data):
 
 
 def risultato_api(cartella, data, casa, fuori, campionato):
-    """(gc, gf, htc, htf) da API-Football, cercando la partita con i nomi piu' simili; None se incerto."""
+    """(gc, gf, htc, htf) da API-Football, cercando la partita con i nomi piu' simili; None se incerto;
+    RINVIATA se API-Football la da' rinviata o annullata in quella data."""
     paese = nazione(campionato).lower()
     migliore, secondo = None, 0.0
     for d in (data, data - dt.timedelta(days=1), data + dt.timedelta(days=1)):
@@ -967,7 +1141,70 @@ def risultato_api(cartella, data, casa, fuori, campionato):
     if not migliore or migliore[0] < 1.6 or migliore[0] - secondo < 0.2:
         return None
     x = migliore[1]
+    if x.get("stato") in ("PST", "CANC"):
+        return RINVIATA
     return x["gc"], x["gf"], x["htc"], x["htf"]
+
+
+_manuali = {}  # cartella -> lista dei risultati scritti a mano; "usati" -> quanti applicati
+
+MODELLO_MANUALI = """# RISULTATI SCRITTI A MANO
+# Una riga per partita: data;squadra di casa;squadra in trasferta;gol casa;gol trasferta
+# I nomi come compaiono sul sito DC Tecnica (basta che si somiglino). Esempio:
+# 14/12/2026;Obolon Kiev;Epicentre Kamianets-Podilskyi;3;1
+# Partita rinviata: al posto dei gol scrivere rinviata (esce dall'archivio e dai conti). Esempio:
+# 12/12/2026;Zamora CF;Barakaldo CF;rinviata
+# Le righe che iniziano con # non contano. Un risultato scritto qui ha la precedenza su quello del sito.
+"""
+
+
+def leggi_manuali(cartella):
+    if cartella in _manuali:
+        return _manuali[cartella]
+    percorso = os.path.join(cartella, "risultati_manuali.csv")
+    if not os.path.exists(percorso):
+        with open(percorso, "w", encoding="utf-8") as f:
+            f.write(MODELLO_MANUALI)
+    righe = []
+    with open(percorso, encoding="utf-8-sig") as f:
+        for n, riga in enumerate(f, 1):
+            riga = riga.strip()
+            if not riga or riga.startswith("#"):
+                continue
+            pezzi = [x.strip() for x in re.split(r"[;\t]", riga)]
+            try:
+                g, m, a = re.split(r"[/.-]", pezzi[0])
+                data = dt.date(int(a) + (2000 if int(a) < 100 else 0), int(m), int(g))
+                if pezzi[3].lower().startswith(("rinv", "postp")) or pezzi[3].upper() == "R":
+                    righe.append((data, pezzi[1], pezzi[2], RINVIATA, None))
+                else:
+                    righe.append((data, pezzi[1], pezzi[2], int(pezzi[3]), int(pezzi[4])))
+            except (ValueError, IndexError):
+                print(f"risultati_manuali.csv, riga {n} non valida (serve data;casa;fuori;gol;gol "
+                      f"oppure data;casa;fuori;rinviata): {riga}")
+    _manuali[cartella] = righe
+    return righe
+
+
+RINVIATA = "rinviata"
+
+
+def risultato_manuale(cartella, data, casa, fuori):
+    """(gol casa, gol fuori) scritti a mano, RINVIATA, oppure None."""
+    for d, c, f, gc, gf in leggi_manuali(cartella):
+        if d == data and somiglianza(str(casa), c) >= 0.8 and somiglianza(str(fuori), f) >= 0.8:
+            return RINVIATA if gc == RINVIATA else (gc, gf)
+    return None
+
+
+def segna_rinviata(cartella, data, casa, fuori):
+    """Aggiunge la partita a risultati_manuali.csv come rinviata (se la riga e' sbagliata basta cancellarla)."""
+    leggi_manuali(cartella)  # crea il file se manca
+    with open(os.path.join(cartella, "risultati_manuali.csv"), "a", encoding="utf-8") as f:
+        f.write(f"{data:%d/%m/%Y};{casa};{fuori};rinviata;(automatico: API-Football)\n")
+    _manuali.pop(cartella, None)
+    _manuali["rinviate"] = _manuali.get("rinviate", 0) + 1
+    print(f"  Rinviata secondo API-Football: {data:%d/%m/%Y} {casa} - {fuori}")
 
 
 def aggiorna_risultati(percorso):
@@ -992,6 +1229,14 @@ def aggiorna_risultati(percorso):
         data, lc, lf = ws.cell(r, 1).value, ws.cell(r, c_lc).value, ws.cell(r, c_lf).value
         if not isinstance(data, dt.datetime) or not lc or not lf:
             continue
+        man = risultato_manuale(cartella, data.date(), ws.cell(r, 3).value, ws.cell(r, 4).value)
+        if man == RINVIATA:
+            continue
+        if man and (ws.cell(r, 5).value, ws.cell(r, 6).value) != man:
+            ws.cell(r, 5).value, ws.cell(r, 6).value = man
+            trovati += 1
+            _manuali["usati"] = _manuali.get("usati", 0) + 1
+            continue
         if data.date() > oggi or ws.cell(r, 5).value is not None:
             continue
         ris = cerca_risultato(data.date(), lc, lf)
@@ -1006,6 +1251,9 @@ def aggiorna_risultati(percorso):
             except Exception as e:  # l'API e' un di piu': non deve mai fermare l'aggiornamento
                 print("  API-Football:", e)
                 ris = None
+            if ris == RINVIATA:
+                segna_rinviata(cartella, data.date(), ws.cell(r, 3).value, ws.cell(r, 4).value)
+                continue
             if ris:
                 ws.cell(r, 5).value, ws.cell(r, 6).value = ris[0], ris[1]
                 if ris[2] is not None:
@@ -1053,6 +1301,7 @@ if __name__ == "__main__":
     cartella = opzione("--dati") or os.path.dirname(os.path.abspath(__file__))
     cartella_web = opzione("--web")
     os.makedirs(cartella, exist_ok=True)
+    _abbinate["cartella"] = cartella
     if len(sys.argv) > 2 and sys.argv[1] == "risultati":
         for f in sys.argv[2:]:
             print(f, "-> risultati inseriti / non ancora disponibili:", aggiorna_risultati(f))
@@ -1080,6 +1329,10 @@ if __name__ == "__main__":
         t, c, m = aggiorna_risultati(f)
         print(f"  {os.path.basename(f)}: {t} punteggi inseriti, {c} esiti ricavati dalla classifica, "
               f"{m} non ancora disponibili")
+    if _manuali.get("rinviate"):
+        print(f"Partite rinviate trovate su API-Football: {_manuali['rinviate']} (scritte in risultati_manuali.csv)")
+    if _manuali.get("usati"):
+        print(f"Risultati scritti a mano: {_manuali['usati']} inseriti da risultati_manuali.csv")
     if chiave_api():
         print(f"API-Football: {_api['chiamate']} richieste, {_api.get('trovati', 0)} punteggi presi da li'")
     else:
