@@ -631,6 +631,8 @@ def aggiorna_segnali(st, hist, stake):
     for k, v in SEGNALI_INIZIALI.items():
         seg.setdefault(k, dict(v))
     for h in hist.values():
+        if h.get("rinviata"):
+            continue
         cells = to_row(h, stake)
         ok, _ = regola_x(cells)
         old = seg.get(h["hk"])
@@ -695,8 +697,11 @@ def riga_pagina(h, stake):
 def scrivi_pagina(cartella, st, stake, nomi=()):
     """Scrive la pagina web: index.html (dal modello sr_pagina.html) e dati.js."""
     today = iso_day(now())
-    righe = dict(st.get("archivio", {}))
+    righe = {k: r for k, r in st.get("archivio", {}).items() if not r.get("rinviata")}
     for k, h in st["hist"].items():
+        if h.get("rinviata"):
+            righe.pop(k, None)
+            continue
         righe[k] = riga_pagina(h, stake)
     partite = list(righe.values())
     partite.sort(key=lambda r: (r["d"], r["o"] or "99:99", r["h"].lower(), r["s"]))
@@ -777,18 +782,25 @@ def leggi_manuali(path):
 def applica_manuali(st, manuali, stake):
     """Applica i dati manuali alle partite in memoria e a quelle gia' in archivio."""
     n = tolte = 0
+    # "rinviata" e' solo un segno: se la riga viene cancellata da manuali.txt, la partita torna
+    for h in st["hist"].values():
+        h.pop("rinviata", None)
+    for r in st.get("archivio", {}).values():
+        r.pop("rinviata", None)
     for mm in manuali:
         def stessa(day, h, a):
             return day == mm["day"] and team_score(h, mm["home"]) >= 0.55 and team_score(a, mm["away"]) >= 0.55
         if mm.get("rinviata"):
-            # partita rinviata: esce dalla memoria, dall'archivio e dai segnali (il recupero avra' un'altra data)
-            for k in [k for k, h in st["hist"].items() if stessa(h["day"], h["home"], h["away"])]:
-                st["hist"].pop(k)
-                tolte += 1
-            arch = st.get("archivio", {})
-            for k in [k for k, r in arch.items() if stessa(r["d"], r["h"], r["a"])]:
-                arch.pop(k)
-                tolte += 1
+            # partita rinviata: resta in memoria ma esce da pagina, archivio, Google Sheet e segnali
+            # (il recupero avra' un'altra data e entrera' come partita nuova)
+            for h in st["hist"].values():
+                if stessa(h["day"], h["home"], h["away"]):
+                    h["rinviata"] = True
+                    tolte += 1
+            for r in st.get("archivio", {}).values():
+                if stessa(r["d"], r["h"], r["a"]):
+                    r["rinviata"] = True
+                    tolte += 1
             seg = st.get("segnali", {})
             for k in [k for k, s in seg.items() if stessa(s["day"], s["home"], s["away"])]:
                 seg.pop(k)
@@ -1008,6 +1020,8 @@ def run(args):
     applica_manuali(st, leggi_manuali(os.path.join(os.path.dirname(args.strategie) or ".", "manuali.txt")), stake)
     out, sigs = [], {}
     for h in hist.values():
+        if h.get("rinviata"):
+            continue
         cells = to_row(h, stake)
         sig = json.dumps(cells, ensure_ascii=False)
         sigs[h["hk"]] = sig
