@@ -1,5 +1,5 @@
 {
-"scaricato": "2026-12-15T21:04:51",
+"scaricato": "2026-12-16T02:34:26",
 "partite": [
 {
 "casa": "Hoppers",
@@ -601,8 +601,8 @@
 "lega": "Sudani Premier League",
 "gc": 2,
 "gf": 2,
-"htc": null,
-"htf": null
+"htc": 2,
+"htf": 1
 },
 {
 "casa": "Gomora United FC",
@@ -1097,6 +1097,146 @@
 "htf": 1
 },
 {
+"casa": "Fram Reykjavik",
+"fuori": "Fjolnir",
+"paese": "Iceland",
+"lega": "Reykjavik Cup",
+"gc": 9,
+"gf": 2,
+"htc": 6,
+"htf": 0
+},
+{
+"casa": "Maccabi Ashdod",
+"fuori": "Hapoel Mahane Yehuda",
+"paese": "Israel",
+"lega": "Liga Alef",
+"gc": 0,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Anderlecht W",
+"fuori": "Club Brugge W",
+"paese": "Belgium",
+"lega": "Super League Women",
+"gc": 2,
+"gf": 1,
+"htc": 2,
+"htf": 1
+},
+{
+"casa": "USM Alger",
+"fuori": "ASO Chlef",
+"paese": "Algeria",
+"lega": "Ligue 1",
+"gc": 2,
+"gf": 2,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Staphorst",
+"fuori": "VV Scherpenzeel",
+"paese": "Netherlands",
+"lega": "Derde Divisie",
+"gc": 1,
+"gf": 0,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Aston Villa U21",
+"fuori": "Borussia Dortmund II",
+"paese": "World",
+"lega": "Premier League International Cup",
+"gc": 1,
+"gf": 1,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Exeter U21",
+"fuori": "Bristol City U21",
+"paese": "England",
+"lega": "Premier League Cup",
+"gc": 1,
+"gf": 1,
+"htc": 1,
+"htf": 1
+},
+{
+"casa": "Dunfermline",
+"fuori": "Morton",
+"paese": "Scotland",
+"lega": "Championship",
+"gc": 1,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Cove Rangers",
+"fuori": "East Kilbride",
+"paese": "Scotland",
+"lega": "League One",
+"gc": 1,
+"gf": 2,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Spartans",
+"fuori": "Dumbarton",
+"paese": "Scotland",
+"lega": "League Two",
+"gc": 3,
+"gf": 2,
+"htc": 0,
+"htf": 2
+},
+{
+"casa": "Colchester",
+"fuori": "Port Vale",
+"paese": "England",
+"lega": "League Two",
+"gc": 2,
+"gf": 1,
+"htc": 2,
+"htf": 0
+},
+{
+"casa": "Doncaster",
+"fuori": "Oxford United",
+"paese": "England",
+"lega": "League One",
+"gc": 1,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Barnsley",
+"fuori": "Milton Keynes Dons",
+"paese": "England",
+"lega": "League One",
+"gc": 1,
+"gf": 1,
+"htc": 1,
+"htf": 1
+},
+{
+"casa": "Peterborough",
+"fuori": "Notts County",
+"paese": "England",
+"lega": "League One",
+"gc": 1,
+"gf": 4,
+"htc": 0,
+"htf": 2
+},
+{
 "casa": "Barrow",
 "fuori": "Forest Green",
 "paese": "England",
@@ -1108,6 +1248,16 @@
 "stato": "PST"
 },
 {
+"casa": "Weston-super-Mare",
+"fuori": "Billericay Town",
+"paese": "England",
+"lega": "National League - South",
+"gc": 0,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
 "casa": "Salisbury",
 "fuori": "Dorking Wanderers",
 "paese": "England",
@@ -1117,6 +1267,226 @@
 "htc": null,
 "htf": null,
 "stato": "PST"
+},
+{
+"casa": "Torquay",
+"fuori": "Dover",
+"paese": "England",
+"lega": "National League - South",
+"gc": 2,
+"gf": 3,
+"htc": 1,
+"htf": 3
+},
+{
+"casa": "St Albans City",
+"fuori": "Brentwood Town",
+"paese": "England",
+"lega": "Non League Premier - Isthmian",
+"gc": 5,
+"gf": 1,
+"htc": 4,
+"htf": 0
+},
+{
+"casa": "Cray Wanderers",
+"fuori": "Leatherhead",
+"paese": "England",
+"lega": "Non League Premier - Isthmian",
+"gc": 1,
+"gf": 2,
+"htc": 0,
+"htf": 1
+},
+{
+"casa": "Ashton United",
+"fuori": "Bury",
+"paese": "England",
+"lega": "Non League Premier - Northern",
+"gc": 0,
+"gf": 2,
+"htc": 0,
+"htf": 1
+},
+{
+"casa": "Guiseley AFC",
+"fuori": "Bamber Bridge",
+"paese": "England",
+"lega": "Non League Premier - Northern",
+"gc": 3,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Gainsborough Trinity",
+"fuori": "Alfreton Town",
+"paese": "England",
+"lega": "Non League Premier - Northern",
+"gc": 2,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Stourbridge",
+"fuori": "Anstey Nomads",
+"paese": "England",
+"lega": "Non League Premier - Southern Central",
+"gc": 3,
+"gf": 1,
+"htc": 1,
+"htf": 1
+},
+{
+"casa": "Alvechurch",
+"fuori": "Leighton Town",
+"paese": "England",
+"lega": "Non League Premier - Southern Central",
+"gc": 2,
+"gf": 3,
+"htc": 2,
+"htf": 1
+},
+{
+"casa": "Halesowen Town",
+"fuori": "Peterborough Sports",
+"paese": "England",
+"lega": "Non League Premier - Southern Central",
+"gc": 1,
+"gf": 2,
+"htc": 1,
+"htf": 1
+},
+{
+"casa": "Real Bedford",
+"fuori": "Kettering Town",
+"paese": "England",
+"lega": "Non League Premier - Southern Central",
+"gc": 3,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Hanwell Town",
+"fuori": "Uxbridge",
+"paese": "England",
+"lega": "Non League Premier - Southern South",
+"gc": 1,
+"gf": 2,
+"htc": 0,
+"htf": 1
+},
+{
+"casa": "Chichester City",
+"fuori": "Gloucester City",
+"paese": "England",
+"lega": "Non League Premier - Southern South",
+"gc": 3,
+"gf": 3,
+"htc": 2,
+"htf": 2
+},
+{
+"casa": "Tre Fiori",
+"fuori": "Domagnano",
+"paese": "San-Marino",
+"lega": "Coppa Titano",
+"gc": 4,
+"gf": 0,
+"htc": 4,
+"htf": 0
+},
+{
+"casa": "Ballymena United",
+"fuori": "Linfield",
+"paese": "Northern-Ireland",
+"lega": "League Cup",
+"gc": 0,
+"gf": 1,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Queen's University",
+"fuori": "Cliftonville FC",
+"paese": "Northern-Ireland",
+"lega": "League Cup",
+"gc": 1,
+"gf": 3,
+"htc": 0,
+"htf": 1
+},
+{
+"casa": "Bologna",
+"fuori": "Palermo",
+"paese": "Italy",
+"lega": "Coppa Italia",
+"gc": 1,
+"gf": 1,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Manchester City",
+"fuori": "Bradford",
+"paese": "England",
+"lega": "League Cup",
+"gc": 5,
+"gf": 0,
+"htc": 2,
+"htf": 0
+},
+{
+"casa": "Antequera",
+"fuori": "Villarreal",
+"paese": "Spain",
+"lega": "Copa del Rey",
+"gc": 1,
+"gf": 1,
+"htc": 0,
+"htf": 1
+},
+{
+"casa": "FC Cartagena",
+"fuori": "Sevilla",
+"paese": "Spain",
+"lega": "Copa del Rey",
+"gc": 1,
+"gf": 1,
+"htc": 0,
+"htf": 1
+},
+{
+"casa": "Zaragoza",
+"fuori": "Barcelona",
+"paese": "Spain",
+"lega": "Copa del Rey",
+"gc": 0,
+"gf": 3,
+"htc": 0,
+"htf": 3
+},
+{
+"casa": "Sporting CP U23",
+"fuori": "Famalicão U23",
+"paese": "Portugal",
+"lega": "Liga Revelação U23",
+"gc": 1,
+"gf": 1,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Talleres Córdoba Res.",
+"fuori": "Racing Club Res.",
+"paese": "Argentina",
+"lega": "Reserve League",
+"gc": 0,
+"gf": 0,
+"htc": 0,
+"htf": 0
 }
 ]
 }
