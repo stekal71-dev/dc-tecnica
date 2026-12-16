@@ -1,5 +1,5 @@
 {
-"scaricato": "2026-12-16T07:39:34",
+"scaricato": "2026-12-16T11:39:47",
 "partite": [
 {
 "casa": "Hoppers",
@@ -583,6 +583,26 @@
 "gf": 1,
 "htc": 0,
 "htf": 1
+},
+{
+"casa": "Kober",
+"fuori": "Al Fajr",
+"paese": "Sudan",
+"lega": "Sudani Premier League",
+"gc": 3,
+"gf": 0,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Al Ahli Khartoum",
+"fuori": "Hilal El-Fasher",
+"paese": "Sudan",
+"lega": "Sudani Premier League",
+"gc": 0,
+"gf": 0,
+"htc": 0,
+"htf": 0
 },
 {
 "casa": "Queens Park Rangers U21",
