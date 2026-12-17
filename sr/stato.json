@@ -986,6 +986,37 @@ null
 ],
 "strategy": "Koala4Hrs"
 },
+"Koala4Hrs|2026-12-19|ce sabadell|las palmas": {
+"away": "UD Las Palmas",
+"br": {
+"at": 1797521855280,
+"book": "Betrebels",
+"eventId": 17666621,
+"name": "Sabadell vs. Las Palmas",
+"odds": [
+1.85,
+3.3334,
+4.2
+],
+"start": "2026-12-19T13:00:00Z"
+},
+"day": "2026-12-19",
+"firstSeen": 1797521854795,
+"hk": "Koala4Hrs|2026-12-19|ce sabadell|las palmas",
+"home": "CE Sabadell",
+"league": "ES2",
+"links": [
+"/CE-Sabadell/2332/",
+"/UD-Las-Palmas/1046/"
+],
+"pick": "2",
+"sr": [
+1.86,
+3.3,
+4.2
+],
+"strategy": "Koala4Hrs"
+},
 "Koala|2026-12-12|csc selimbar|acs bacau": {
 "away": "ACS FC Bacau",
 "br": {
@@ -2759,6 +2790,7 @@ null
 "Koala4Hrs|2026-12-16|al shabab riyadh|neom": "[\"16/12/2026\", \"SA1\", \"Al Shabab Riyadh\", \"NEOM SC\", 2.0, 3.5, 3.25, \"2\", \"Koala4Hrs\", \"15:45\", 3.4, 4, 2, 250.0, \"Betrebels\", -250.0, 3.5, -250.0]",
 "Koala4Hrs|2026-12-17|mumbai city|atk mohun bagan": "[\"17/12/2026\", \"IN1\", \"Mumbai City\", \"ATK Mohun Bagan\", 4.75, 3.7, 1.57, \"1\", \"Koala4Hrs\", \"12:30\", 4.75, null, null, 250.0, \"Betrebels\", null, 3.8, null]",
 "Koala4Hrs|2026-12-18|psv eindhoven|eindhoven": "[\"18/12/2026\", \"NL2\", \"PSV Eindhoven II\", \"FC Eindhoven\", 1.9, 4.1, 3.3, \"2\", \"Koala4Hrs\", \"20:00\", 3.2, null, null, 250.0, \"Betrebels\", null, 4.0, null]",
+"Koala4Hrs|2026-12-19|ce sabadell|las palmas": "[\"19/12/2026\", \"ES2\", \"CE Sabadell\", \"UD Las Palmas\", 1.86, 3.3, 4.2, \"2\", \"Koala4Hrs\", \"14:00\", 4.2, null, null, 250.0, \"Betrebels\", null, 3.33, null]",
 "Koala|2026-12-12|csc selimbar|acs bacau": "[\"12/12/2026\", \"RO2\", \"CSC 1599 Selimbar\", \"ACS FC Bacau\", 4.1, 3.6, 1.66, \"1\", \"Koala\", \"10:00\", 4.5, 0, 1, 250.0, \"Betrebels\", -250.0, 3.4, -250.0]",
 "Koala|2026-12-12|neom|al taawon": "[\"12/12/2026\", \"SA1\", \"NEOM SC\", \"Al Taawon\", 1.8, 3.5, 3.9, \"2\", \"Koala\", \"13:40\", 4.0, 0, 0, 250.0, \"Betrebels\", -250.0, 3.4, 600.0]",
 "Koala|2026-12-13|brann bergen|aalesunds": "[\"13/12/2026\", \"NO1\", \"SK Brann Bergen\", \"Aalesunds FK\", 1.55, 4.5, 5.0, \"2\", \"Koala\", \"17:00\", 4.75, 0, 2, 250.0, \"Betrebels\", 937.5, 5.0, -250.0]",
