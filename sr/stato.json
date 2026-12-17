@@ -2191,6 +2191,37 @@ null
 ],
 "strategy": "VIPTurkey"
 },
+"VIPTurkey|2026-12-18|cardiff metropolitan|connahs quay": {
+"away": "Connahs Quay",
+"br": {
+"at": 1797496691871,
+"book": "Betrebels",
+"eventId": 18699033,
+"name": "Cardiff Metropolitan University FC vs. Connah´s Quay Nomads FC",
+"odds": [
+3.25,
+3.4,
+2.05
+],
+"start": "2026-12-18T19:45:00Z"
+},
+"day": "2026-12-18",
+"firstSeen": 1797496691626,
+"hk": "VIPTurkey|2026-12-18|cardiff metropolitan|connahs quay",
+"home": "Cardiff Metropolitan",
+"league": "WL1",
+"links": [
+"/Cardiff-Metropolitan/9104/",
+"/Connahs-Quay/2282/"
+],
+"pick": "1",
+"sr": [
+3.25,
+3.25,
+1.95
+],
+"strategy": "VIPTurkey"
+},
 "VIPTurkey|2026-12-18|psv eindhoven|eindhoven": {
 "away": "FC Eindhoven",
 "br": {
@@ -2764,6 +2795,7 @@ null
 "VIPTurkey|2026-12-13|sariyer gk|bursaspor": "[\"13/12/2026\", \"TU2\", \"Sariyer GK\", \"Bursaspor\", 5.75, 4.4, 1.46, \"1\", \"VIPTurkey\", \"17:00\", 5.75, 1, 0, 250.0, \"Betrebels\", 1187.5, 4.2, -250.0]",
 "VIPTurkey|2026-12-14|obolon kiev|epicentre kamianets podilskyi": "[\"14/12/2026\", \"UA1\", \"Obolon Kiev\", \"Epicentre Kamianets-Podilskyi\", 3.6, 3.25, 2.05, \"1\", \"VIPTurkey\", \"12:00\", 3.2, 3, 1, 250.0, \"Betrebels\", 550.0, 3.0, -250.0]",
 "VIPTurkey|2026-12-14|vanspor|erokspor": "[\"14/12/2026\", \"TU2\", \"FK Vanspor\", \"Erokspor AS\", 3.1, 3.4, 2.1, \"2\", \"VIPTurkey\", \"18:00\", 2.08, 0, 2, 250.0, \"Betrebels\", 270.0, 3.2, -250.0]",
+"VIPTurkey|2026-12-18|cardiff metropolitan|connahs quay": "[\"18/12/2026\", \"WL1\", \"Cardiff Metropolitan\", \"Connahs Quay\", 3.25, 3.25, 1.95, \"1\", \"VIPTurkey\", \"20:45\", 3.25, null, null, 250.0, \"Betrebels\", null, 3.4, null]",
 "VIPTurkey|2026-12-18|psv eindhoven|eindhoven": "[\"18/12/2026\", \"NL2\", \"PSV Eindhoven II\", \"FC Eindhoven\", 1.95, 3.7, 3.2, \"2\", \"VIPTurkey\", \"20:00\", 3.2, null, null, 250.0, \"Betrebels\", null, 4.0, null]",
 "Vincente4Hrs|2026-12-16|al shabab riyadh|neom": "[\"16/12/2026\", \"SA1\", \"Al Shabab Riyadh\", \"NEOM SC\", 2.0, 3.5, 3.25, \"2\", \"Vincente4Hrs\", \"15:45\", 3.4, 4, 2, 250.0, \"Betrebels\", -250.0, 3.5, -250.0]",
 "Vincente4Hrs|2026-12-17|kongsvinger|ham kam": "[\"17/12/2026\", \"NO1\", \"Kongsvinger IL\", \"Ham-Kam\", 3.0, 3.6, 2.15, \"1\", \"Vincente4Hrs\", \"18:00\", 2.9, null, null, 250.0, \"Betrebels\", null, 3.66, null]",
