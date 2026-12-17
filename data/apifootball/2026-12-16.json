@@ -1,5 +1,5 @@
 {
-"scaricato": "2026-12-17T01:49:40",
+"scaricato": "2026-12-17T21:04:56",
 "partite": [
 {
 "casa": "America de Cali",
@@ -262,6 +262,16 @@
 "htf": 0
 },
 {
+"casa": "Ubombo Sugar",
+"fuori": "Ezulwini United",
+"paese": "Eswatini",
+"lega": "Premier League",
+"gc": 1,
+"gf": 1,
+"htc": 0,
+"htf": 0
+},
+{
 "casa": "Pusamania Borneo",
 "fuori": "Ratchaburi",
 "paese": "World",
@@ -388,6 +398,16 @@
 "gf": 0,
 "htc": 0,
 "htf": 0
+},
+{
+"casa": "Team",
+"fuori": "Haras El Hodood",
+"paese": "Egypt",
+"lega": "Second League",
+"gc": 0,
+"gf": 1,
+"htc": 0,
+"htf": 1
 },
 {
 "casa": "Tai Po U22",
@@ -521,6 +541,26 @@
 "htf": 0
 },
 {
+"casa": "Rangers FC",
+"fuori": "Green Mamba",
+"paese": "Eswatini",
+"lega": "Premier League",
+"gc": 1,
+"gf": 1,
+"htc": 1,
+"htf": 1
+},
+{
+"casa": "Red Rhinos",
+"fuori": "Manzini Sea Birds",
+"paese": "Eswatini",
+"lega": "Premier League",
+"gc": 3,
+"gf": 4,
+"htc": null,
+"htf": null
+},
+{
 "casa": "Richards Bay",
 "fuori": "Orlando Pirates",
 "paese": "South-Africa",
@@ -569,6 +609,16 @@
 "gf": 0,
 "htc": 0,
 "htf": 0
+},
+{
+"casa": "Mbabane Swallows",
+"fuori": "Amawele",
+"paese": "Eswatini",
+"lega": "Premier League",
+"gc": 2,
+"gf": 1,
+"htc": null,
+"htf": null
 },
 {
 "casa": "Odisha",
@@ -831,6 +881,16 @@
 "htf": 0
 },
 {
+"casa": "Moneni Pirates",
+"fuori": "Madlenya",
+"paese": "Eswatini",
+"lega": "Premier League",
+"gc": 2,
+"gf": 0,
+"htc": null,
+"htf": null
+},
+{
 "casa": "Milan U20",
 "fuori": "Parma U20",
 "paese": "Italy",
@@ -969,6 +1029,16 @@
 "gf": 2,
 "htc": 1,
 "htf": 0
+},
+{
+"casa": "Highlanders",
+"fuori": "Young Buffaloes",
+"paese": "Eswatini",
+"lega": "Premier League",
+"gc": 0,
+"gf": 2,
+"htc": 0,
+"htf": 2
 },
 {
 "casa": "Fortuna Düsseldorf II",
@@ -1432,6 +1502,16 @@
 "gf": 1,
 "htc": 2,
 "htf": 1
+},
+{
+"casa": "Coruripe",
+"fuori": "Sergipe",
+"paese": "World",
+"lega": "Friendlies Clubs",
+"gc": 0,
+"gf": 0,
+"htc": 0,
+"htf": 0
 }
 ]
 }
