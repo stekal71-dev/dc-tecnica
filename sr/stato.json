@@ -999,6 +999,11 @@ null
 "/FC-Eindhoven/930/"
 ],
 "pick": "2",
+"res": {
+"a": 2,
+"h": 1,
+"src": "API-Football"
+},
 "sr": [
 1.9,
 4.1,
@@ -1030,6 +1035,11 @@ null
 "/PSGC-Ciamis/w9147/"
 ],
 "pick": "2",
+"res": {
+"a": 1,
+"h": 2,
+"src": "soccer-rating"
+},
 "sr": [
 1.39,
 4.33,
@@ -1323,6 +1333,11 @@ null
 "/PSGC-Ciamis/w9147/"
 ],
 "pick": "2",
+"res": {
+"a": 1,
+"h": 2,
+"src": "soccer-rating"
+},
 "sr": [
 1.39,
 4.33,
@@ -2483,6 +2498,11 @@ null
 "/Connahs-Quay/2282/"
 ],
 "pick": "1",
+"res": {
+"a": 3,
+"h": 2,
+"src": "API-Football"
+},
 "sr": [
 3.25,
 3.25,
@@ -2514,6 +2534,11 @@ null
 "/FC-Eindhoven/930/"
 ],
 "pick": "2",
+"res": {
+"a": 2,
+"h": 1,
+"src": "API-Football"
+},
 "sr": [
 1.95,
 3.7,
@@ -3184,8 +3209,8 @@ null
 "Koala4Hrs|2026-12-14|antigua gfc|xelaju mc": "[\"14/12/2026\", \"GT1\", \"Antigua GFC\", \"Xelaju MC\", 1.44, 4.1, 5.5, \"2\", \"Koala4Hrs\", \"01:00\", 5.33, 2, 1, 250.0, \"Betrebels\", -250.0, 3.8, -250.0]",
 "Koala4Hrs|2026-12-16|al shabab riyadh|neom": "[\"16/12/2026\", \"SA1\", \"Al Shabab Riyadh\", \"NEOM SC\", 2.0, 3.5, 3.25, \"2\", \"Koala4Hrs\", \"15:45\", 3.4, 4, 2, 250.0, \"Betrebels\", -250.0, 3.5, -250.0]",
 "Koala4Hrs|2026-12-17|mumbai city|atk mohun bagan": "[\"17/12/2026\", \"IN1\", \"Mumbai City\", \"ATK Mohun Bagan\", 4.75, 3.7, 1.57, \"1\", \"Koala4Hrs\", \"12:30\", 4.75, 2, 2, 250.0, \"Betrebels\", -250.0, 3.8, 700.0]",
-"Koala4Hrs|2026-12-18|psv eindhoven|eindhoven": "[\"18/12/2026\", \"NL2\", \"PSV Eindhoven II\", \"FC Eindhoven\", 1.9, 4.1, 3.3, \"2\", \"Koala4Hrs\", \"20:00\", 3.2, null, null, 250.0, \"Betrebels\", null, 4.0, null]",
-"Koala4Hrs|2026-12-18|semen padang|psgc ciamis": "[\"18/12/2026\", \"ID2\", \"Semen Padang\", \"PSGC Ciamis\", 1.39, 4.33, 6.0, \"2\", \"Koala4Hrs\", \"13:00\", 6.0, null, null, 250.0, \"Betrebels\", null, 4.2, null]",
+"Koala4Hrs|2026-12-18|psv eindhoven|eindhoven": "[\"18/12/2026\", \"NL2\", \"PSV Eindhoven II\", \"FC Eindhoven\", 1.9, 4.1, 3.3, \"2\", \"Koala4Hrs\", \"20:00\", 3.2, 1, 2, 250.0, \"Betrebels\", 550.0, 4.0, -250.0]",
+"Koala4Hrs|2026-12-18|semen padang|psgc ciamis": "[\"18/12/2026\", \"ID2\", \"Semen Padang\", \"PSGC Ciamis\", 1.39, 4.33, 6.0, \"2\", \"Koala4Hrs\", \"13:00\", 6.0, 2, 1, 250.0, \"Betrebels\", -250.0, 4.2, -250.0]",
 "Koala4Hrs|2026-12-19|ce sabadell|las palmas": "[\"19/12/2026\", \"ES2\", \"CE Sabadell\", \"UD Las Palmas\", 1.86, 3.3, 4.2, \"2\", \"Koala4Hrs\", \"14:00\", 4.2, null, null, 250.0, \"Betrebels\", null, 3.33, null]",
 "Koala4Hrs|2026-12-20|giana erminio|arzignano valchiampo": "[\"20/12/2026\", \"\", \"GIANA Erminio\", \"FC Arzignano Valchiampo\", 3.5, 3.1, 1.93, \"1\", \"Koala4Hrs\", \"14:30\", 3.4, null, null, 250.0, \"Betrebels\", null, 3.25, null]",
 "Koala|2026-12-12|csc selimbar|acs bacau": "[\"12/12/2026\", \"RO2\", \"CSC 1599 Selimbar\", \"ACS FC Bacau\", 4.1, 3.6, 1.66, \"1\", \"Koala\", \"10:00\", 4.5, 0, 1, 250.0, \"Betrebels\", -250.0, 3.4, -250.0]",
@@ -3194,7 +3219,7 @@ null
 "Koala|2026-12-13|sandefjord fotball|valerenga oslo": "[\"13/12/2026\", \"NO1\", \"Sandefjord Fotball\", \"Valerenga Oslo\", 1.65, 4.33, 4.5, \"2\", \"Koala\", \"17:00\", 4.2, 3, 0, 250.0, \"Betrebels\", -250.0, 4.75, -250.0]",
 "Koala|2026-12-14|antigua gfc|xelaju mc": "[\"14/12/2026\", \"GT1\", \"Antigua GFC\", \"Xelaju MC\", 1.44, 4.1, 5.5, \"2\", \"Koala\", \"01:00\", 5.33, 2, 1, 250.0, \"Betrebels\", -250.0, 3.8, -250.0]",
 "Koala|2026-12-16|atromitos athinon|aek athens": "[\"16/12/2026\", \"GR1\", \"Atromitos Athinon\", \"AEK Athens\", 6.0, 4.2, 1.49, \"1\", \"Koala\", \"18:00\", 6.33, 0, 3, 250.0, \"Betrebels\", -250.0, 4.33, -250.0]",
-"Koala|2026-12-18|semen padang|psgc ciamis": "[\"18/12/2026\", \"ID2\", \"Semen Padang\", \"PSGC Ciamis\", 1.39, 4.33, 6.0, \"2\", \"Koala\", \"13:00\", 6.0, null, null, 250.0, \"Betrebels\", null, 4.2, null]",
+"Koala|2026-12-18|semen padang|psgc ciamis": "[\"18/12/2026\", \"ID2\", \"Semen Padang\", \"PSGC Ciamis\", 1.39, 4.33, 6.0, \"2\", \"Koala\", \"13:00\", 6.0, 2, 1, 250.0, \"Betrebels\", -250.0, 4.2, -250.0]",
 "Koala|2026-12-19|debrecen vsc|paks se": "[\"19/12/2026\", \"HU1\", \"Debrecen VSC\", \"Paks SE\", 1.62, 3.9, 4.0, \"2\", \"Koala\", \"16:00\", 4.0, null, null, 250.0, \"Betrebels\", null, 4.0, null]",
 "Koala|2026-12-20|aris saloniki|aek athens": "[\"20/12/2026\", \"GR1\", \"Aris Saloniki\", \"AEK Athens\", 4.2, 3.5, 1.79, \"1\", \"Koala\", \"18:30\", 4.0, null, null, 250.0, \"Betrebels\", null, 3.66, null]",
 "Mat|2026-12-12|neom|al taawon": "[\"12/12/2026\", \"SA1\", \"NEOM SC\", \"Al Taawon\", 1.82, 3.5, 4.0, \"2\", \"Mat\", \"13:40\", 4.0, 0, 0, 250.0, \"Betrebels\", -250.0, 3.4, 600.0]",
@@ -3229,8 +3254,8 @@ null
 "VIPTurkey|2026-12-13|sariyer gk|bursaspor": "[\"13/12/2026\", \"TU2\", \"Sariyer GK\", \"Bursaspor\", 5.75, 4.4, 1.46, \"1\", \"VIPTurkey\", \"17:00\", 5.75, 1, 0, 250.0, \"Betrebels\", 1187.5, 4.2, -250.0]",
 "VIPTurkey|2026-12-14|obolon kiev|epicentre kamianets podilskyi": "[\"14/12/2026\", \"UA1\", \"Obolon Kiev\", \"Epicentre Kamianets-Podilskyi\", 3.6, 3.25, 2.05, \"1\", \"VIPTurkey\", \"12:00\", 3.2, 3, 1, 250.0, \"Betrebels\", 550.0, 3.0, -250.0]",
 "VIPTurkey|2026-12-14|vanspor|erokspor": "[\"14/12/2026\", \"TU2\", \"FK Vanspor\", \"Erokspor AS\", 3.1, 3.4, 2.1, \"2\", \"VIPTurkey\", \"18:00\", 2.08, 0, 2, 250.0, \"Betrebels\", 270.0, 3.2, -250.0]",
-"VIPTurkey|2026-12-18|cardiff metropolitan|connahs quay": "[\"18/12/2026\", \"WL1\", \"Cardiff Metropolitan\", \"Connahs Quay\", 3.25, 3.25, 1.95, \"1\", \"VIPTurkey\", \"20:45\", 3.25, null, null, 250.0, \"Betrebels\", null, 3.4, null]",
-"VIPTurkey|2026-12-18|psv eindhoven|eindhoven": "[\"18/12/2026\", \"NL2\", \"PSV Eindhoven II\", \"FC Eindhoven\", 1.95, 3.7, 3.2, \"2\", \"VIPTurkey\", \"20:00\", 3.2, null, null, 250.0, \"Betrebels\", null, 4.0, null]",
+"VIPTurkey|2026-12-18|cardiff metropolitan|connahs quay": "[\"18/12/2026\", \"WL1\", \"Cardiff Metropolitan\", \"Connahs Quay\", 3.25, 3.25, 1.95, \"1\", \"VIPTurkey\", \"20:45\", 3.25, 2, 3, 250.0, \"Betrebels\", -250.0, 3.4, -250.0]",
+"VIPTurkey|2026-12-18|psv eindhoven|eindhoven": "[\"18/12/2026\", \"NL2\", \"PSV Eindhoven II\", \"FC Eindhoven\", 1.95, 3.7, 3.2, \"2\", \"VIPTurkey\", \"20:00\", 3.2, 1, 2, 250.0, \"Betrebels\", 550.0, 4.0, -250.0]",
 "VIPTurkey|2026-12-19|carrarese|avellino": "[\"19/12/2026\", \"IT2\", \"Carrarese Calcio\", \"US Avellino\", 2.2, 3.1, 3.0, \"1\", \"VIPTurkey\", \"15:00\", 2.22, null, null, 250.0, \"Betrebels\", null, 3.25, null]",
 "VIPTurkey|2026-12-19|cosenza|barletta": "[\"19/12/2026\", \"IT3C\", \"Cosenza Calcio\", \"Barletta Calcio\", 2.2, 2.9, 3.1, \"2\", \"VIPTurkey\", \"14:30\", 3.1, null, null, 250.0, \"Betrebels\", null, 3.0, null]",
 "VIPTurkey|2026-12-19|sorrento|potenza": "[\"19/12/2026\", \"IT3C\", \"Sorrento Calcio\", \"Potenza SC\", 2.9, 3.1, 2.15, \"1\", \"VIPTurkey\", \"14:30\", 2.9, null, null, 250.0, \"Betrebels\", null, 3.33, null]",
