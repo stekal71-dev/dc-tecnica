@@ -1361,6 +1361,37 @@ null
 ],
 "strategy": "Koala"
 },
+"Koala|2026-12-20|aris saloniki|aek athens": {
+"away": "AEK Athens",
+"br": {
+"at": 1797615458154,
+"book": "Betrebels",
+"eventId": 17666664,
+"name": "Aris vs. AEK",
+"odds": [
+4.0,
+3.6667,
+1.8462
+],
+"start": "2026-12-20T17:30:00Z"
+},
+"day": "2026-12-20",
+"firstSeen": 1797615456731,
+"hk": "Koala|2026-12-20|aris saloniki|aek athens",
+"home": "Aris Saloniki",
+"league": "GR1",
+"links": [
+"/Aris-Saloniki/273/",
+"/AEK-Athens/288/"
+],
+"pick": "1",
+"sr": [
+4.2,
+3.5,
+1.79
+],
+"strategy": "Koala"
+},
 "Mat|2026-12-12|neom|al taawon": {
 "away": "Al Taawon",
 "br": {
@@ -1663,6 +1694,37 @@ null
 ],
 "strategy": "Toky2-4Hrs"
 },
+"Toky2-4Hrs|2026-12-20|richards bay|siwelele": {
+"away": "Siwelele FC",
+"br": {
+"at": 1797615458883,
+"book": "Betrebels",
+"eventId": 18700162,
+"name": "Richards Bay FC vs. Siwelele",
+"odds": [
+2.7143,
+2.7143,
+2.75
+],
+"start": "2026-12-20T13:30:00Z"
+},
+"day": "2026-12-20",
+"firstSeen": 1797615456732,
+"hk": "Toky2-4Hrs|2026-12-20|richards bay|siwelele",
+"home": "Richards Bay FC",
+"league": "ZA1",
+"links": [
+"/Richards-Bay-FC/w6837/",
+"/Siwelele-FC/w17207/"
+],
+"pick": "1",
+"sr": [
+2.65,
+2.75,
+2.75
+],
+"strategy": "Toky2-4Hrs"
+},
 "Toky2|2026-12-15|adelaide united|brisbane roar": {
 "away": "Brisbane Roar",
 "br": {
@@ -1767,6 +1829,37 @@ null
 "sr": [
 2.4,
 3.3,
+2.75
+],
+"strategy": "Toky2"
+},
+"Toky2|2026-12-20|richards bay|siwelele": {
+"away": "Siwelele FC",
+"br": {
+"at": 1797615458883,
+"book": "Betrebels",
+"eventId": 18700162,
+"name": "Richards Bay FC vs. Siwelele",
+"odds": [
+2.7143,
+2.7143,
+2.75
+],
+"start": "2026-12-20T13:30:00Z"
+},
+"day": "2026-12-20",
+"firstSeen": 1797615456731,
+"hk": "Toky2|2026-12-20|richards bay|siwelele",
+"home": "Richards Bay FC",
+"league": "ZA1",
+"links": [
+"/Richards-Bay-FC/w6837/",
+"/Siwelele-FC/w17207/"
+],
+"pick": "1",
+"sr": [
+2.65,
+2.75,
 2.75
 ],
 "strategy": "Toky2"
@@ -3035,6 +3128,30 @@ null
 "q1": 2.75,
 "qx": 2.9,
 "strategy": "ClarencitoStrategy"
+},
+"Toky2-4Hrs|2026-12-20|richards bay|siwelele": {
+"a": null,
+"away": "Siwelele FC",
+"day": "2026-12-20",
+"h": null,
+"home": "Richards Bay FC",
+"league": "ZA1",
+"ora": "14:30",
+"q1": 2.71,
+"qx": 2.71,
+"strategy": "Toky2-4Hrs"
+},
+"Toky2|2026-12-20|richards bay|siwelele": {
+"a": null,
+"away": "Siwelele FC",
+"day": "2026-12-20",
+"h": null,
+"home": "Richards Bay FC",
+"league": "ZA1",
+"ora": "14:30",
+"q1": 2.71,
+"qx": 2.71,
+"strategy": "Toky2"
 }
 },
 "sent": {
@@ -3079,6 +3196,7 @@ null
 "Koala|2026-12-16|atromitos athinon|aek athens": "[\"16/12/2026\", \"GR1\", \"Atromitos Athinon\", \"AEK Athens\", 6.0, 4.2, 1.49, \"1\", \"Koala\", \"18:00\", 6.33, 0, 3, 250.0, \"Betrebels\", -250.0, 4.33, -250.0]",
 "Koala|2026-12-18|semen padang|psgc ciamis": "[\"18/12/2026\", \"ID2\", \"Semen Padang\", \"PSGC Ciamis\", 1.39, 4.33, 6.0, \"2\", \"Koala\", \"13:00\", 6.0, null, null, 250.0, \"Betrebels\", null, 4.2, null]",
 "Koala|2026-12-19|debrecen vsc|paks se": "[\"19/12/2026\", \"HU1\", \"Debrecen VSC\", \"Paks SE\", 1.62, 3.9, 4.0, \"2\", \"Koala\", \"16:00\", 4.0, null, null, 250.0, \"Betrebels\", null, 4.0, null]",
+"Koala|2026-12-20|aris saloniki|aek athens": "[\"20/12/2026\", \"GR1\", \"Aris Saloniki\", \"AEK Athens\", 4.2, 3.5, 1.79, \"1\", \"Koala\", \"18:30\", 4.0, null, null, 250.0, \"Betrebels\", null, 3.66, null]",
 "Mat|2026-12-12|neom|al taawon": "[\"12/12/2026\", \"SA1\", \"NEOM SC\", \"Al Taawon\", 1.82, 3.5, 4.0, \"2\", \"Mat\", \"13:40\", 4.0, 0, 0, 250.0, \"Betrebels\", -250.0, 3.4, 600.0]",
 "Mat|2026-12-12|thanh pho dong nai|ninh binh": "[\"12/12/2026\", \"VN1\", \"Thanh Pho Dong Nai\", \"Ninh Binh\", 4.2, 3.7, 1.65, \"1\", \"Mat\", \"12:00\", 5.0, 2, 3, 250.0, \"Palnetwin\", -250.0, 4.5, -250.0]",
 "Mat|2026-12-13|churchill brothers|goa": "[\"13/12/2026\", \"IN1\", \"Churchill Brothers\", \"FC Goa\", 3.5, 3.6, 1.85, \"1\", \"Mat\", \"15:00\", 3.5, 2, 2, 250.0, \"Betrebels\", -250.0, 3.4, 600.0]",
@@ -3088,9 +3206,11 @@ null
 "Toky2-4Hrs|2026-12-15|adelaide united|brisbane roar": "[\"15/12/2026\", \"AU1\", \"Adelaide United\", \"Brisbane Roar\", 2.0, 3.8, 3.2, \"2\", \"Toky2-4Hrs\", \"09:30\", 3.0, 0, 1, 250.0, \"Betrebels\", 500.0, 3.75, -250.0]",
 "Toky2-4Hrs|2026-12-16|al shabab riyadh|neom": "[\"16/12/2026\", \"SA1\", \"Al Shabab Riyadh\", \"NEOM SC\", 2.0, 3.5, 3.25, \"2\", \"Toky2-4Hrs\", \"15:45\", 3.4, 4, 2, 250.0, \"Betrebels\", -250.0, 3.5, -250.0]",
 "Toky2-4Hrs|2026-12-16|kashima antlers|machida zelvia": "[\"16/12/2026\", \"JP1\", \"Kashima Antlers\", \"FC Machida Zelvia\", 2.4, 3.3, 2.75, \"1\", \"Toky2-4Hrs\", \"11:00\", 2.4, 1, 0, 250.0, \"Betrebels\", 350.0, 3.2, -250.0]",
+"Toky2-4Hrs|2026-12-20|richards bay|siwelele": "[\"20/12/2026\", \"ZA1\", \"Richards Bay FC\", \"Siwelele FC\", 2.65, 2.75, 2.75, \"1\", \"Toky2-4Hrs\", \"14:30\", 2.71, null, null, 250.0, \"Betrebels\", null, 2.71, null]",
 "Toky2|2026-12-15|adelaide united|brisbane roar": "[\"15/12/2026\", \"AU1\", \"Adelaide United\", \"Brisbane Roar\", 2.0, 3.8, 3.2, \"2\", \"Toky2\", \"09:30\", 3.0, 0, 1, 250.0, \"Betrebels\", 500.0, 3.75, -250.0]",
 "Toky2|2026-12-16|al shabab riyadh|neom": "[\"16/12/2026\", \"SA1\", \"Al Shabab Riyadh\", \"NEOM SC\", 2.0, 3.5, 3.25, \"2\", \"Toky2\", \"15:45\", 3.4, 4, 2, 250.0, \"Betrebels\", -250.0, 3.5, -250.0]",
 "Toky2|2026-12-16|kashima antlers|machida zelvia": "[\"16/12/2026\", \"JP1\", \"Kashima Antlers\", \"FC Machida Zelvia\", 2.4, 3.3, 2.75, \"1\", \"Toky2\", \"11:00\", 2.4, 1, 0, 250.0, \"Betrebels\", 350.0, 3.2, -250.0]",
+"Toky2|2026-12-20|richards bay|siwelele": "[\"20/12/2026\", \"ZA1\", \"Richards Bay FC\", \"Siwelele FC\", 2.65, 2.75, 2.75, \"1\", \"Toky2\", \"14:30\", 2.71, null, null, 250.0, \"Betrebels\", null, 2.71, null]",
 "Tre4Hrs|2026-12-16|al shabab riyadh|neom": "[\"16/12/2026\", \"SA1\", \"Al Shabab Riyadh\", \"NEOM SC\", 2.0, 3.5, 3.25, \"2\", \"Tre4Hrs\", \"15:45\", 3.4, 4, 2, 250.0, \"Betrebels\", -250.0, 3.5, -250.0]",
 "Tre|2026-12-12|neom|al taawon": "[\"12/12/2026\", \"SA1\", \"NEOM SC\", \"Al Taawon\", 1.8, 3.5, 3.9, \"2\", \"Tre\", \"13:40\", 4.0, 0, 0, 250.0, \"Betrebels\", -250.0, 3.4, 600.0]",
 "Tre|2026-12-13|churchill brothers|goa": "[\"13/12/2026\", \"IN1\", \"Churchill Brothers\", \"FC Goa\", 3.7, 3.5, 1.8, \"1\", \"Tre\", \"15:00\", 3.4, 2, 2, 250.0, \"Betrebels\", -250.0, 3.5, 625.0]",
