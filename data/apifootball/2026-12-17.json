@@ -1,5 +1,5 @@
 {
-"scaricato": "2026-12-17T21:04:56",
+"scaricato": "2026-12-18T23:42:50",
 "partite": [
 {
 "casa": "Mineros Potosi",
@@ -884,6 +884,296 @@
 "gf": 1,
 "htc": 4,
 "htf": 0
+},
+{
+"casa": "FC Andorra",
+"fuori": "Tenerife",
+"paese": "Spain",
+"lega": "Copa del Rey",
+"gc": 1,
+"gf": 1,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Cadiz",
+"fuori": "Sporting Gijon",
+"paese": "Spain",
+"lega": "Copa del Rey",
+"gc": 1,
+"gf": 1,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Wisla Plock",
+"fuori": "Lech Poznan",
+"paese": "Poland",
+"lega": "Ekstraklasa",
+"gc": 1,
+"gf": 1,
+"htc": 0,
+"htf": 1
+},
+{
+"casa": "Brighton U21",
+"fuori": "FC Porto U21",
+"paese": "World",
+"lega": "Premier League International Cup",
+"gc": 2,
+"gf": 1,
+"htc": 1,
+"htf": 1
+},
+{
+"casa": "União de Leiria",
+"fuori": "FC Porto",
+"paese": "Portugal",
+"lega": "Taça de Portugal",
+"gc": 0,
+"gf": 2,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Crewe",
+"fuori": "Salford City",
+"paese": "England",
+"lega": "League Two",
+"gc": 1,
+"gf": 1,
+"htc": 0,
+"htf": 1
+},
+{
+"casa": "Ajax",
+"fuori": "Getafe",
+"paese": "World",
+"lega": "UEFA Europa Conference League",
+"gc": 1,
+"gf": 2,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Atalanta",
+"fuori": "Mjallby AIF",
+"paese": "World",
+"lega": "UEFA Europa Conference League",
+"gc": 4,
+"gf": 0,
+"htc": 3,
+"htf": 0
+},
+{
+"casa": "Borac Banja Luka",
+"fuori": "Riga",
+"paese": "World",
+"lega": "UEFA Europa Conference League",
+"gc": 0,
+"gf": 6,
+"htc": 0,
+"htf": 1
+},
+{
+"casa": "SC Braga",
+"fuori": "Egnatia Rrogozhinë",
+"paese": "World",
+"lega": "UEFA Europa Conference League",
+"gc": 4,
+"gf": 2,
+"htc": 2,
+"htf": 2
+},
+{
+"casa": "FK Crvena Zvezda",
+"fuori": "Trabzonspor",
+"paese": "World",
+"lega": "UEFA Europa Conference League",
+"gc": 2,
+"gf": 1,
+"htc": 0,
+"htf": 1
+},
+{
+"casa": "CSKA Sofia",
+"fuori": "FC Thun",
+"paese": "World",
+"lega": "UEFA Europa Conference League",
+"gc": 4,
+"gf": 1,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Gent",
+"fuori": "Brann",
+"paese": "World",
+"lega": "UEFA Europa Conference League",
+"gc": 2,
+"gf": 0,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Inter Club d'Escaldes",
+"fuori": "Aarhus",
+"paese": "World",
+"lega": "UEFA Europa Conference League",
+"gc": 0,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "FK Jablonec",
+"fuori": "FC Iberia 1999",
+"paese": "World",
+"lega": "UEFA Europa Conference League",
+"gc": 1,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Kauno Žalgiris",
+"fuori": "SC Freiburg",
+"paese": "World",
+"lega": "UEFA Europa Conference League",
+"gc": 0,
+"gf": 3,
+"htc": 0,
+"htf": 2
+},
+{
+"casa": "FC Lugano",
+"fuori": "St. Truiden",
+"paese": "World",
+"lega": "UEFA Europa Conference League",
+"gc": 2,
+"gf": 0,
+"htc": 2,
+"htf": 0
+},
+{
+"casa": "FC Midtjylland",
+"fuori": "HNK Hajduk Split",
+"paese": "World",
+"lega": "UEFA Europa Conference League",
+"gc": 0,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Monaco",
+"fuori": "Lincoln Red Imps FC",
+"paese": "World",
+"lega": "UEFA Europa Conference League",
+"gc": 6,
+"gf": 0,
+"htc": 5,
+"htf": 0
+},
+{
+"casa": "FC Nordsjaelland",
+"fuori": "KuPS",
+"paese": "World",
+"lega": "UEFA Europa Conference League",
+"gc": 5,
+"gf": 1,
+"htc": 2,
+"htf": 0
+},
+{
+"casa": "Pafos",
+"fuori": "Heart Of Midlothian",
+"paese": "World",
+"lega": "UEFA Europa Conference League",
+"gc": 0,
+"gf": 2,
+"htc": 0,
+"htf": 1
+},
+{
+"casa": "Panathinaikos",
+"fuori": "Brighton",
+"paese": "World",
+"lega": "UEFA Europa Conference League",
+"gc": 1,
+"gf": 1,
+"htc": 0,
+"htf": 1
+},
+{
+"casa": "Twente",
+"fuori": "Kairat Almaty",
+"paese": "World",
+"lega": "UEFA Europa Conference League",
+"gc": 1,
+"gf": 0,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Universitatea Craiova",
+"fuori": "FC Copenhagen",
+"paese": "World",
+"lega": "UEFA Europa Conference League",
+"gc": 0,
+"gf": 3,
+"htc": 0,
+"htf": 1
+},
+{
+"casa": "Fleetwood Town",
+"fuori": "Everton",
+"paese": "England",
+"lega": "League Cup",
+"gc": 0,
+"gf": 4,
+"htc": 0,
+"htf": 1
+},
+{
+"casa": "Granada CF",
+"fuori": "Athletic Club",
+"paese": "Spain",
+"lega": "Copa del Rey",
+"gc": 0,
+"gf": 6,
+"htc": 0,
+"htf": 3
+},
+{
+"casa": "Real Ávila",
+"fuori": "Real Madrid",
+"paese": "Spain",
+"lega": "Copa del Rey",
+"gc": 1,
+"gf": 3,
+"htc": 0,
+"htf": 1
+},
+{
+"casa": "Benfica",
+"fuori": "Tondela",
+"paese": "Portugal",
+"lega": "Taça de Portugal",
+"gc": 3,
+"gf": 1,
+"htc": 0,
+"htf": 1
+},
+{
+"casa": "Xelajú",
+"fuori": "Municipal",
+"paese": "Guatemala",
+"lega": "Liga Nacional",
+"gc": 2,
+"gf": 1,
+"htc": 0,
+"htf": 1
 }
 ]
 }
