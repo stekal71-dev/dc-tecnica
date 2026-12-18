@@ -2928,6 +2928,37 @@ null
 1.28
 ],
 "strategy": "World"
+},
+"World|2026-12-19|rsb berkane|simba": {
+"away": "Simba SC",
+"br": {
+"at": 1797590280979,
+"book": "Betrebels",
+"eventId": 18626606,
+"name": "Berkane vs. Simba",
+"odds": [
+1.4,
+3.6667,
+7.0
+],
+"start": "2026-12-19T19:00:00Z"
+},
+"day": "2026-12-19",
+"firstSeen": 1797590280659,
+"hk": "World|2026-12-19|rsb berkane|simba",
+"home": "RSB Berkane",
+"league": "CAFCUP",
+"links": [
+"/RSB-Berkane/2499/",
+"/Simba-SC/1113/"
+],
+"pick": "2",
+"sr": [
+1.44,
+3.5,
+7.5
+],
+"strategy": "World"
 }
 },
 "segnali": {
@@ -3032,6 +3063,7 @@ null
 "World|2026-12-12|thanh pho dong nai|ninh binh": "[\"12/12/2026\", \"VN1\", \"Thanh Pho Dong Nai\", \"Ninh Binh\", 4.2, 3.7, 1.65, \"1\", \"World\", \"12:00\", 5.0, 2, 3, 250.0, \"Palnetwin\", -250.0, 4.5, -250.0]",
 "World|2026-12-13|churchill brothers|goa": "[\"13/12/2026\", \"IN1\", \"Churchill Brothers\", \"FC Goa\", 3.5, 3.6, 1.85, \"1\", \"World\", \"15:00\", 3.5, 2, 2, 250.0, \"Betrebels\", -250.0, 3.4, 600.0]",
 "World|2026-12-13|doqarah|al faisaly amman": "[\"13/12/2026\", \"JO1\", \"Doqarah FC\", \"Al Faisaly Amman\", 6.25, 4.1, 1.41, \"1\", \"World\", \"16:00\", 6.0, 0, 3, 250.0, \"Betrebels\", -250.0, 3.8, -250.0]",
-"World|2026-12-16|servette|paris": "[\"16/12/2026\", \"WCLCUP\", \"Servette FC (W)\", \"Paris FC (W)\", 7.0, 5.25, 1.28, \"1\", \"World\", \"21:00\", 7.0, 0, 1, 250.0, \"Betrebels\", -250.0, 5.33, -250.0]"
+"World|2026-12-16|servette|paris": "[\"16/12/2026\", \"WCLCUP\", \"Servette FC (W)\", \"Paris FC (W)\", 7.0, 5.25, 1.28, \"1\", \"World\", \"21:00\", 7.0, 0, 1, 250.0, \"Betrebels\", -250.0, 5.33, -250.0]",
+"World|2026-12-19|rsb berkane|simba": "[\"19/12/2026\", \"CAFCUP\", \"RSB Berkane\", \"Simba SC\", 1.44, 3.5, 7.5, \"2\", \"World\", \"20:00\", 7.0, null, null, 250.0, \"Betrebels\", null, 3.66, null]"
 }
 }
