@@ -401,6 +401,37 @@ null
 ],
 "strategy": "Baba Altay"
 },
+"Baba Altay|2026-12-19|arba|usm blida": {
+"away": "USM Blida",
+"br": {
+"at": 1797669478583,
+"book": "Betrebels",
+"eventId": 18721467,
+"name": "RC Arbaâ vs. USM Blida",
+"odds": [
+3.3334,
+2.8334,
+2.1429
+],
+"start": "2026-12-19T13:00:00Z"
+},
+"day": "2026-12-19",
+"firstSeen": 1797669477939,
+"hk": "Baba Altay|2026-12-19|arba|usm blida",
+"home": "RC Arba",
+"league": "DZ2",
+"links": [
+"/RC-Arba/3099/",
+"/USM-Blida/714/"
+],
+"pick": "1",
+"sr": [
+3.5,
+2.87,
+2.05
+],
+"strategy": "Baba Altay"
+},
 "CLR|2026-12-11|mc bayadh|arba": {
 "away": "RC Arba",
 "br": {
@@ -592,6 +623,37 @@ null
 2.95,
 3.5,
 2.1
+],
+"strategy": "CLR"
+},
+"CLR|2026-12-19|arba|usm blida": {
+"away": "USM Blida",
+"br": {
+"at": 1797669478583,
+"book": "Betrebels",
+"eventId": 18721467,
+"name": "RC Arbaâ vs. USM Blida",
+"odds": [
+3.3334,
+2.8334,
+2.1429
+],
+"start": "2026-12-19T13:00:00Z"
+},
+"day": "2026-12-19",
+"firstSeen": 1797669477938,
+"hk": "CLR|2026-12-19|arba|usm blida",
+"home": "RC Arba",
+"league": "DZ2",
+"links": [
+"/RC-Arba/3099/",
+"/USM-Blida/714/"
+],
+"pick": "1",
+"sr": [
+3.5,
+2.87,
+2.05
 ],
 "strategy": "CLR"
 },
@@ -1598,6 +1660,37 @@ null
 5.25,
 4.1,
 1.53
+],
+"strategy": "Mat"
+},
+"Mat|2026-12-19|arba|usm blida": {
+"away": "USM Blida",
+"br": {
+"at": 1797669478583,
+"book": "Betrebels",
+"eventId": 18721467,
+"name": "RC Arbaâ vs. USM Blida",
+"odds": [
+3.3334,
+2.8334,
+2.1429
+],
+"start": "2026-12-19T13:00:00Z"
+},
+"day": "2026-12-19",
+"firstSeen": 1797669477938,
+"hk": "Mat|2026-12-19|arba|usm blida",
+"home": "RC Arba",
+"league": "DZ2",
+"links": [
+"/RC-Arba/3099/",
+"/USM-Blida/714/"
+],
+"pick": "1",
+"sr": [
+3.5,
+2.87,
+2.05
 ],
 "strategy": "Mat"
 },
@@ -2639,6 +2732,99 @@ null
 ],
 "strategy": "VIPTurkey"
 },
+"VIPTurkey|2026-12-20|giana erminio|arzignano valchiampo": {
+"away": "FC Arzignano Valchiampo",
+"br": {
+"at": 1797601136622,
+"book": "Betrebels",
+"eventId": 17666644,
+"name": "Giana Erminio vs. Arzignano Valchiampo",
+"odds": [
+3.4,
+3.25,
+2.05
+],
+"start": "2026-12-20T13:30:00Z"
+},
+"day": "2026-12-20",
+"firstSeen": 1797669477939,
+"hk": "VIPTurkey|2026-12-20|giana erminio|arzignano valchiampo",
+"home": "GIANA Erminio",
+"league": "IT3A",
+"links": [
+"/GIANA-Erminio/9309/",
+"/FC-Arzignano-Valchiampo/9636/"
+],
+"pick": "1",
+"sr": [
+3.25,
+3.2,
+1.98
+],
+"strategy": "VIPTurkey"
+},
+"VIPTurkey|2026-12-20|inter milan|casarano": {
+"away": "SSD Casarano Calcio",
+"br": {
+"at": 1797669479803,
+"book": "Betrebels",
+"eventId": 18453899,
+"name": "Inter U23 vs. Casarano",
+"odds": [
+1.8182,
+3.6,
+3.8
+],
+"start": "2026-12-20T11:30:00Z"
+},
+"day": "2026-12-20",
+"firstSeen": 1797669477938,
+"hk": "VIPTurkey|2026-12-20|inter milan|casarano",
+"home": "Inter Milan II",
+"league": "IT3C",
+"links": [
+"/Inter-Milan-II/18872/",
+"/SSD-Casarano-Calcio/14722/"
+],
+"pick": "1",
+"sr": [
+1.78,
+3.5,
+3.6
+],
+"strategy": "VIPTurkey"
+},
+"VIPTurkey|2026-12-20|stuttgart|saarbrucken": {
+"away": "1. FC Saarbrücken",
+"br": {
+"at": 1797669480306,
+"book": "Betrebels",
+"eventId": 18627043,
+"name": "VfB Stuttgart II vs. Saarbrucken",
+"odds": [
+2.4286,
+3.75,
+2.4286
+],
+"start": "2026-12-20T12:30:00Z"
+},
+"day": "2026-12-20",
+"firstSeen": 1797669477938,
+"hk": "VIPTurkey|2026-12-20|stuttgart|saarbrucken",
+"home": "VfB Stuttgart II",
+"league": "DE3",
+"links": [
+"/VfB-Stuttgart-II/995/",
+"/1-FC-Saarbruecken/1374/"
+],
+"pick": "2",
+"sr": [
+2.45,
+3.75,
+2.5
+],
+"strategy": "VIPTurkey"
+},
 "Vincente4Hrs|2026-12-16|al shabab riyadh|neom": {
 "away": "NEOM SC",
 "br": {
@@ -3109,6 +3295,37 @@ null
 ],
 "strategy": "World"
 },
+"World|2026-12-19|arba|usm blida": {
+"away": "USM Blida",
+"br": {
+"at": 1797669478583,
+"book": "Betrebels",
+"eventId": 18721467,
+"name": "RC Arbaâ vs. USM Blida",
+"odds": [
+3.3334,
+2.8334,
+2.1429
+],
+"start": "2026-12-19T13:00:00Z"
+},
+"day": "2026-12-19",
+"firstSeen": 1797669477938,
+"hk": "World|2026-12-19|arba|usm blida",
+"home": "RC Arba",
+"league": "DZ2",
+"links": [
+"/RC-Arba/3099/",
+"/USM-Blida/714/"
+],
+"pick": "1",
+"sr": [
+3.5,
+2.87,
+2.05
+],
+"strategy": "World"
+},
 "World|2026-12-19|rsb berkane|simba": {
 "away": "Simba SC",
 "br": {
@@ -3139,9 +3356,64 @@ null
 7.5
 ],
 "strategy": "World"
+},
+"World|2026-12-19|zamalek|young africans": {
+"away": "Young Africans",
+"br": {
+"at": 1797669479087,
+"book": "Betrebels",
+"eventId": 18584700,
+"name": "Zamalek vs. Young Africans",
+"odds": [
+1.76,
+3.1,
+4.3334
+],
+"start": "2026-12-19T16:00:00Z"
+},
+"day": "2026-12-19",
+"firstSeen": 1797669477938,
+"hk": "World|2026-12-19|zamalek|young africans",
+"home": "Zamalek",
+"league": "CAFCUP",
+"links": [
+"/Zamalek/279/",
+"/Young-Africans/4539/"
+],
+"pick": "2",
+"sr": [
+1.75,
+3.0,
+4.5
+],
+"strategy": "World"
 }
 },
 "segnali": {
+"Baba Altay|2026-12-19|arba|usm blida": {
+"a": null,
+"away": "USM Blida",
+"day": "2026-12-19",
+"h": null,
+"home": "RC Arba",
+"league": "DZ2",
+"ora": "14:00",
+"q1": 3.33,
+"qx": 2.83,
+"strategy": "Baba Altay"
+},
+"CLR|2026-12-19|arba|usm blida": {
+"a": null,
+"away": "USM Blida",
+"day": "2026-12-19",
+"h": null,
+"home": "RC Arba",
+"league": "DZ2",
+"ora": "14:00",
+"q1": 3.33,
+"qx": 2.83,
+"strategy": "CLR"
+},
 "ClarencitoStrategy|2026-11-17|ethiopia|mozambique": {
 "a": 1,
 "away": "Mozambique",
@@ -3153,6 +3425,18 @@ null
 "q1": 2.75,
 "qx": 2.9,
 "strategy": "ClarencitoStrategy"
+},
+"Mat|2026-12-19|arba|usm blida": {
+"a": null,
+"away": "USM Blida",
+"day": "2026-12-19",
+"h": null,
+"home": "RC Arba",
+"league": "DZ2",
+"ora": "14:00",
+"q1": 3.33,
+"qx": 2.83,
+"strategy": "Mat"
 },
 "Toky2-4Hrs|2026-12-20|richards bay|siwelele": {
 "a": null,
@@ -3177,6 +3461,18 @@ null
 "q1": 2.71,
 "qx": 2.71,
 "strategy": "Toky2"
+},
+"World|2026-12-19|arba|usm blida": {
+"a": null,
+"away": "USM Blida",
+"day": "2026-12-19",
+"h": null,
+"home": "RC Arba",
+"league": "DZ2",
+"ora": "14:00",
+"q1": 3.33,
+"qx": 2.83,
+"strategy": "World"
 }
 },
 "sent": {
@@ -3192,12 +3488,14 @@ null
 "50Percent|2026-12-14|chrobry glogow|stal rzeszow": "[\"14/12/2026\", \"PL2\", \"Chrobry Glogow\", \"Stal Rzeszow\", 2.2, 3.25, 2.8, \"1\", \"50Percent\", \"18:00\", 2.3, 0, 0, 250.0, \"Betrebels\", -250.0, 3.33, 582.5]",
 "Baba Altay|2026-12-12|thanh pho dong nai|ninh binh": "[\"12/12/2026\", \"VN1\", \"Thanh Pho Dong Nai\", \"Ninh Binh\", 4.2, 3.7, 1.65, \"1\", \"Baba Altay\", \"12:00\", 5.0, 2, 3, 250.0, \"Palnetwin\", -250.0, 4.5, -250.0]",
 "Baba Altay|2026-12-16|atromitos athinon|aek athens": "[\"16/12/2026\", \"GR1\", \"Atromitos Athinon\", \"AEK Athens\", 5.25, 4.1, 1.53, \"1\", \"Baba Altay\", \"18:00\", 6.33, 0, 3, 250.0, \"Betrebels\", -250.0, 4.33, -250.0]",
+"Baba Altay|2026-12-19|arba|usm blida": "[\"19/12/2026\", \"DZ2\", \"RC Arba\", \"USM Blida\", 3.5, 2.87, 2.05, \"1\", \"Baba Altay\", \"14:00\", 3.33, null, null, 250.0, \"Betrebels\", null, 2.83, null]",
 "CLR|2026-12-11|mc bayadh|arba": "[\"11/12/2026\", \"DZ2\", \"MC El Bayadh\", \"RC Arba\", 1.9, 2.9, 3.9, \"1\", \"CLR\", \"15:00\", 1.88, 2, 1, 250.0, \"Betrebels\", 220.0, 2.83, -250.0]",
 "CLR|2026-12-12|thanh pho dong nai|ninh binh": "[\"12/12/2026\", \"VN1\", \"Thanh Pho Dong Nai\", \"Ninh Binh\", 4.2, 3.7, 1.65, \"1\", \"CLR\", \"12:00\", 5.0, 2, 3, 250.0, \"Palnetwin\", -250.0, 4.5, -250.0]",
 "CLR|2026-12-13|churchill brothers|goa": "[\"13/12/2026\", \"IN1\", \"Churchill Brothers\", \"FC Goa\", 3.5, 3.6, 1.85, \"1\", \"CLR\", \"15:00\", 3.5, 2, 2, 250.0, \"Betrebels\", -250.0, 3.4, 600.0]",
 "CLR|2026-12-13|ssu politehnica timisoara|slatina": "[\"13/12/2026\", \"RO2\", \"SSU Politehnica Timisoara\", \"CSM Slatina\", 1.82, 3.3, 3.7, \"2\", \"CLR\", \"10:00\", 3.66, 1, 1, 250.0, \"Betrebels\", -250.0, 3.25, 562.5]",
 "CLR|2026-12-13|start kristiansand|kristiansund": "[\"13/12/2026\", \"NO1\", \"IK Start Kristiansand\", \"Kristiansund BK\", 3.8, 3.9, 1.72, \"1\", \"CLR\", \"17:00\", 3.66, 1, 3, 250.0, \"Betrebels\", -250.0, 4.25, -250.0]",
 "CLR|2026-12-17|kongsvinger|ham kam": "[\"17/12/2026\", \"NO1\", \"Kongsvinger IL\", \"Ham-Kam\", 2.95, 3.5, 2.1, \"1\", \"CLR\", \"18:00\", 2.9, 1, 1, 250.0, \"Betrebels\", -250.0, 3.66, 665.0]",
+"CLR|2026-12-19|arba|usm blida": "[\"19/12/2026\", \"DZ2\", \"RC Arba\", \"USM Blida\", 3.5, 2.87, 2.05, \"1\", \"CLR\", \"14:00\", 3.33, null, null, 250.0, \"Betrebels\", null, 2.83, null]",
 "ClarencitoStrategy4Hrs|2026-12-16|al shabab riyadh|neom": "[\"16/12/2026\", \"SA1\", \"Al Shabab Riyadh\", \"NEOM SC\", 2.0, 3.5, 3.25, \"2\", \"ClarencitoStrategy4Hrs\", \"15:45\", 3.4, 4, 2, 250.0, \"Betrebels\", -250.0, 3.5, -250.0]",
 "ClarencitoStrategy4Hrs|2026-12-17|kongsvinger|ham kam": "[\"17/12/2026\", \"NO1\", \"Kongsvinger IL\", \"Ham-Kam\", 3.0, 3.6, 2.15, \"1\", \"ClarencitoStrategy4Hrs\", \"18:00\", 2.9, 1, 1, 250.0, \"Betrebels\", -250.0, 3.66, 665.0]",
 "ClarencitoStrategy|2026-12-10|hajduk split|nordsjalland": "[\"10/12/2026\", \"ECLCU\", \"HNK Hajduk Split\", \"FC Nordsjälland\", 2.35, 3.4, 2.9, \"2\", \"ClarencitoStrategy\", \"21:00\", 2.7, 0, 4, 250.0, \"Bet365\", 425.0, 3.3, -250.0]",
@@ -3228,6 +3526,7 @@ null
 "Mat|2026-12-13|ssu politehnica timisoara|slatina": "[\"13/12/2026\", \"RO2\", \"SSU Politehnica Timisoara\", \"CSM Slatina\", 1.82, 3.3, 3.7, \"2\", \"Mat\", \"10:00\", 3.66, 1, 1, 250.0, \"Betrebels\", -250.0, 3.25, 562.5]",
 "Mat|2026-12-13|start kristiansand|kristiansund": "[\"13/12/2026\", \"NO1\", \"IK Start Kristiansand\", \"Kristiansund BK\", 3.8, 3.9, 1.72, \"1\", \"Mat\", \"17:00\", 3.66, 1, 3, 250.0, \"Betrebels\", -250.0, 4.25, -250.0]",
 "Mat|2026-12-16|atromitos athinon|aek athens": "[\"16/12/2026\", \"GR1\", \"Atromitos Athinon\", \"AEK Athens\", 5.25, 4.1, 1.53, \"1\", \"Mat\", \"18:00\", 6.33, 0, 3, 250.0, \"Betrebels\", -250.0, 4.33, -250.0]",
+"Mat|2026-12-19|arba|usm blida": "[\"19/12/2026\", \"DZ2\", \"RC Arba\", \"USM Blida\", 3.5, 2.87, 2.05, \"1\", \"Mat\", \"14:00\", 3.33, null, null, 250.0, \"Betrebels\", null, 2.83, null]",
 "Toky2-4Hrs|2026-12-15|adelaide united|brisbane roar": "[\"15/12/2026\", \"AU1\", \"Adelaide United\", \"Brisbane Roar\", 2.0, 3.8, 3.2, \"2\", \"Toky2-4Hrs\", \"09:30\", 3.0, 0, 1, 250.0, \"Betrebels\", 500.0, 3.75, -250.0]",
 "Toky2-4Hrs|2026-12-16|al shabab riyadh|neom": "[\"16/12/2026\", \"SA1\", \"Al Shabab Riyadh\", \"NEOM SC\", 2.0, 3.5, 3.25, \"2\", \"Toky2-4Hrs\", \"15:45\", 3.4, 4, 2, 250.0, \"Betrebels\", -250.0, 3.5, -250.0]",
 "Toky2-4Hrs|2026-12-16|kashima antlers|machida zelvia": "[\"16/12/2026\", \"JP1\", \"Kashima Antlers\", \"FC Machida Zelvia\", 2.4, 3.3, 2.75, \"1\", \"Toky2-4Hrs\", \"11:00\", 2.4, 1, 0, 250.0, \"Betrebels\", 350.0, 3.2, -250.0]",
@@ -3259,6 +3558,9 @@ null
 "VIPTurkey|2026-12-19|carrarese|avellino": "[\"19/12/2026\", \"IT2\", \"Carrarese Calcio\", \"US Avellino\", 2.2, 3.1, 3.0, \"1\", \"VIPTurkey\", \"15:00\", 2.22, null, null, 250.0, \"Betrebels\", null, 3.25, null]",
 "VIPTurkey|2026-12-19|cosenza|barletta": "[\"19/12/2026\", \"IT3C\", \"Cosenza Calcio\", \"Barletta Calcio\", 2.2, 2.9, 3.1, \"2\", \"VIPTurkey\", \"14:30\", 3.1, null, null, 250.0, \"Betrebels\", null, 3.0, null]",
 "VIPTurkey|2026-12-19|sorrento|potenza": "[\"19/12/2026\", \"IT3C\", \"Sorrento Calcio\", \"Potenza SC\", 2.9, 3.1, 2.15, \"1\", \"VIPTurkey\", \"14:30\", 2.9, null, null, 250.0, \"Betrebels\", null, 3.33, null]",
+"VIPTurkey|2026-12-20|giana erminio|arzignano valchiampo": "[\"20/12/2026\", \"IT3A\", \"GIANA Erminio\", \"FC Arzignano Valchiampo\", 3.25, 3.2, 1.98, \"1\", \"VIPTurkey\", \"14:30\", 3.4, null, null, 250.0, \"Betrebels\", null, 3.25, null]",
+"VIPTurkey|2026-12-20|inter milan|casarano": "[\"20/12/2026\", \"IT3C\", \"Inter Milan II\", \"SSD Casarano Calcio\", 1.78, 3.5, 3.6, \"1\", \"VIPTurkey\", \"12:30\", 1.81, null, null, 250.0, \"Betrebels\", null, 3.6, null]",
+"VIPTurkey|2026-12-20|stuttgart|saarbrucken": "[\"20/12/2026\", \"DE3\", \"VfB Stuttgart II\", \"1. FC Saarbrücken\", 2.45, 3.75, 2.5, \"2\", \"VIPTurkey\", \"13:30\", 2.42, null, null, 250.0, \"Betrebels\", null, 3.75, null]",
 "Vincente4Hrs|2026-12-16|al shabab riyadh|neom": "[\"16/12/2026\", \"SA1\", \"Al Shabab Riyadh\", \"NEOM SC\", 2.0, 3.5, 3.25, \"2\", \"Vincente4Hrs\", \"15:45\", 3.4, 4, 2, 250.0, \"Betrebels\", -250.0, 3.5, -250.0]",
 "Vincente4Hrs|2026-12-17|kongsvinger|ham kam": "[\"17/12/2026\", \"NO1\", \"Kongsvinger IL\", \"Ham-Kam\", 3.0, 3.6, 2.15, \"1\", \"Vincente4Hrs\", \"18:00\", 2.9, 1, 1, 250.0, \"Betrebels\", -250.0, 3.66, 665.0]",
 "Vincente|2026-12-12|neom|al taawon": "[\"12/12/2026\", \"SA1\", \"NEOM SC\", \"Al Taawon\", 1.8, 3.5, 3.9, \"2\", \"Vincente\", \"13:40\", 4.0, 0, 0, 250.0, \"Betrebels\", -250.0, 3.4, 600.0]",
@@ -3273,6 +3575,8 @@ null
 "World|2026-12-13|churchill brothers|goa": "[\"13/12/2026\", \"IN1\", \"Churchill Brothers\", \"FC Goa\", 3.5, 3.6, 1.85, \"1\", \"World\", \"15:00\", 3.5, 2, 2, 250.0, \"Betrebels\", -250.0, 3.4, 600.0]",
 "World|2026-12-13|doqarah|al faisaly amman": "[\"13/12/2026\", \"JO1\", \"Doqarah FC\", \"Al Faisaly Amman\", 6.25, 4.1, 1.41, \"1\", \"World\", \"16:00\", 6.0, 0, 3, 250.0, \"Betrebels\", -250.0, 3.8, -250.0]",
 "World|2026-12-16|servette|paris": "[\"16/12/2026\", \"WCLCUP\", \"Servette FC (W)\", \"Paris FC (W)\", 7.0, 5.25, 1.28, \"1\", \"World\", \"21:00\", 7.0, 0, 1, 250.0, \"Betrebels\", -250.0, 5.33, -250.0]",
-"World|2026-12-19|rsb berkane|simba": "[\"19/12/2026\", \"CAFCUP\", \"RSB Berkane\", \"Simba SC\", 1.44, 3.5, 7.5, \"2\", \"World\", \"20:00\", 7.0, null, null, 250.0, \"Betrebels\", null, 3.66, null]"
+"World|2026-12-19|arba|usm blida": "[\"19/12/2026\", \"DZ2\", \"RC Arba\", \"USM Blida\", 3.5, 2.87, 2.05, \"1\", \"World\", \"14:00\", 3.33, null, null, 250.0, \"Betrebels\", null, 2.83, null]",
+"World|2026-12-19|rsb berkane|simba": "[\"19/12/2026\", \"CAFCUP\", \"RSB Berkane\", \"Simba SC\", 1.44, 3.5, 7.5, \"2\", \"World\", \"20:00\", 7.0, null, null, 250.0, \"Betrebels\", null, 3.66, null]",
+"World|2026-12-19|zamalek|young africans": "[\"19/12/2026\", \"CAFCUP\", \"Zamalek\", \"Young Africans\", 1.75, 3.0, 4.5, \"2\", \"World\", \"17:00\", 4.33, null, null, 250.0, \"Betrebels\", null, 3.1, null]"
 }
 }
