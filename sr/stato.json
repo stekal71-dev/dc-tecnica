@@ -1972,6 +1972,37 @@ null
 ],
 "strategy": "Toky2"
 },
+"Toky2|2026-12-20|odisha|kerala blasters": {
+"away": "Kerala Blasters",
+"br": {
+"at": 1797716248303,
+"book": "Betrebels",
+"eventId": 18715105,
+"name": "Odisha FC vs. Kerala Blasters FC",
+"odds": [
+3.0,
+3.2,
+2.2
+],
+"start": "2026-12-20T14:00:00Z"
+},
+"day": "2026-12-20",
+"firstSeen": 1797716248061,
+"hk": "Toky2|2026-12-20|odisha|kerala blasters",
+"home": "Odisha FC",
+"league": "IN1",
+"links": [
+"/Odisha-FC/w4174/",
+"/Kerala-Blasters/w4177/"
+],
+"pick": "1",
+"sr": [
+2.9,
+3.25,
+2.15
+],
+"strategy": "Toky2"
+},
 "Toky2|2026-12-20|richards bay|siwelele": {
 "away": "Siwelele FC",
 "br": {
@@ -3566,6 +3597,7 @@ null
 "Toky2|2026-12-15|adelaide united|brisbane roar": "[\"15/12/2026\", \"AU1\", \"Adelaide United\", \"Brisbane Roar\", 2.0, 3.8, 3.2, \"2\", \"Toky2\", \"09:30\", 3.0, 0, 1, 250.0, \"Betrebels\", 500.0, 3.75, -250.0]",
 "Toky2|2026-12-16|al shabab riyadh|neom": "[\"16/12/2026\", \"SA1\", \"Al Shabab Riyadh\", \"NEOM SC\", 2.0, 3.5, 3.25, \"2\", \"Toky2\", \"15:45\", 3.4, 4, 2, 250.0, \"Betrebels\", -250.0, 3.5, -250.0]",
 "Toky2|2026-12-16|kashima antlers|machida zelvia": "[\"16/12/2026\", \"JP1\", \"Kashima Antlers\", \"FC Machida Zelvia\", 2.4, 3.3, 2.75, \"1\", \"Toky2\", \"11:00\", 2.4, 1, 0, 250.0, \"Betrebels\", 350.0, 3.2, -250.0]",
+"Toky2|2026-12-20|odisha|kerala blasters": "[\"20/12/2026\", \"IN1\", \"Odisha FC\", \"Kerala Blasters\", 2.9, 3.25, 2.15, \"1\", \"Toky2\", \"15:00\", 3.0, null, null, 250.0, \"Betrebels\", null, 3.2, null]",
 "Toky2|2026-12-20|richards bay|siwelele": "[\"20/12/2026\", \"ZA1\", \"Richards Bay FC\", \"Siwelele FC\", 2.65, 2.75, 2.75, \"1\", \"Toky2\", \"14:30\", 2.71, null, null, 250.0, \"Betrebels\", null, 2.71, null]",
 "Tre4Hrs|2026-12-16|al shabab riyadh|neom": "[\"16/12/2026\", \"SA1\", \"Al Shabab Riyadh\", \"NEOM SC\", 2.0, 3.5, 3.25, \"2\", \"Tre4Hrs\", \"15:45\", 3.4, 4, 2, 250.0, \"Betrebels\", -250.0, 3.5, -250.0]",
 "Tre|2026-12-12|neom|al taawon": "[\"12/12/2026\", \"SA1\", \"NEOM SC\", \"Al Taawon\", 1.8, 3.5, 3.9, \"2\", \"Tre\", \"13:40\", 4.0, 0, 0, 250.0, \"Betrebels\", -250.0, 3.4, 600.0]",
