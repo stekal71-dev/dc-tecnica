@@ -1,0 +1,217 @@
+{
+"scaricato": "2026-12-19T07:40:27",
+"partite": [
+{
+"casa": "Point Fortin",
+"fuori": "Morvant Caledonia United",
+"paese": "Trinidad-And-Tobago",
+"lega": "Pro League",
+"gc": 0,
+"gf": 2,
+"htc": 0,
+"htf": 1
+},
+{
+"casa": "Defence Force",
+"fuori": "Club Sando",
+"paese": "Trinidad-And-Tobago",
+"lega": "Pro League",
+"gc": 0,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Dakota",
+"fuori": "Nacional",
+"paese": "Aruba",
+"lega": "Division di Honor",
+"gc": 6,
+"gf": 0,
+"htc": 3,
+"htf": 0
+},
+{
+"casa": "Vancouver Whitecaps",
+"fuori": "New England Revolution",
+"paese": "USA",
+"lega": "Major League Soccer",
+"gc": 1,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Monterrey W",
+"fuori": "América W",
+"paese": "Mexico",
+"lega": "Liga MX Femenil",
+"gc": 2,
+"gf": 4,
+"htc": 2,
+"htf": 2
+},
+{
+"casa": "JEF United Chiba",
+"fuori": "Cerezo Osaka",
+"paese": "Japan",
+"lega": "J1 League",
+"gc": 1,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Kyoto Sanga",
+"fuori": "Fagiano Okayama",
+"paese": "Japan",
+"lega": "J1 League",
+"gc": 5,
+"gf": 1,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Wellington Phoenix",
+"fuori": "Auckland",
+"paese": "Australia",
+"lega": "A-League",
+"gc": 1,
+"gf": 3,
+"htc": 1,
+"htf": 2
+},
+{
+"casa": "FC Lok Stendal",
+"fuori": "Tennis Borussia",
+"paese": "Germany",
+"lega": "Oberliga - Nordost-Nord",
+"gc": null,
+"gf": null,
+"htc": null,
+"htf": null,
+"stato": "PST"
+},
+{
+"casa": "Auerbach",
+"fuori": "VfL Halle",
+"paese": "Germany",
+"lega": "Oberliga - Nordost-Süd",
+"gc": null,
+"gf": null,
+"htc": null,
+"htf": null,
+"stato": "PST"
+},
+{
+"casa": "Eilenburg",
+"fuori": "Budissa Bautzen",
+"paese": "Germany",
+"lega": "Oberliga - Nordost-Süd",
+"gc": null,
+"gf": null,
+"htc": null,
+"htf": null,
+"stato": "PST"
+},
+{
+"casa": "Einheit Rudolstadt",
+"fuori": "Plauen",
+"paese": "Germany",
+"lega": "Oberliga - Nordost-Süd",
+"gc": null,
+"gf": null,
+"htc": null,
+"htf": null,
+"stato": "PST"
+},
+{
+"casa": "Einheit Wernigerode",
+"fuori": "Germania Halberstadt",
+"paese": "Germany",
+"lega": "Oberliga - Nordost-Süd",
+"gc": null,
+"gf": null,
+"htc": null,
+"htf": null,
+"stato": "PST"
+},
+{
+"casa": "SC Freital",
+"fuori": "Dresden II",
+"paese": "Germany",
+"lega": "Oberliga - Nordost-Süd",
+"gc": null,
+"gf": null,
+"htc": null,
+"htf": null,
+"stato": "PST"
+},
+{
+"casa": "Kelantan Red Warrior FC",
+"fuori": "Melaka",
+"paese": "Malaysia",
+"lega": "Super League",
+"gc": null,
+"gf": null,
+"htc": null,
+"htf": null,
+"stato": "PST"
+},
+{
+"casa": "Tzeirei Umm al-Fahm",
+"fuori": "Maccabi Nujeidat Ahmed",
+"paese": "Israel",
+"lega": "Liga Alef",
+"gc": null,
+"gf": null,
+"htc": null,
+"htf": null,
+"stato": "CANC"
+},
+{
+"casa": "Kabwe Warriors",
+"fuori": "Red Arrows",
+"paese": "Zambia",
+"lega": "Super League",
+"gc": null,
+"gf": null,
+"htc": null,
+"htf": null,
+"stato": "PST"
+},
+{
+"casa": "Jaish",
+"fuori": "Homs Al Fidaa",
+"paese": "Syria",
+"lega": "Premier League",
+"gc": null,
+"gf": null,
+"htc": null,
+"htf": null,
+"stato": "PST"
+},
+{
+"casa": "Djoliba",
+"fuori": "AS Kayes",
+"paese": "Mali",
+"lega": "Première Division",
+"gc": null,
+"gf": null,
+"htc": null,
+"htf": null,
+"stato": "PST"
+},
+{
+"casa": "Atlético Pulpileño",
+"fuori": "Los Garres",
+"paese": "Spain",
+"lega": "Tercera División RFEF - Group 13",
+"gc": null,
+"gf": null,
+"htc": null,
+"htf": null,
+"stato": "PST"
+}
+]
+}

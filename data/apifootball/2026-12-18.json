@@ -1,5 +1,5 @@
 {
-"scaricato": "2026-12-18T23:42:36",
+"scaricato": "2026-12-19T07:40:19",
 "partite": [
 {
 "casa": "Persik Kediri",
@@ -340,6 +340,16 @@
 "gf": 0,
 "htc": 0,
 "htf": 0
+},
+{
+"casa": "ABC",
+"fuori": "Retrô",
+"paese": "World",
+"lega": "Friendlies Clubs",
+"gc": 1,
+"gf": 1,
+"htc": null,
+"htf": null
 },
 {
 "casa": "Viettel",
@@ -697,6 +707,16 @@
 "htf": 0
 },
 {
+"casa": "Manzini Sea Birds",
+"fuori": "Tabankulu",
+"paese": "Eswatini",
+"lega": "Premier League",
+"gc": 3,
+"gf": 1,
+"htc": null,
+"htf": null
+},
+{
 "casa": "Bristol City U21",
 "fuori": "Cardiff City U21",
 "paese": "England",
@@ -803,6 +823,36 @@
 "lega": "Liga I",
 "gc": 3,
 "gf": 1,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "7th Wave",
+"fuori": "Koforidua",
+"paese": "Ghana",
+"lega": "Division One League",
+"gc": 0,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Nsuopun Fidelity",
+"fuori": "Elmina Sharks",
+"paese": "Ghana",
+"lega": "Division One League",
+"gc": 3,
+"gf": 3,
+"htc": 2,
+"htf": 1
+},
+{
+"casa": "True Democracy",
+"fuori": "Inter Allies",
+"paese": "Ghana",
+"lega": "Division One League",
+"gc": 1,
+"gf": 0,
 "htc": 1,
 "htf": 0
 },
@@ -1288,6 +1338,16 @@
 "gf": 2,
 "htc": 2,
 "htf": 0
+},
+{
+"casa": "Caxias",
+"fuori": "Camboriú",
+"paese": "World",
+"lega": "Friendlies Clubs",
+"gc": 2,
+"gf": 3,
+"htc": null,
+"htf": null
 },
 {
 "casa": "Diarra",
@@ -2041,6 +2101,16 @@
 "htf": 1
 },
 {
+"casa": "Hound Dogs",
+"fuori": "Magpies",
+"paese": "Gibraltar",
+"lega": "Premier Division",
+"gc": 1,
+"gf": 6,
+"htc": null,
+"htf": null
+},
+{
 "casa": "Pontarlier",
 "fuori": "Saint Etienne",
 "paese": "France",
@@ -2077,6 +2147,36 @@
 "lega": "Segunda Liga",
 "gc": 0,
 "gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Phoenix",
+"fuori": "San Juan Jabloteh",
+"paese": "Trinidad-And-Tobago",
+"lega": "Pro League",
+"gc": 0,
+"gf": 8,
+"htc": 0,
+"htf": 4
+},
+{
+"casa": "La Horquetta Rangers",
+"fuori": "Police",
+"paese": "Trinidad-And-Tobago",
+"lega": "Pro League",
+"gc": 0,
+"gf": 7,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "QPCC",
+"fuori": "Cunupia",
+"paese": "Trinidad-And-Tobago",
+"lega": "Pro League",
+"gc": 0,
+"gf": 1,
 "htc": 0,
 "htf": 0
 }

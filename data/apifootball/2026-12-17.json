@@ -1,5 +1,5 @@
 {
-"scaricato": "2026-12-18T23:42:50",
+"scaricato": "2026-12-19T07:40:20",
 "partite": [
 {
 "casa": "Mineros Potosi",
@@ -409,8 +409,8 @@
 "lega": "Super League",
 "gc": 2,
 "gf": 1,
-"htc": 0,
-"htf": 1
+"htc": 1,
+"htf": 0
 },
 {
 "casa": "Naivas",
