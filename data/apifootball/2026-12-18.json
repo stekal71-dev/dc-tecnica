@@ -1,5 +1,5 @@
 {
-"scaricato": "2026-12-19T07:40:19",
+"scaricato": "2026-12-19T21:05:47",
 "partite": [
 {
 "casa": "Persik Kediri",
@@ -695,6 +695,26 @@
 "gf": 2,
 "htc": 1,
 "htf": 1
+},
+{
+"casa": "Haidob En Nahud",
+"fuori": "Al Ahli Khartoum",
+"paese": "Sudan",
+"lega": "Sudani Premier League",
+"gc": 0,
+"gf": 4,
+"htc": null,
+"htf": null
+},
+{
+"casa": "Al Nasr Omdurman",
+"fuori": "Al Fajr",
+"paese": "Sudan",
+"lega": "Sudani Premier League",
+"gc": 4,
+"gf": 0,
+"htc": null,
+"htf": null
 },
 {
 "casa": "Al-Ittihad",
