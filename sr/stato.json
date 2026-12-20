@@ -2932,6 +2932,37 @@ null
 ],
 "strategy": "VIPTurkey"
 },
+"VIPTurkey|2026-12-21|mardin spor|pendikspor": {
+"away": "Pendikspor",
+"br": {
+"at": 1797748653155,
+"book": "Betrebels",
+"eventId": 18709100,
+"name": "Mardin vs. Pendikspor",
+"odds": [
+1.85,
+3.5,
+3.6667
+],
+"start": "2026-12-21T14:00:00Z"
+},
+"day": "2026-12-21",
+"firstSeen": 1797748652364,
+"hk": "VIPTurkey|2026-12-21|mardin spor|pendikspor",
+"home": "Mardin 1969 Spor",
+"league": "TU2",
+"links": [
+"/Mardin-1969-Spor/16276/",
+"/Pendikspor/3046/"
+],
+"pick": "1",
+"sr": [
+1.88,
+3.5,
+3.6
+],
+"strategy": "VIPTurkey"
+},
 "Vincente4Hrs|2026-12-16|al shabab riyadh|neom": {
 "away": "NEOM SC",
 "br": {
@@ -3509,6 +3540,37 @@ null
 4.5
 ],
 "strategy": "World"
+},
+"World|2026-12-20|wiliete|nouadhibou": {
+"away": "FC Nouadhibou",
+"br": {
+"at": 1797748652725,
+"book": "Betrebels",
+"eventId": 18626594,
+"name": "Wiliete SC vs. Nouadhibou",
+"odds": [
+1.8182,
+3.0,
+4.2
+],
+"start": "2026-12-20T16:00:00Z"
+},
+"day": "2026-12-20",
+"firstSeen": 1797748652364,
+"hk": "World|2026-12-20|wiliete|nouadhibou",
+"home": "Wiliete SC",
+"league": "CAFCUP",
+"links": [
+"/Wiliete-SC/10017/",
+"/FC-Nouadhibou/7277/"
+],
+"pick": "2",
+"sr": [
+1.75,
+3.1,
+4.4
+],
+"strategy": "World"
 }
 },
 "segnali": {
@@ -3685,6 +3747,7 @@ null
 "VIPTurkey|2026-12-20|giana erminio|arzignano valchiampo": "[\"20/12/2026\", \"IT3A\", \"GIANA Erminio\", \"FC Arzignano Valchiampo\", 3.25, 3.2, 1.98, \"1\", \"VIPTurkey\", \"14:30\", 3.4, null, null, 250.0, \"Betrebels\", null, 3.25, null]",
 "VIPTurkey|2026-12-20|inter milan|casarano": "[\"20/12/2026\", \"IT3C\", \"Inter Milan II\", \"SSD Casarano Calcio\", 1.78, 3.5, 3.6, \"1\", \"VIPTurkey\", \"12:30\", 1.81, null, null, 250.0, \"Betrebels\", null, 3.6, null]",
 "VIPTurkey|2026-12-20|stuttgart|saarbrucken": "[\"20/12/2026\", \"DE3\", \"VfB Stuttgart II\", \"1. FC Saarbrücken\", 2.45, 3.75, 2.5, \"2\", \"VIPTurkey\", \"13:30\", 2.42, null, null, 250.0, \"Betrebels\", null, 3.75, null]",
+"VIPTurkey|2026-12-21|mardin spor|pendikspor": "[\"21/12/2026\", \"TU2\", \"Mardin 1969 Spor\", \"Pendikspor\", 1.88, 3.5, 3.6, \"1\", \"VIPTurkey\", \"15:00\", 1.85, null, null, 250.0, \"Betrebels\", null, 3.5, null]",
 "Vincente4Hrs|2026-12-16|al shabab riyadh|neom": "[\"16/12/2026\", \"SA1\", \"Al Shabab Riyadh\", \"NEOM SC\", 2.0, 3.5, 3.25, \"2\", \"Vincente4Hrs\", \"15:45\", 3.4, 4, 2, 250.0, \"Betrebels\", -250.0, 3.5, -250.0]",
 "Vincente4Hrs|2026-12-17|kongsvinger|ham kam": "[\"17/12/2026\", \"NO1\", \"Kongsvinger IL\", \"Ham-Kam\", 3.0, 3.6, 2.15, \"1\", \"Vincente4Hrs\", \"18:00\", 2.9, 1, 1, 250.0, \"Betrebels\", -250.0, 3.66, 665.0]",
 "Vincente|2026-12-12|neom|al taawon": "[\"12/12/2026\", \"SA1\", \"NEOM SC\", \"Al Taawon\", 1.8, 3.5, 3.9, \"2\", \"Vincente\", \"13:40\", 4.0, 0, 0, 250.0, \"Betrebels\", -250.0, 3.4, 600.0]",
@@ -3701,6 +3764,7 @@ null
 "World|2026-12-16|servette|paris": "[\"16/12/2026\", \"WCLCUP\", \"Servette FC (W)\", \"Paris FC (W)\", 7.0, 5.25, 1.28, \"1\", \"World\", \"21:00\", 7.0, 0, 1, 250.0, \"Betrebels\", -250.0, 5.33, -250.0]",
 "World|2026-12-19|arba|usm blida": "[\"19/12/2026\", \"DZ2\", \"RC Arba\", \"USM Blida\", 3.5, 2.87, 2.05, \"1\", \"World\", \"14:00\", 3.33, 0, 2, 250.0, \"Betrebels\", -250.0, 2.83, -250.0]",
 "World|2026-12-19|rsb berkane|simba": "[\"19/12/2026\", \"CAFCUP\", \"RSB Berkane\", \"Simba SC\", 1.44, 3.5, 7.5, \"2\", \"World\", \"20:00\", 7.0, 1, 0, 250.0, \"Betrebels\", -250.0, 3.66, -250.0]",
-"World|2026-12-19|zamalek|young africans": "[\"19/12/2026\", \"CAFCUP\", \"Zamalek\", \"Young Africans\", 1.75, 3.0, 4.5, \"2\", \"World\", \"17:00\", 4.33, 3, 1, 250.0, \"Betrebels\", -250.0, 3.1, -250.0]"
+"World|2026-12-19|zamalek|young africans": "[\"19/12/2026\", \"CAFCUP\", \"Zamalek\", \"Young Africans\", 1.75, 3.0, 4.5, \"2\", \"World\", \"17:00\", 4.33, 3, 1, 250.0, \"Betrebels\", -250.0, 3.1, -250.0]",
+"World|2026-12-20|wiliete|nouadhibou": "[\"20/12/2026\", \"CAFCUP\", \"Wiliete SC\", \"FC Nouadhibou\", 1.75, 3.1, 4.4, \"2\", \"World\", \"17:00\", 4.2, null, null, 250.0, \"Betrebels\", null, 3.0, null]"
 }
 }
