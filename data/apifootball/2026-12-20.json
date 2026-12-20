@@ -1,5 +1,5 @@
 {
-"scaricato": "2026-12-20T07:41:01",
+"scaricato": "2026-12-20T11:39:57",
 "partite": [
 {
 "casa": "Grenades",
@@ -76,6 +76,138 @@
 "fuori": "LD Alajuelense",
 "paese": "Costa-Rica",
 "lega": "Primera División",
+"gc": null,
+"gf": null,
+"htc": null,
+"htf": null,
+"stato": "PST"
+},
+{
+"casa": "Sydney FC W",
+"fuori": "Central Coast Mariners W",
+"paese": "Australia",
+"lega": "A-League Women",
+"gc": 0,
+"gf": 1,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "BC Rangers",
+"fuori": "Wofoo Tai Po",
+"paese": "Hong-Kong",
+"lega": "Premier League",
+"gc": 1,
+"gf": 0,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Adelaide United",
+"fuori": "Newcastle Jets",
+"paese": "Australia",
+"lega": "A-League",
+"gc": 1,
+"gf": 1,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Pesinga Ngawi",
+"fuori": "Persipa Pati",
+"paese": "Indonesia",
+"lega": "Liga Nusantara",
+"gc": 2,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Hong Kong FC",
+"fuori": "Kitchee",
+"paese": "Hong-Kong",
+"lega": "Premier League",
+"gc": 0,
+"gf": 2,
+"htc": 0,
+"htf": 1
+},
+{
+"casa": "Bhayangkara FC",
+"fuori": "Pusamania Borneo",
+"paese": "Indonesia",
+"lega": "Liga 1",
+"gc": 1,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Arema FC",
+"fuori": "Persib Bandung",
+"paese": "Indonesia",
+"lega": "Liga 1",
+"gc": 3,
+"gf": 6,
+"htc": 2,
+"htf": 2
+},
+{
+"casa": "PSPS",
+"fuori": "Sumsel United",
+"paese": "Indonesia",
+"lega": "Liga 2",
+"gc": 1,
+"gf": 0,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Persegres Gresik United",
+"fuori": "Putra Sang Fajar",
+"paese": "Indonesia",
+"lega": "Liga Nusantara",
+"gc": 1,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Persiba Bantul",
+"fuori": "Persibo",
+"paese": "Indonesia",
+"lega": "Liga Nusantara",
+"gc": 2,
+"gf": 1,
+"htc": 2,
+"htf": 1
+},
+{
+"casa": "Persika Karanganyar",
+"fuori": "Persibangga Purbalingga",
+"paese": "Indonesia",
+"lega": "Liga Nusantara",
+"gc": 2,
+"gf": 2,
+"htc": 2,
+"htf": 1
+},
+{
+"casa": "Racing Santander II",
+"fuori": "Bergantiños",
+"paese": "Spain",
+"lega": "Segunda División RFEF - Group 1",
+"gc": null,
+"gf": null,
+"htc": null,
+"htf": null,
+"stato": "PST"
+},
+{
+"casa": "Burgos Promesas",
+"fuori": "Unionistas II",
+"paese": "Spain",
+"lega": "Tercera División RFEF - Group 8",
 "gc": null,
 "gf": null,
 "htc": null,
@@ -186,6 +318,17 @@
 "fuori": "Ulinzi Stars",
 "paese": "Kenya",
 "lega": "FKF Premier League",
+"gc": null,
+"gf": null,
+"htc": null,
+"htf": null,
+"stato": "PST"
+},
+{
+"casa": "Dauphins Noirs",
+"fuori": "Etoile de Kivu",
+"paese": "Congo-DR",
+"lega": "Ligue 1",
 "gc": null,
 "gf": null,
 "htc": null,
