@@ -1,0 +1,196 @@
+{
+"scaricato": "2026-12-20T07:41:01",
+"partite": [
+{
+"casa": "Grenades",
+"fuori": "All Saints United",
+"paese": "Antigua-And-Barbuda",
+"lega": "Premier Division",
+"gc": 6,
+"gf": 0,
+"htc": 3,
+"htf": 0
+},
+{
+"casa": "Once Caldas",
+"fuori": "America de Cali",
+"paese": "Colombia",
+"lega": "Copa Colombia",
+"gc": 1,
+"gf": 0,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "CD Olimpia",
+"fuori": "CD Marathon",
+"paese": "Honduras",
+"lega": "Liga Nacional",
+"gc": 2,
+"gf": 1,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Caiquetio",
+"fuori": "Britannia",
+"paese": "Aruba",
+"lega": "Division di Honor",
+"gc": 3,
+"gf": 2,
+"htc": 3,
+"htf": 0
+},
+{
+"casa": "Managua",
+"fuori": "Real Estelí",
+"paese": "Nicaragua",
+"lega": "Primera Division",
+"gc": 1,
+"gf": 2,
+"htc": 0,
+"htf": 1
+},
+{
+"casa": "FAS",
+"fuori": "Inter",
+"paese": "El-Salvador",
+"lega": "Primera Division",
+"gc": 0,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Wellington Phoenix W",
+"fuori": "Brisbane Roar FC W",
+"paese": "Australia",
+"lega": "A-League Women",
+"gc": 4,
+"gf": 0,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "CS Cartagines",
+"fuori": "LD Alajuelense",
+"paese": "Costa-Rica",
+"lega": "Primera División",
+"gc": null,
+"gf": null,
+"htc": null,
+"htf": null,
+"stato": "PST"
+},
+{
+"casa": "BAK '07",
+"fuori": "Optik Rathenow",
+"paese": "Germany",
+"lega": "Oberliga - Nordost-Nord",
+"gc": null,
+"gf": null,
+"htc": null,
+"htf": null,
+"stato": "PST"
+},
+{
+"casa": "3K",
+"fuori": "Homeboyz",
+"paese": "Kenya",
+"lega": "FKF Premier League",
+"gc": null,
+"gf": null,
+"htc": null,
+"htf": null,
+"stato": "PST"
+},
+{
+"casa": "APS Bomet",
+"fuori": "Mara Sugar",
+"paese": "Kenya",
+"lega": "FKF Premier League",
+"gc": null,
+"gf": null,
+"htc": null,
+"htf": null,
+"stato": "PST"
+},
+{
+"casa": "Bandari",
+"fuori": "Mombasa Elite",
+"paese": "Kenya",
+"lega": "FKF Premier League",
+"gc": null,
+"gf": null,
+"htc": null,
+"htf": null,
+"stato": "PST"
+},
+{
+"casa": "GOR Mahia",
+"fuori": "Migori Youth",
+"paese": "Kenya",
+"lega": "FKF Premier League",
+"gc": null,
+"gf": null,
+"htc": null,
+"htf": null,
+"stato": "PST"
+},
+{
+"casa": "KCB",
+"fuori": "Tusker",
+"paese": "Kenya",
+"lega": "FKF Premier League",
+"gc": null,
+"gf": null,
+"htc": null,
+"htf": null,
+"stato": "PST"
+},
+{
+"casa": "Mathare United",
+"fuori": "Shabana",
+"paese": "Kenya",
+"lega": "FKF Premier League",
+"gc": null,
+"gf": null,
+"htc": null,
+"htf": null,
+"stato": "PST"
+},
+{
+"casa": "Murang'a SEAL",
+"fuori": "AFC Leopards",
+"paese": "Kenya",
+"lega": "FKF Premier League",
+"gc": null,
+"gf": null,
+"htc": null,
+"htf": null,
+"stato": "PST"
+},
+{
+"casa": "Nairobi United",
+"fuori": "Kenya Police",
+"paese": "Kenya",
+"lega": "FKF Premier League",
+"gc": null,
+"gf": null,
+"htc": null,
+"htf": null,
+"stato": "PST"
+},
+{
+"casa": "Posta Rangers FC",
+"fuori": "Ulinzi Stars",
+"paese": "Kenya",
+"lega": "FKF Premier League",
+"gc": null,
+"gf": null,
+"htc": null,
+"htf": null,
+"stato": "PST"
+}
+]
+}
