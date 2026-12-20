@@ -1179,6 +1179,11 @@ null
 "/FC-Arzignano-Valchiampo/9636/"
 ],
 "pick": "1",
+"res": {
+"a": 0,
+"h": 3,
+"src": "soccer-rating squadra"
+},
 "sr": [
 3.5,
 3.1,
@@ -1513,6 +1518,11 @@ null
 "/AEK-Athens/288/"
 ],
 "pick": "1",
+"res": {
+"a": 0,
+"h": 0,
+"src": "soccer-rating"
+},
 "sr": [
 4.2,
 3.5,
@@ -1949,6 +1959,11 @@ null
 "/Siwelele-FC/w17207/"
 ],
 "pick": "1",
+"res": {
+"a": 0,
+"h": 2,
+"src": "soccer-rating"
+},
 "sr": [
 2.65,
 2.75,
@@ -2088,6 +2103,11 @@ null
 "/Kerala-Blasters/w4177/"
 ],
 "pick": "1",
+"res": {
+"a": 0,
+"h": 0,
+"src": "soccer-rating"
+},
 "sr": [
 2.9,
 3.25,
@@ -2119,6 +2139,11 @@ null
 "/Siwelele-FC/w17207/"
 ],
 "pick": "1",
+"res": {
+"a": 0,
+"h": 2,
+"src": "soccer-rating"
+},
 "sr": [
 2.65,
 2.75,
@@ -2925,6 +2950,11 @@ null
 "/FC-Arzignano-Valchiampo/9636/"
 ],
 "pick": "1",
+"res": {
+"a": 0,
+"h": 3,
+"src": "soccer-rating squadra"
+},
 "sr": [
 3.25,
 3.2,
@@ -2956,6 +2986,11 @@ null
 "/SSD-Casarano-Calcio/14722/"
 ],
 "pick": "1",
+"res": {
+"a": 0,
+"h": 4,
+"src": "soccer-rating squadra"
+},
 "sr": [
 1.78,
 3.5,
@@ -2987,6 +3022,11 @@ null
 "/1-FC-Saarbruecken/1374/"
 ],
 "pick": "2",
+"res": {
+"a": 2,
+"h": 0,
+"src": "soccer-rating squadra"
+},
 "sr": [
 2.45,
 3.75,
@@ -3627,6 +3667,11 @@ null
 "/FC-Nouadhibou/7277/"
 ],
 "pick": "2",
+"res": {
+"a": 0,
+"h": 1,
+"src": "API-Football"
+},
 "sr": [
 1.75,
 3.1,
@@ -3685,10 +3730,10 @@ null
 "strategy": "Mat"
 },
 "Toky2-4Hrs|2026-12-20|richards bay|siwelele": {
-"a": null,
+"a": 0,
 "away": "Siwelele FC",
 "day": "2026-12-20",
-"h": null,
+"h": 2,
 "home": "Richards Bay FC",
 "league": "ZA1",
 "ora": "14:30",
@@ -3697,10 +3742,10 @@ null
 "strategy": "Toky2-4Hrs"
 },
 "Toky2|2026-12-20|richards bay|siwelele": {
-"a": null,
+"a": 0,
 "away": "Siwelele FC",
 "day": "2026-12-20",
-"h": null,
+"h": 2,
 "home": "Richards Bay FC",
 "league": "ZA1",
 "ora": "14:30",
@@ -3756,7 +3801,7 @@ null
 "Koala4Hrs|2026-12-18|psv eindhoven|eindhoven": "[\"18/12/2026\", \"NL2\", \"PSV Eindhoven II\", \"FC Eindhoven\", 1.9, 4.1, 3.3, \"2\", \"Koala4Hrs\", \"20:00\", 3.2, 1, 2, 250.0, \"Betrebels\", 550.0, 4.0, -250.0]",
 "Koala4Hrs|2026-12-18|semen padang|psgc ciamis": "[\"18/12/2026\", \"ID2\", \"Semen Padang\", \"PSGC Ciamis\", 1.39, 4.33, 6.0, \"2\", \"Koala4Hrs\", \"13:00\", 6.0, 2, 1, 250.0, \"Betrebels\", -250.0, 4.2, -250.0]",
 "Koala4Hrs|2026-12-19|ce sabadell|las palmas": "[\"19/12/2026\", \"ES2\", \"CE Sabadell\", \"UD Las Palmas\", 1.86, 3.3, 4.2, \"2\", \"Koala4Hrs\", \"14:00\", 4.2, 2, 1, 250.0, \"Betrebels\", -250.0, 3.33, -250.0]",
-"Koala4Hrs|2026-12-20|giana erminio|arzignano valchiampo": "[\"20/12/2026\", \"\", \"GIANA Erminio\", \"FC Arzignano Valchiampo\", 3.5, 3.1, 1.93, \"1\", \"Koala4Hrs\", \"14:30\", 3.4, null, null, 250.0, \"Betrebels\", null, 3.25, null]",
+"Koala4Hrs|2026-12-20|giana erminio|arzignano valchiampo": "[\"20/12/2026\", \"\", \"GIANA Erminio\", \"FC Arzignano Valchiampo\", 3.5, 3.1, 1.93, \"1\", \"Koala4Hrs\", \"14:30\", 3.4, 3, 0, 250.0, \"Betrebels\", 600.0, 3.25, -250.0]",
 "Koala4Hrs|2026-12-21|maccabi haifa|maccabi tel aviv": "[\"21/12/2026\", \"IL1\", \"Maccabi Haifa\", \"Maccabi Tel Aviv\", 3.7, 3.75, 1.7, \"1\", \"Koala4Hrs\", \"19:30\", 3.4, null, null, 250.0, \"Betrebels\", null, 3.75, null]",
 "Koala|2026-12-12|csc selimbar|acs bacau": "[\"12/12/2026\", \"RO2\", \"CSC 1599 Selimbar\", \"ACS FC Bacau\", 4.1, 3.6, 1.66, \"1\", \"Koala\", \"10:00\", 4.5, 0, 1, 250.0, \"Betrebels\", -250.0, 3.4, -250.0]",
 "Koala|2026-12-12|neom|al taawon": "[\"12/12/2026\", \"SA1\", \"NEOM SC\", \"Al Taawon\", 1.8, 3.5, 3.9, \"2\", \"Koala\", \"13:40\", 4.0, 0, 0, 250.0, \"Betrebels\", -250.0, 3.4, 600.0]",
@@ -3766,7 +3811,7 @@ null
 "Koala|2026-12-16|atromitos athinon|aek athens": "[\"16/12/2026\", \"GR1\", \"Atromitos Athinon\", \"AEK Athens\", 6.0, 4.2, 1.49, \"1\", \"Koala\", \"18:00\", 6.33, 0, 3, 250.0, \"Betrebels\", -250.0, 4.33, -250.0]",
 "Koala|2026-12-18|semen padang|psgc ciamis": "[\"18/12/2026\", \"ID2\", \"Semen Padang\", \"PSGC Ciamis\", 1.39, 4.33, 6.0, \"2\", \"Koala\", \"13:00\", 6.0, 2, 1, 250.0, \"Betrebels\", -250.0, 4.2, -250.0]",
 "Koala|2026-12-19|debrecen vsc|paks se": "[\"19/12/2026\", \"HU1\", \"Debrecen VSC\", \"Paks SE\", 1.62, 3.9, 4.0, \"2\", \"Koala\", \"16:00\", 4.0, 2, 3, 250.0, \"Betrebels\", 750.0, 4.0, -250.0]",
-"Koala|2026-12-20|aris saloniki|aek athens": "[\"20/12/2026\", \"GR1\", \"Aris Saloniki\", \"AEK Athens\", 4.2, 3.5, 1.79, \"1\", \"Koala\", \"18:30\", 4.0, null, null, 250.0, \"Betrebels\", null, 3.66, null]",
+"Koala|2026-12-20|aris saloniki|aek athens": "[\"20/12/2026\", \"GR1\", \"Aris Saloniki\", \"AEK Athens\", 4.2, 3.5, 1.79, \"1\", \"Koala\", \"18:30\", 4.0, 0, 0, 250.0, \"Betrebels\", -250.0, 3.66, 665.0]",
 "Koala|2026-12-21|maccabi haifa|maccabi tel aviv": "[\"21/12/2026\", \"IL1\", \"Maccabi Haifa\", \"Maccabi Tel Aviv\", 3.7, 3.75, 1.7, \"1\", \"Koala\", \"19:30\", 3.4, null, null, 250.0, \"Betrebels\", null, 3.75, null]",
 "Mat|2026-12-12|neom|al taawon": "[\"12/12/2026\", \"SA1\", \"NEOM SC\", \"Al Taawon\", 1.82, 3.5, 4.0, \"2\", \"Mat\", \"13:40\", 4.0, 0, 0, 250.0, \"Betrebels\", -250.0, 3.4, 600.0]",
 "Mat|2026-12-12|thanh pho dong nai|ninh binh": "[\"12/12/2026\", \"VN1\", \"Thanh Pho Dong Nai\", \"Ninh Binh\", 4.2, 3.7, 1.65, \"1\", \"Mat\", \"12:00\", 5.0, 2, 3, 250.0, \"Palnetwin\", -250.0, 4.5, -250.0]",
@@ -3779,12 +3824,12 @@ null
 "Toky2-4Hrs|2026-12-15|adelaide united|brisbane roar": "[\"15/12/2026\", \"AU1\", \"Adelaide United\", \"Brisbane Roar\", 2.0, 3.8, 3.2, \"2\", \"Toky2-4Hrs\", \"09:30\", 3.0, 0, 1, 250.0, \"Betrebels\", 500.0, 3.75, -250.0]",
 "Toky2-4Hrs|2026-12-16|al shabab riyadh|neom": "[\"16/12/2026\", \"SA1\", \"Al Shabab Riyadh\", \"NEOM SC\", 2.0, 3.5, 3.25, \"2\", \"Toky2-4Hrs\", \"15:45\", 3.4, 4, 2, 250.0, \"Betrebels\", -250.0, 3.5, -250.0]",
 "Toky2-4Hrs|2026-12-16|kashima antlers|machida zelvia": "[\"16/12/2026\", \"JP1\", \"Kashima Antlers\", \"FC Machida Zelvia\", 2.4, 3.3, 2.75, \"1\", \"Toky2-4Hrs\", \"11:00\", 2.4, 1, 0, 250.0, \"Betrebels\", 350.0, 3.2, -250.0]",
-"Toky2-4Hrs|2026-12-20|richards bay|siwelele": "[\"20/12/2026\", \"ZA1\", \"Richards Bay FC\", \"Siwelele FC\", 2.65, 2.75, 2.75, \"1\", \"Toky2-4Hrs\", \"14:30\", 2.71, null, null, 250.0, \"Betrebels\", null, 2.71, null]",
+"Toky2-4Hrs|2026-12-20|richards bay|siwelele": "[\"20/12/2026\", \"ZA1\", \"Richards Bay FC\", \"Siwelele FC\", 2.65, 2.75, 2.75, \"1\", \"Toky2-4Hrs\", \"14:30\", 2.71, 2, 0, 250.0, \"Betrebels\", 427.5, 2.71, -250.0]",
 "Toky2|2026-12-15|adelaide united|brisbane roar": "[\"15/12/2026\", \"AU1\", \"Adelaide United\", \"Brisbane Roar\", 2.0, 3.8, 3.2, \"2\", \"Toky2\", \"09:30\", 3.0, 0, 1, 250.0, \"Betrebels\", 500.0, 3.75, -250.0]",
 "Toky2|2026-12-16|al shabab riyadh|neom": "[\"16/12/2026\", \"SA1\", \"Al Shabab Riyadh\", \"NEOM SC\", 2.0, 3.5, 3.25, \"2\", \"Toky2\", \"15:45\", 3.4, 4, 2, 250.0, \"Betrebels\", -250.0, 3.5, -250.0]",
 "Toky2|2026-12-16|kashima antlers|machida zelvia": "[\"16/12/2026\", \"JP1\", \"Kashima Antlers\", \"FC Machida Zelvia\", 2.4, 3.3, 2.75, \"1\", \"Toky2\", \"11:00\", 2.4, 1, 0, 250.0, \"Betrebels\", 350.0, 3.2, -250.0]",
-"Toky2|2026-12-20|odisha|kerala blasters": "[\"20/12/2026\", \"IN1\", \"Odisha FC\", \"Kerala Blasters\", 2.9, 3.25, 2.15, \"1\", \"Toky2\", \"15:00\", 3.0, null, null, 250.0, \"Betrebels\", null, 3.2, null]",
-"Toky2|2026-12-20|richards bay|siwelele": "[\"20/12/2026\", \"ZA1\", \"Richards Bay FC\", \"Siwelele FC\", 2.65, 2.75, 2.75, \"1\", \"Toky2\", \"14:30\", 2.71, null, null, 250.0, \"Betrebels\", null, 2.71, null]",
+"Toky2|2026-12-20|odisha|kerala blasters": "[\"20/12/2026\", \"IN1\", \"Odisha FC\", \"Kerala Blasters\", 2.9, 3.25, 2.15, \"1\", \"Toky2\", \"15:00\", 3.0, 0, 0, 250.0, \"Betrebels\", -250.0, 3.2, 550.0]",
+"Toky2|2026-12-20|richards bay|siwelele": "[\"20/12/2026\", \"ZA1\", \"Richards Bay FC\", \"Siwelele FC\", 2.65, 2.75, 2.75, \"1\", \"Toky2\", \"14:30\", 2.71, 2, 0, 250.0, \"Betrebels\", 427.5, 2.71, -250.0]",
 "Tre4Hrs|2026-12-16|al shabab riyadh|neom": "[\"16/12/2026\", \"SA1\", \"Al Shabab Riyadh\", \"NEOM SC\", 2.0, 3.5, 3.25, \"2\", \"Tre4Hrs\", \"15:45\", 3.4, 4, 2, 250.0, \"Betrebels\", -250.0, 3.5, -250.0]",
 "Tre|2026-12-12|neom|al taawon": "[\"12/12/2026\", \"SA1\", \"NEOM SC\", \"Al Taawon\", 1.8, 3.5, 3.9, \"2\", \"Tre\", \"13:40\", 4.0, 0, 0, 250.0, \"Betrebels\", -250.0, 3.4, 600.0]",
 "Tre|2026-12-13|churchill brothers|goa": "[\"13/12/2026\", \"IN1\", \"Churchill Brothers\", \"FC Goa\", 3.7, 3.5, 1.8, \"1\", \"Tre\", \"15:00\", 3.4, 2, 2, 250.0, \"Betrebels\", -250.0, 3.5, 625.0]",
@@ -3808,9 +3853,9 @@ null
 "VIPTurkey|2026-12-19|carrarese|avellino": "[\"19/12/2026\", \"IT2\", \"Carrarese Calcio\", \"US Avellino\", 2.2, 3.1, 3.0, \"1\", \"VIPTurkey\", \"15:00\", 2.22, 1, 1, 250.0, \"Betrebels\", -250.0, 3.25, 562.5]",
 "VIPTurkey|2026-12-19|cosenza|barletta": "[\"19/12/2026\", \"IT3C\", \"Cosenza Calcio\", \"Barletta Calcio\", 2.2, 2.9, 3.1, \"2\", \"VIPTurkey\", \"14:30\", 3.1, 0, 3, 250.0, \"Betrebels\", 525.0, 3.0, -250.0]",
 "VIPTurkey|2026-12-19|sorrento|potenza": "[\"19/12/2026\", \"IT3C\", \"Sorrento Calcio\", \"Potenza SC\", 2.9, 3.1, 2.15, \"1\", \"VIPTurkey\", \"14:30\", 2.9, 1, 1, 250.0, \"Betrebels\", -250.0, 3.33, 582.5]",
-"VIPTurkey|2026-12-20|giana erminio|arzignano valchiampo": "[\"20/12/2026\", \"IT3A\", \"GIANA Erminio\", \"FC Arzignano Valchiampo\", 3.25, 3.2, 1.98, \"1\", \"VIPTurkey\", \"14:30\", 3.4, null, null, 250.0, \"Betrebels\", null, 3.25, null]",
-"VIPTurkey|2026-12-20|inter milan|casarano": "[\"20/12/2026\", \"IT3C\", \"Inter Milan II\", \"SSD Casarano Calcio\", 1.78, 3.5, 3.6, \"1\", \"VIPTurkey\", \"12:30\", 1.81, null, null, 250.0, \"Betrebels\", null, 3.6, null]",
-"VIPTurkey|2026-12-20|stuttgart|saarbrucken": "[\"20/12/2026\", \"DE3\", \"VfB Stuttgart II\", \"1. FC Saarbrücken\", 2.45, 3.75, 2.5, \"2\", \"VIPTurkey\", \"13:30\", 2.42, null, null, 250.0, \"Betrebels\", null, 3.75, null]",
+"VIPTurkey|2026-12-20|giana erminio|arzignano valchiampo": "[\"20/12/2026\", \"IT3A\", \"GIANA Erminio\", \"FC Arzignano Valchiampo\", 3.25, 3.2, 1.98, \"1\", \"VIPTurkey\", \"14:30\", 3.4, 3, 0, 250.0, \"Betrebels\", 600.0, 3.25, -250.0]",
+"VIPTurkey|2026-12-20|inter milan|casarano": "[\"20/12/2026\", \"IT3C\", \"Inter Milan II\", \"SSD Casarano Calcio\", 1.78, 3.5, 3.6, \"1\", \"VIPTurkey\", \"12:30\", 1.81, 4, 0, 250.0, \"Betrebels\", 202.5, 3.6, -250.0]",
+"VIPTurkey|2026-12-20|stuttgart|saarbrucken": "[\"20/12/2026\", \"DE3\", \"VfB Stuttgart II\", \"1. FC Saarbrücken\", 2.45, 3.75, 2.5, \"2\", \"VIPTurkey\", \"13:30\", 2.42, 0, 2, 250.0, \"Betrebels\", 355.0, 3.75, -250.0]",
 "VIPTurkey|2026-12-21|mardin spor|pendikspor": "[\"21/12/2026\", \"TU2\", \"Mardin 1969 Spor\", \"Pendikspor\", 1.88, 3.5, 3.6, \"1\", \"VIPTurkey\", \"15:00\", 1.85, null, null, 250.0, \"Betrebels\", null, 3.5, null]",
 "Vincente4Hrs|2026-12-16|al shabab riyadh|neom": "[\"16/12/2026\", \"SA1\", \"Al Shabab Riyadh\", \"NEOM SC\", 2.0, 3.5, 3.25, \"2\", \"Vincente4Hrs\", \"15:45\", 3.4, 4, 2, 250.0, \"Betrebels\", -250.0, 3.5, -250.0]",
 "Vincente4Hrs|2026-12-17|kongsvinger|ham kam": "[\"17/12/2026\", \"NO1\", \"Kongsvinger IL\", \"Ham-Kam\", 3.0, 3.6, 2.15, \"1\", \"Vincente4Hrs\", \"18:00\", 2.9, 1, 1, 250.0, \"Betrebels\", -250.0, 3.66, 665.0]",
@@ -3829,6 +3874,6 @@ null
 "World|2026-12-19|arba|usm blida": "[\"19/12/2026\", \"DZ2\", \"RC Arba\", \"USM Blida\", 3.5, 2.87, 2.05, \"1\", \"World\", \"14:00\", 3.33, 0, 2, 250.0, \"Betrebels\", -250.0, 2.83, -250.0]",
 "World|2026-12-19|rsb berkane|simba": "[\"19/12/2026\", \"CAFCUP\", \"RSB Berkane\", \"Simba SC\", 1.44, 3.5, 7.5, \"2\", \"World\", \"20:00\", 7.0, 1, 0, 250.0, \"Betrebels\", -250.0, 3.66, -250.0]",
 "World|2026-12-19|zamalek|young africans": "[\"19/12/2026\", \"CAFCUP\", \"Zamalek\", \"Young Africans\", 1.75, 3.0, 4.5, \"2\", \"World\", \"17:00\", 4.33, 3, 1, 250.0, \"Betrebels\", -250.0, 3.1, -250.0]",
-"World|2026-12-20|wiliete|nouadhibou": "[\"20/12/2026\", \"CAFCUP\", \"Wiliete SC\", \"FC Nouadhibou\", 1.75, 3.1, 4.4, \"2\", \"World\", \"17:00\", 4.2, null, null, 250.0, \"Betrebels\", null, 3.0, null]"
+"World|2026-12-20|wiliete|nouadhibou": "[\"20/12/2026\", \"CAFCUP\", \"Wiliete SC\", \"FC Nouadhibou\", 1.75, 3.1, 4.4, \"2\", \"World\", \"17:00\", 4.2, 1, 0, 250.0, \"Betrebels\", -250.0, 3.0, -250.0]"
 }
 }
