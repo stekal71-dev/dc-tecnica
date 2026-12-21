@@ -3034,6 +3034,37 @@ null
 ],
 "strategy": "VIPTurkey"
 },
+"VIPTurkey|2026-12-21|maccabi haifa|maccabi tel aviv": {
+"away": "Maccabi Tel Aviv",
+"br": {
+"at": 1797802648063,
+"book": "Betrebels",
+"eventId": 18709603,
+"name": "Maccabi Haifa FC vs. Maccabi Tel Aviv FC",
+"odds": [
+3.4,
+3.75,
+1.8572
+],
+"start": "2026-12-21T18:30:00Z"
+},
+"day": "2026-12-21",
+"firstSeen": 1797835052793,
+"hk": "VIPTurkey|2026-12-21|maccabi haifa|maccabi tel aviv",
+"home": "Maccabi Haifa",
+"league": "IL1",
+"links": [
+"/Maccabi-Haifa/643/",
+"/Maccabi-Tel-Aviv/527/"
+],
+"pick": "1",
+"sr": [
+3.4,
+4.0,
+1.8
+],
+"strategy": "VIPTurkey"
+},
 "VIPTurkey|2026-12-21|mardin spor|pendikspor": {
 "away": "Pendikspor",
 "br": {
@@ -3062,6 +3093,36 @@ null
 1.88,
 3.5,
 3.6
+],
+"strategy": "VIPTurkey"
+},
+"VIPTurkey|2026-12-21|pas pyrgos|panthrakikos": {
+"apifTriedAt": 1797835054016,
+"away": "Panthrakikos",
+"br": {
+"book": "Bet365",
+"name": "Pyrgos 1968 - Panthrakikos",
+"odds": [
+2.05,
+3.25,
+3.6
+],
+"start": 1797858000000
+},
+"day": "2026-12-21",
+"firstSeen": 1797835052792,
+"hk": "VIPTurkey|2026-12-21|pas pyrgos|panthrakikos",
+"home": "PAS Pyrgos",
+"league": "GR2",
+"links": [
+"/PAS-Pyrgos/19301/",
+"/Panthrakikos/2394/"
+],
+"pick": "2",
+"sr": [
+2.1,
+3.0,
+3.1
 ],
 "strategy": "VIPTurkey"
 },
@@ -3856,7 +3917,9 @@ null
 "VIPTurkey|2026-12-20|giana erminio|arzignano valchiampo": "[\"20/12/2026\", \"IT3A\", \"GIANA Erminio\", \"FC Arzignano Valchiampo\", 3.25, 3.2, 1.98, \"1\", \"VIPTurkey\", \"14:30\", 3.4, 3, 0, 250.0, \"Betrebels\", 600.0, 3.25, -250.0]",
 "VIPTurkey|2026-12-20|inter milan|casarano": "[\"20/12/2026\", \"IT3C\", \"Inter Milan II\", \"SSD Casarano Calcio\", 1.78, 3.5, 3.6, \"1\", \"VIPTurkey\", \"12:30\", 1.81, 4, 0, 250.0, \"Betrebels\", 202.5, 3.6, -250.0]",
 "VIPTurkey|2026-12-20|stuttgart|saarbrucken": "[\"20/12/2026\", \"DE3\", \"VfB Stuttgart II\", \"1. FC Saarbrücken\", 2.45, 3.75, 2.5, \"2\", \"VIPTurkey\", \"13:30\", 2.42, 0, 2, 250.0, \"Betrebels\", 355.0, 3.75, -250.0]",
+"VIPTurkey|2026-12-21|maccabi haifa|maccabi tel aviv": "[\"21/12/2026\", \"IL1\", \"Maccabi Haifa\", \"Maccabi Tel Aviv\", 3.4, 4.0, 1.8, \"1\", \"VIPTurkey\", \"19:30\", 3.4, null, null, 250.0, \"Betrebels\", null, 3.75, null]",
 "VIPTurkey|2026-12-21|mardin spor|pendikspor": "[\"21/12/2026\", \"TU2\", \"Mardin 1969 Spor\", \"Pendikspor\", 1.88, 3.5, 3.6, \"1\", \"VIPTurkey\", \"15:00\", 1.85, null, null, 250.0, \"Betrebels\", null, 3.5, null]",
+"VIPTurkey|2026-12-21|pas pyrgos|panthrakikos": "[\"21/12/2026\", \"GR2\", \"PAS Pyrgos\", \"Panthrakikos\", 2.1, 3.0, 3.1, \"2\", \"VIPTurkey\", \"14:00\", 3.6, null, null, 250.0, \"Bet365\", null, 3.25, null]",
 "Vincente4Hrs|2026-12-16|al shabab riyadh|neom": "[\"16/12/2026\", \"SA1\", \"Al Shabab Riyadh\", \"NEOM SC\", 2.0, 3.5, 3.25, \"2\", \"Vincente4Hrs\", \"15:45\", 3.4, 4, 2, 250.0, \"Betrebels\", -250.0, 3.5, -250.0]",
 "Vincente4Hrs|2026-12-17|kongsvinger|ham kam": "[\"17/12/2026\", \"NO1\", \"Kongsvinger IL\", \"Ham-Kam\", 3.0, 3.6, 2.15, \"1\", \"Vincente4Hrs\", \"18:00\", 2.9, 1, 1, 250.0, \"Betrebels\", -250.0, 3.66, 665.0]",
 "Vincente|2026-12-12|neom|al taawon": "[\"12/12/2026\", \"SA1\", \"NEOM SC\", \"Al Taawon\", 1.8, 3.5, 3.9, \"2\", \"Vincente\", \"13:40\", 4.0, 0, 0, 250.0, \"Betrebels\", -250.0, 3.4, 600.0]",
