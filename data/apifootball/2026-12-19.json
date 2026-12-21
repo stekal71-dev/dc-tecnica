@@ -1,5 +1,5 @@
 {
-"scaricato": "2026-12-20T21:04:53",
+"scaricato": "2026-12-21T07:39:36",
 "partite": [
 {
 "casa": "Point Fortin",
@@ -308,8 +308,8 @@
 "lega": "Premier League",
 "gc": 5,
 "gf": 1,
-"htc": 0,
-"htf": 1
+"htc": 1,
+"htf": 0
 },
 {
 "casa": "Empoli U20",
@@ -910,8 +910,8 @@
 "lega": "Premier League",
 "gc": 1,
 "gf": 3,
-"htc": 1,
-"htf": 0
+"htc": 0,
+"htf": 1
 },
 {
 "casa": "Al Sahel",
@@ -2560,8 +2560,8 @@
 "lega": "Ligue 2",
 "gc": 0,
 "gf": 2,
-"htc": null,
-"htf": null
+"htc": 0,
+"htf": 1
 },
 {
 "casa": "ASM Oran",
@@ -2630,8 +2630,8 @@
 "lega": "Ligue 2",
 "gc": 1,
 "gf": 0,
-"htc": null,
-"htf": null
+"htc": 0,
+"htf": 0
 },
 {
 "casa": "MC Saida",
@@ -2780,8 +2780,8 @@
 "lega": "Serie C - Girone B",
 "gc": 2,
 "gf": 0,
-"htc": null,
-"htf": null
+"htc": 0,
+"htf": 0
 },
 {
 "casa": "Cosenza",
@@ -3792,8 +3792,8 @@
 "lega": "League Two",
 "gc": 0,
 "gf": 3,
-"htc": null,
-"htf": null
+"htc": 0,
+"htf": 0
 },
 {
 "casa": "Elgin City",
@@ -3812,8 +3812,8 @@
 "lega": "League Two",
 "gc": 1,
 "gf": 3,
-"htc": null,
-"htf": null
+"htc": 0,
+"htf": 2
 },
 {
 "casa": "Kelty Hearts",
@@ -4504,8 +4504,8 @@
 "lega": "National League - South",
 "gc": 2,
 "gf": 0,
-"htc": null,
-"htf": null
+"htc": 1,
+"htf": 0
 },
 {
 "casa": "Torquay",
@@ -4664,8 +4664,8 @@
 "lega": "Non League Premier - Isthmian",
 "gc": 3,
 "gf": 5,
-"htc": null,
-"htf": null
+"htc": 2,
+"htf": 3
 },
 {
 "casa": "Eastbourne Borough",
@@ -4845,8 +4845,8 @@
 "lega": "Non League Premier - Southern Central",
 "gc": 2,
 "gf": 1,
-"htc": null,
-"htf": null
+"htc": 0,
+"htf": 1
 },
 {
 "casa": "Bromsgrove Sporting",
@@ -6645,8 +6645,8 @@
 "lega": "NPFL",
 "gc": 1,
 "gf": 0,
-"htc": null,
-"htf": null
+"htc": 0,
+"htf": 0
 },
 {
 "casa": "Châteaubriant",
