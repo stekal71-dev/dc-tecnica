@@ -1,5 +1,5 @@
 {
-"scaricato": "2026-12-21T11:40:06",
+"scaricato": "2026-12-21T21:05:11",
 "partite": [
 {
 "casa": "Grenades",
@@ -1175,6 +1175,16 @@
 "gf": 5,
 "htc": 0,
 "htf": 3
+},
+{
+"casa": "Moneni Pirates",
+"fuori": "Rangers FC",
+"paese": "Eswatini",
+"lega": "Premier League",
+"gc": 1,
+"gf": 0,
+"htc": 1,
+"htf": 0
 },
 {
 "casa": "Constància",
@@ -2689,6 +2699,16 @@
 "htf": 0
 },
 {
+"casa": "Ezulwini United",
+"fuori": "PPK Professionals",
+"paese": "Eswatini",
+"lega": "Premier League",
+"gc": 1,
+"gf": 1,
+"htc": 1,
+"htf": 0
+},
+{
 "casa": "Aywaille",
 "fuori": "Ostiches",
 "paese": "Belgium",
@@ -3571,6 +3591,16 @@
 "htf": 1
 },
 {
+"casa": "Madlenya",
+"fuori": "Royal Leopards",
+"paese": "Eswatini",
+"lega": "Premier League",
+"gc": 0,
+"gf": 1,
+"htc": 0,
+"htf": 1
+},
+{
 "casa": "Dinamo Zagreb",
 "fuori": "HNK Hajduk Split",
 "paese": "Croatia",
@@ -3899,6 +3929,16 @@
 "gf": 2,
 "htc": null,
 "htf": null
+},
+{
+"casa": "Highlanders",
+"fuori": "Mbabane Swallows",
+"paese": "Eswatini",
+"lega": "Premier League",
+"gc": 3,
+"gf": 1,
+"htc": 2,
+"htf": 0
 },
 {
 "casa": "Kisvarda FC",
@@ -4661,6 +4701,56 @@
 "htf": 1
 },
 {
+"casa": "Espoir Savalou",
+"fuori": "Djeffa",
+"paese": "Benin",
+"lega": "Championnat National",
+"gc": 2,
+"gf": 2,
+"htc": 1,
+"htf": 1
+},
+{
+"casa": "AS Sobemap",
+"fuori": "Dynamo Abomey",
+"paese": "Benin",
+"lega": "Championnat National",
+"gc": 0,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "ASVO",
+"fuori": "AS Cotonou",
+"paese": "Benin",
+"lega": "Championnat National",
+"gc": 0,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Ayema",
+"fuori": "ASPAC",
+"paese": "Benin",
+"lega": "Championnat National",
+"gc": 1,
+"gf": 0,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Cavaliers",
+"fuori": "Panthères",
+"paese": "Benin",
+"lega": "Championnat National",
+"gc": 1,
+"gf": 2,
+"htc": 1,
+"htf": 0
+},
+{
 "casa": "Licata",
 "fuori": "Trapani 1905",
 "paese": "Italy",
@@ -4737,6 +4827,126 @@
 "lega": "Campeonato de Portugal Prio - Group D",
 "gc": 2,
 "gf": 1,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Accra Lions",
+"fuori": "Nania",
+"paese": "Ghana",
+"lega": "Division One League",
+"gc": 0,
+"gf": 1,
+"htc": 0,
+"htf": 1
+},
+{
+"casa": "Bectero Sasana",
+"fuori": "Yapei",
+"paese": "Ghana",
+"lega": "Division One League",
+"gc": 0,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Ebusua Dwarfs",
+"fuori": "Future Stars FC",
+"paese": "Ghana",
+"lega": "Division One League",
+"gc": 1,
+"gf": 1,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Fettehman United",
+"fuori": "Pro-Sports Academy",
+"paese": "Ghana",
+"lega": "Division One League",
+"gc": 3,
+"gf": 0,
+"htc": null,
+"htf": null
+},
+{
+"casa": "Great Olympics",
+"fuori": "Golden Kicks",
+"paese": "Ghana",
+"lega": "Division One League",
+"gc": 0,
+"gf": 1,
+"htc": 0,
+"htf": 1
+},
+{
+"casa": "Home Stars",
+"fuori": "Golden Warriors",
+"paese": "Ghana",
+"lega": "Division One League",
+"gc": 1,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "King Faisal",
+"fuori": "Sefwi All Stars",
+"paese": "Ghana",
+"lega": "Division One League",
+"gc": 0,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Kotoku Royals",
+"fuori": "Nukunu",
+"paese": "Ghana",
+"lega": "Division One League",
+"gc": 1,
+"gf": 3,
+"htc": null,
+"htf": null
+},
+{
+"casa": "Real Tamale",
+"fuori": "Tamale City",
+"paese": "Ghana",
+"lega": "Division One League",
+"gc": 0,
+"gf": 1,
+"htc": 0,
+"htf": 1
+},
+{
+"casa": "Skyy",
+"fuori": "Nations",
+"paese": "Ghana",
+"lega": "Division One League",
+"gc": 0,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Techiman Liberty",
+"fuori": "Eleven Wonders",
+"paese": "Ghana",
+"lega": "Division One League",
+"gc": 2,
+"gf": 1,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "WAFA",
+"fuori": "Okwawu",
+"paese": "Ghana",
+"lega": "Division One League",
+"gc": 2,
+"gf": 0,
 "htc": 1,
 "htf": 0
 },
@@ -6157,6 +6367,16 @@
 "lega": "Primeira Liga",
 "gc": 1,
 "gf": 1,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Pigotts Bullets",
+"fuori": "Hoppers",
+"paese": "Antigua-And-Barbuda",
+"lega": "Premier Division",
+"gc": 1,
+"gf": 0,
 "htc": 0,
 "htf": 0
 },
