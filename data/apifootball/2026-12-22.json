@@ -1,5 +1,5 @@
 {
-"scaricato": "2026-12-22T21:05:01",
+"scaricato": "2026-12-23T00:44:46",
 "partite": [
 {
 "casa": "Aston Villa",
@@ -725,6 +725,136 @@
 "gf": 2,
 "htc": 1,
 "htf": 0
+},
+{
+"casa": "SC Braga",
+"fuori": "Academico Viseu",
+"paese": "Portugal",
+"lega": "Primeira Liga",
+"gc": 3,
+"gf": 2,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "CR Belouizdad",
+"fuori": "JS Kabylie",
+"paese": "Algeria",
+"lega": "Ligue 1",
+"gc": 1,
+"gf": 1,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Charlton Athletic U21",
+"fuori": "Stoke City U21",
+"paese": "England",
+"lega": "Premier League Cup",
+"gc": 2,
+"gf": 2,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "West Ham United U21",
+"fuori": "Millwall U21",
+"paese": "England",
+"lega": "Premier League Cup",
+"gc": 1,
+"gf": 0,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Barnet",
+"fuori": "Leicester",
+"paese": "England",
+"lega": "EFL Trophy",
+"gc": 1,
+"gf": 5,
+"htc": 0,
+"htf": 2
+},
+{
+"casa": "Luton",
+"fuori": "Crystal Palace U21",
+"paese": "England",
+"lega": "EFL Trophy",
+"gc": 5,
+"gf": 1,
+"htc": 2,
+"htf": 0
+},
+{
+"casa": "Notts County",
+"fuori": "Blackpool",
+"paese": "England",
+"lega": "EFL Trophy",
+"gc": 2,
+"gf": 2,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Wycombe",
+"fuori": "Arsenal U21",
+"paese": "England",
+"lega": "EFL Trophy",
+"gc": 3,
+"gf": 1,
+"htc": 3,
+"htf": 0
+},
+{
+"casa": "Mansfield Town",
+"fuori": "Leyton Orient",
+"paese": "England",
+"lega": "League One",
+"gc": 1,
+"gf": 1,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Caernarfon Town",
+"fuori": "Haverfordwest County AFC",
+"paese": "Wales",
+"lega": "Premier League",
+"gc": 0,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Taunton Town",
+"fuori": "Frome Town",
+"paese": "England",
+"lega": "Non League Premier - Southern South",
+"gc": 2,
+"gf": 2,
+"htc": 2,
+"htf": 1
+},
+{
+"casa": "Inter",
+"fuori": "Lazio",
+"paese": "Italy",
+"lega": "Super Cup",
+"gc": 1,
+"gf": 2,
+"htc": 0,
+"htf": 1
+},
+{
+"casa": "Sporting CP",
+"fuori": "Estoril",
+"paese": "Portugal",
+"lega": "Primeira Liga",
+"gc": 3,
+"gf": 1,
+"htc": 0,
+"htf": 1
 }
 ]
 }
