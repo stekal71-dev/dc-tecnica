@@ -1,5 +1,5 @@
 {
-"scaricato": "2026-12-21T21:05:11",
+"scaricato": "2026-12-22T21:05:01",
 "partite": [
 {
 "casa": "Potters Tigers",
@@ -312,6 +312,16 @@
 "htf": 0
 },
 {
+"casa": "Ethiopia Nigd Bank",
+"fuori": "Hadiya Hosaena",
+"paese": "Ethiopia",
+"lega": "Premier League",
+"gc": 0,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
 "casa": "Al Ula",
 "fuori": "Al Taee",
 "paese": "Saudi-Arabia",
@@ -572,6 +582,26 @@
 "htf": 1
 },
 {
+"casa": "Dormaa",
+"fuori": "Mighty Royals",
+"paese": "Ghana",
+"lega": "Division One League",
+"gc": 2,
+"gf": 1,
+"htc": 1,
+"htf": 1
+},
+{
+"casa": "Ebony FC",
+"fuori": "PAC Academy",
+"paese": "Ghana",
+"lega": "Division One League",
+"gc": 3,
+"gf": 4,
+"htc": 3,
+"htf": 2
+},
+{
 "casa": "Al-Shabab",
 "fuori": "Saham",
 "paese": "Oman",
@@ -782,6 +812,56 @@
 "htf": 0
 },
 {
+"casa": "Maccabi Haifa",
+"fuori": "Maccabi Tel Aviv",
+"paese": "Israel",
+"lega": "Ligat Ha'al",
+"gc": 0,
+"gf": 1,
+"htc": 0,
+"htf": 1
+},
+{
+"casa": "Rio Ave",
+"fuori": "Benfica",
+"paese": "Portugal",
+"lega": "Primeira Liga",
+"gc": 2,
+"gf": 5,
+"htc": 1,
+"htf": 2
+},
+{
+"casa": "Birmingham City U21",
+"fuori": "Reading U21",
+"paese": "England",
+"lega": "Premier League 2 Division One",
+"gc": 1,
+"gf": 2,
+"htc": 0,
+"htf": 1
+},
+{
+"casa": "Everton U21",
+"fuori": "West Bromwich Albion U21",
+"paese": "England",
+"lega": "Premier League 2 Division One",
+"gc": 5,
+"gf": 3,
+"htc": 5,
+"htf": 2
+},
+{
+"casa": "Leicester City U21",
+"fuori": "Chelsea U21",
+"paese": "England",
+"lega": "Premier League 2 Division One",
+"gc": 2,
+"gf": 1,
+"htc": 1,
+"htf": 0
+},
+{
 "casa": "Newcastle United U21",
 "fuori": "AFC Bournemouth U21",
 "paese": "England",
@@ -802,6 +882,116 @@
 "htc": null,
 "htf": null,
 "stato": "PST"
+},
+{
+"casa": "Tottenham Hotspur U21",
+"fuori": "Brighton U21",
+"paese": "England",
+"lega": "Premier League 2 Division One",
+"gc": 3,
+"gf": 2,
+"htc": 0,
+"htf": 2
+},
+{
+"casa": "Wolves U21",
+"fuori": "Derby County U21",
+"paese": "England",
+"lega": "Premier League 2 Division One",
+"gc": 1,
+"gf": 3,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Nottingham Forest U21",
+"fuori": "Borussia Dortmund II",
+"paese": "World",
+"lega": "Premier League International Cup",
+"gc": 2,
+"gf": 0,
+"htc": 2,
+"htf": 0
+},
+{
+"casa": "Celta de Vigo II",
+"fuori": "Eldense",
+"paese": "Spain",
+"lega": "Segunda División",
+"gc": 1,
+"gf": 3,
+"htc": 1,
+"htf": 2
+},
+{
+"casa": "Redditch United",
+"fuori": "Worcester City",
+"paese": "England",
+"lega": "Non League Premier - Southern Central",
+"gc": 1,
+"gf": 2,
+"htc": 1,
+"htf": 1
+},
+{
+"casa": "O Elvas",
+"fuori": "Atlético Malveira",
+"paese": "Portugal",
+"lega": "Campeonato de Portugal Prio - Group C",
+"gc": 0,
+"gf": 3,
+"htc": 0,
+"htf": 2
+},
+{
+"casa": "Tevragh-Zeïne",
+"fuori": "Kaédi",
+"paese": "Mauritania",
+"lega": "Premier League",
+"gc": 3,
+"gf": 1,
+"htc": 1,
+"htf": 1
+},
+{
+"casa": "Chelsea",
+"fuori": "Aston Villa",
+"paese": "England",
+"lega": "Premier League",
+"gc": 0,
+"gf": 2,
+"htc": 0,
+"htf": 2
+},
+{
+"casa": "Athletic Club",
+"fuori": "Real Betis",
+"paese": "Spain",
+"lega": "La Liga",
+"gc": 2,
+"gf": 1,
+"htc": 0,
+"htf": 1
+},
+{
+"casa": "Famalicao",
+"fuori": "FC Porto",
+"paese": "Portugal",
+"lega": "Primeira Liga",
+"gc": 3,
+"gf": 4,
+"htc": 1,
+"htf": 3
+},
+{
+"casa": "Chapelton",
+"fuori": "Montego Bay United",
+"paese": "Jamaica",
+"lega": "Premier League",
+"gc": 2,
+"gf": 1,
+"htc": 2,
+"htf": 1
 }
 ]
 }
