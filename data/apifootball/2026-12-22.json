@@ -1,5 +1,5 @@
 {
-"scaricato": "2026-12-23T00:44:46",
+"scaricato": "2026-12-23T21:04:47",
 "partite": [
 {
 "casa": "Aston Villa",
@@ -824,6 +824,16 @@
 "gc": 0,
 "gf": 0,
 "htc": 0,
+"htf": 0
+},
+{
+"casa": "Celtic II",
+"fuori": "Gretna 2008",
+"paese": "Scotland",
+"lega": "Football League - Lowland League",
+"gc": 2,
+"gf": 0,
+"htc": 1,
 "htf": 0
 },
 {
