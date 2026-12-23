@@ -1,5 +1,5 @@
 {
-"scaricato": "2026-12-23T21:04:44",
+"scaricato": "2026-12-24T00:44:38",
 "partite": [
 {
 "casa": "Uberlandia",
@@ -640,6 +640,16 @@
 "htf": 0
 },
 {
+"casa": "Union Abong-Mbang",
+"fuori": "Gazelle",
+"paese": "Cameroon",
+"lega": "Elite One",
+"gc": 4,
+"gf": 2,
+"htc": 2,
+"htf": 1
+},
+{
 "casa": "Bitam",
 "fuori": "Mangasport",
 "paese": "Gabon",
@@ -648,6 +658,26 @@
 "gf": 3,
 "htc": 0,
 "htf": 3
+},
+{
+"casa": "FC 105",
+"fuori": "US Oyem",
+"paese": "Gabon",
+"lega": "Championnat D1",
+"gc": 1,
+"gf": 0,
+"htc": null,
+"htf": null
+},
+{
+"casa": "Oyem AC",
+"fuori": "Missile",
+"paese": "Gabon",
+"lega": "Championnat D1",
+"gc": 2,
+"gf": 1,
+"htc": null,
+"htf": null
 },
 {
 "casa": "Vautour Club",
@@ -696,6 +726,16 @@
 "lega": "Elite Two",
 "gc": 1,
 "gf": 4,
+"htc": null,
+"htf": null
+},
+{
+"casa": "Stade Migoveen",
+"fuori": "Ogooue FC",
+"paese": "Gabon",
+"lega": "Championnat D1",
+"gc": 0,
+"gf": 3,
 "htc": null,
 "htf": null
 },
@@ -840,6 +880,26 @@
 "htf": 0
 },
 {
+"casa": "Atletico San Luis",
+"fuori": "CDS Tampico Madero",
+"paese": "World",
+"lega": "Friendlies Clubs",
+"gc": 1,
+"gf": 1,
+"htc": null,
+"htf": null
+},
+{
+"casa": "Puebla",
+"fuori": "Necaxa",
+"paese": "World",
+"lega": "Friendlies Clubs",
+"gc": 4,
+"gf": 5,
+"htc": null,
+"htf": null
+},
+{
 "casa": "Vllaznia Shkodër",
 "fuori": "Vora",
 "paese": "Albania",
@@ -848,6 +908,17 @@
 "gf": 0,
 "htc": 0,
 "htf": 0
+},
+{
+"casa": "Durban City",
+"fuori": "Chippa United",
+"paese": "South-Africa",
+"lega": "Premier Soccer League",
+"gc": null,
+"gf": null,
+"htc": null,
+"htf": null,
+"stato": "PST"
 },
 {
 "casa": "Galatasaray",
@@ -910,6 +981,16 @@
 "htf": 0
 },
 {
+"casa": "Santos Laguna",
+"fuori": "Cruz Azul Hidalgo",
+"paese": "World",
+"lega": "Friendlies Clubs",
+"gc": 2,
+"gf": 2,
+"htc": null,
+"htf": null
+},
+{
 "casa": "Botafogo PB",
 "fuori": "QFC",
 "paese": "World",
@@ -918,6 +999,106 @@
 "gf": 2,
 "htc": 0,
 "htf": 0
+},
+{
+"casa": "Arbroath",
+"fuori": "Inverness CT",
+"paese": "Scotland",
+"lega": "Championship",
+"gc": 0,
+"gf": 1,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Ayr Utd",
+"fuori": "Morton",
+"paese": "Scotland",
+"lega": "Championship",
+"gc": 1,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Alloa Athletic",
+"fuori": "East Fife",
+"paese": "Scotland",
+"lega": "League One",
+"gc": 0,
+"gf": 1,
+"htc": 0,
+"htf": 1
+},
+{
+"casa": "Ross County",
+"fuori": "Montrose",
+"paese": "Scotland",
+"lega": "League One",
+"gc": 0,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Elgin City",
+"fuori": "Forfar Athletic",
+"paese": "Scotland",
+"lega": "League Two",
+"gc": 0,
+"gf": 4,
+"htc": 0,
+"htf": 2
+},
+{
+"casa": "Stranraer",
+"fuori": "Annan Athletic",
+"paese": "Scotland",
+"lega": "League Two",
+"gc": 2,
+"gf": 4,
+"htc": 2,
+"htf": 4
+},
+{
+"casa": "FAR Rabat",
+"fuori": "Amal Tiznit",
+"paese": "Morocco",
+"lega": "Botola Pro",
+"gc": 2,
+"gf": 0,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Portmore United",
+"fuori": "Cavalier",
+"paese": "Jamaica",
+"lega": "Premier League",
+"gc": 2,
+"gf": 0,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Tivoli Gardens",
+"fuori": "Treasure Beach",
+"paese": "Jamaica",
+"lega": "Premier League",
+"gc": 4,
+"gf": 2,
+"htc": 3,
+"htf": 2
+},
+{
+"casa": "Tondela",
+"fuori": "Benfica B",
+"paese": "Portugal",
+"lega": "Segunda Liga",
+"gc": 2,
+"gf": 2,
+"htc": 1,
+"htf": 1
 }
 ]
 }
