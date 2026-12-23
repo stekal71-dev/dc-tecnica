@@ -992,6 +992,11 @@ null
 "/Kalamata-FC/2387/"
 ],
 "pick": "1",
+"res": {
+"a": 1,
+"h": 0,
+"src": "soccer-rating"
+},
 "sr": [
 2.2,
 3.25,
@@ -1725,6 +1730,11 @@ null
 "/Annan-Athletic/3824/"
 ],
 "pick": "2",
+"res": {
+"a": 4,
+"h": 2,
+"src": "soccer-rating"
+},
 "sr": [
 1.42,
 4.1,
@@ -3707,6 +3717,11 @@ null
 "/Annan-Athletic/3824/"
 ],
 "pick": "2",
+"res": {
+"a": 4,
+"h": 2,
+"src": "soccer-rating"
+},
 "sr": [
 1.42,
 4.1,
@@ -4105,7 +4120,7 @@ null
 "ClarencitoStrategy|2026-12-13|slovan bratislava|dac dunajska streda": "[\"13/12/2026\", \"SK1\", \"Slovan Bratislava\", \"DAC Dunajska Streda\", 2.05, 3.6, 3.0, \"2\", \"ClarencitoStrategy\", \"18:00\", 2.75, 3, 0, 250.0, \"Betrebels\", -250.0, 3.5, -250.0]",
 "ClarencitoStrategy|2026-12-16|al shabab riyadh|neom": "[\"16/12/2026\", \"SA1\", \"Al Shabab Riyadh\", \"NEOM SC\", 2.0, 3.5, 3.25, \"2\", \"ClarencitoStrategy\", \"15:45\", 3.4, 4, 2, 250.0, \"Betrebels\", -250.0, 3.5, -250.0]",
 "ClarencitoStrategy|2026-12-17|kongsvinger|ham kam": "[\"17/12/2026\", \"NO1\", \"Kongsvinger IL\", \"Ham-Kam\", 3.0, 3.6, 2.15, \"1\", \"ClarencitoStrategy\", \"18:00\", 2.9, 1, 1, 250.0, \"Betrebels\", -250.0, 3.66, 665.0]",
-"ClarencitoStrategy|2026-12-23|ae kifisia|kalamata": "[\"23/12/2026\", \"GRCUP\", \"AE Kifisia FC\", \"Kalamata FC\", 2.2, 3.25, 2.85, \"1\", \"ClarencitoStrategy\", \"16:00\", 2.14, null, null, 250.0, \"Betrebels\", null, 3.33, null]",
+"ClarencitoStrategy|2026-12-23|ae kifisia|kalamata": "[\"23/12/2026\", \"GRCUP\", \"AE Kifisia FC\", \"Kalamata FC\", 2.2, 3.25, 2.85, \"1\", \"ClarencitoStrategy\", \"16:00\", 2.14, 0, 1, 250.0, \"Betrebels\", -250.0, 3.33, -250.0]",
 "Ghiaccio Pareggi|2026-12-12|austria wien|wacker innsbruck": "[\"12/12/2026\", \"AT2\", \"FK Austria Wien II\", \"FC Wacker Innsbruck\", 3.1, 3.5, 2.05, \"1\", \"Ghiaccio Pareggi\", \"15:30\", 3.1, 0, 0, 250.0, \"Betrebels\", -250.0, 3.5, 625.0]",
 "Koala4Hrs|2026-12-14|antigua gfc|xelaju mc": "[\"14/12/2026\", \"GT1\", \"Antigua GFC\", \"Xelaju MC\", 1.44, 4.1, 5.5, \"2\", \"Koala4Hrs\", \"01:00\", 5.33, 2, 1, 250.0, \"Betrebels\", -250.0, 3.8, -250.0]",
 "Koala4Hrs|2026-12-16|al shabab riyadh|neom": "[\"16/12/2026\", \"SA1\", \"Al Shabab Riyadh\", \"NEOM SC\", 2.0, 3.5, 3.25, \"2\", \"Koala4Hrs\", \"15:45\", 3.4, 4, 2, 250.0, \"Betrebels\", -250.0, 3.5, -250.0]",
@@ -4126,7 +4141,7 @@ null
 "Koala|2026-12-19|debrecen vsc|paks se": "[\"19/12/2026\", \"HU1\", \"Debrecen VSC\", \"Paks SE\", 1.62, 3.9, 4.0, \"2\", \"Koala\", \"16:00\", 4.0, 2, 3, 250.0, \"Betrebels\", 750.0, 4.0, -250.0]",
 "Koala|2026-12-20|aris saloniki|aek athens": "[\"20/12/2026\", \"GR1\", \"Aris Saloniki\", \"AEK Athens\", 4.2, 3.5, 1.79, \"1\", \"Koala\", \"18:30\", 4.0, 0, 0, 250.0, \"Betrebels\", -250.0, 3.66, 665.0]",
 "Koala|2026-12-21|maccabi haifa|maccabi tel aviv": "[\"21/12/2026\", \"IL1\", \"Maccabi Haifa\", \"Maccabi Tel Aviv\", 3.7, 3.75, 1.7, \"1\", \"Koala\", \"19:30\", 3.4, 0, 1, 250.0, \"Betrebels\", -250.0, 3.75, -250.0]",
-"Koala|2026-12-23|stranraer|annan": "[\"23/12/2026\", \"SC4\", \"Stranraer FC\", \"Annan Athletic\", 1.42, 4.1, 5.75, \"2\", \"Koala\", \"20:45\", 5.5, null, null, 250.0, \"Betrebels\", null, 4.2, null]",
+"Koala|2026-12-23|stranraer|annan": "[\"23/12/2026\", \"SC4\", \"Stranraer FC\", \"Annan Athletic\", 1.42, 4.1, 5.75, \"2\", \"Koala\", \"20:45\", 5.5, 2, 4, 250.0, \"Betrebels\", 1125.0, 4.2, -250.0]",
 "Mat|2026-12-12|neom|al taawon": "[\"12/12/2026\", \"SA1\", \"NEOM SC\", \"Al Taawon\", 1.82, 3.5, 4.0, \"2\", \"Mat\", \"13:40\", 4.0, 0, 0, 250.0, \"Betrebels\", -250.0, 3.4, 600.0]",
 "Mat|2026-12-12|thanh pho dong nai|ninh binh": "[\"12/12/2026\", \"VN1\", \"Thanh Pho Dong Nai\", \"Ninh Binh\", 4.2, 3.7, 1.65, \"1\", \"Mat\", \"12:00\", 5.0, 2, 3, 250.0, \"Palnetwin\", -250.0, 4.5, -250.0]",
 "Mat|2026-12-13|churchill brothers|goa": "[\"13/12/2026\", \"IN1\", \"Churchill Brothers\", \"FC Goa\", 3.5, 3.6, 1.85, \"1\", \"Mat\", \"15:00\", 3.5, 2, 2, 250.0, \"Betrebels\", -250.0, 3.4, 600.0]",
@@ -4184,7 +4199,7 @@ null
 "Vincente|2026-12-16|al shabab riyadh|neom": "[\"16/12/2026\", \"SA1\", \"Al Shabab Riyadh\", \"NEOM SC\", 2.0, 3.5, 3.25, \"2\", \"Vincente\", \"15:45\", 3.4, 4, 2, 250.0, \"Betrebels\", -250.0, 3.5, -250.0]",
 "Vincente|2026-12-16|atromitos athinon|aek athens": "[\"16/12/2026\", \"GR1\", \"Atromitos Athinon\", \"AEK Athens\", 6.0, 4.2, 1.49, \"1\", \"Vincente\", \"18:00\", 6.33, 0, 3, 250.0, \"Betrebels\", -250.0, 4.33, -250.0]",
 "Vincente|2026-12-17|kongsvinger|ham kam": "[\"17/12/2026\", \"NO1\", \"Kongsvinger IL\", \"Ham-Kam\", 3.0, 3.6, 2.15, \"1\", \"Vincente\", \"18:00\", 2.9, 1, 1, 250.0, \"Betrebels\", -250.0, 3.66, 665.0]",
-"Vincente|2026-12-23|stranraer|annan": "[\"23/12/2026\", \"SC4\", \"Stranraer FC\", \"Annan Athletic\", 1.42, 4.1, 5.75, \"2\", \"Vincente\", \"20:45\", 5.5, null, null, 250.0, \"Betrebels\", null, 4.2, null]",
+"Vincente|2026-12-23|stranraer|annan": "[\"23/12/2026\", \"SC4\", \"Stranraer FC\", \"Annan Athletic\", 1.42, 4.1, 5.75, \"2\", \"Vincente\", \"20:45\", 5.5, 2, 4, 250.0, \"Betrebels\", 1125.0, 4.2, -250.0]",
 "World|2026-12-12|thanh pho dong nai|ninh binh": "[\"12/12/2026\", \"VN1\", \"Thanh Pho Dong Nai\", \"Ninh Binh\", 4.2, 3.7, 1.65, \"1\", \"World\", \"12:00\", 5.0, 2, 3, 250.0, \"Palnetwin\", -250.0, 4.5, -250.0]",
 "World|2026-12-13|churchill brothers|goa": "[\"13/12/2026\", \"IN1\", \"Churchill Brothers\", \"FC Goa\", 3.5, 3.6, 1.85, \"1\", \"World\", \"15:00\", 3.5, 2, 2, 250.0, \"Betrebels\", -250.0, 3.4, 600.0]",
 "World|2026-12-13|doqarah|al faisaly amman": "[\"13/12/2026\", \"JO1\", \"Doqarah FC\", \"Al Faisaly Amman\", 6.25, 4.1, 1.41, \"1\", \"World\", \"16:00\", 6.0, 0, 3, 250.0, \"Betrebels\", -250.0, 3.8, -250.0]",
