@@ -1363,6 +1363,37 @@ null
 ],
 "strategy": "Koala4Hrs"
 },
+"Koala4Hrs|2026-12-26|dumbarton|clyde": {
+"away": "Clyde FC",
+"br": {
+"at": 1798126629542,
+"book": "Betrebels",
+"eventId": 18776104,
+"name": "Dumbarton vs. Clyde",
+"odds": [
+3.5,
+4.0,
+1.7143
+],
+"start": "2026-12-26T15:00:00Z"
+},
+"day": "2026-12-26",
+"firstSeen": 1798126627660,
+"hk": "Koala4Hrs|2026-12-26|dumbarton|clyde",
+"home": "Dumbarton FC",
+"league": "SC4",
+"links": [
+"/Dumbarton-FC/1719/",
+"/Clyde-FC/1701/"
+],
+"pick": "1",
+"sr": [
+3.8,
+3.8,
+1.7
+],
+"strategy": "Koala4Hrs"
+},
 "Koala|2026-12-12|csc selimbar|acs bacau": {
 "away": "ACS FC Bacau",
 "br": {
@@ -1740,6 +1771,37 @@ null
 1.42,
 4.1,
 5.75
+],
+"strategy": "Koala"
+},
+"Koala|2026-12-26|dumbarton|clyde": {
+"away": "Clyde FC",
+"br": {
+"at": 1798126629542,
+"book": "Betrebels",
+"eventId": 18776104,
+"name": "Dumbarton vs. Clyde",
+"odds": [
+3.5,
+4.0,
+1.7143
+],
+"start": "2026-12-26T15:00:00Z"
+},
+"day": "2026-12-26",
+"firstSeen": 1798126627660,
+"hk": "Koala|2026-12-26|dumbarton|clyde",
+"home": "Dumbarton FC",
+"league": "SC4",
+"links": [
+"/Dumbarton-FC/1719/",
+"/Clyde-FC/1701/"
+],
+"pick": "1",
+"sr": [
+3.8,
+3.8,
+1.7
 ],
 "strategy": "Koala"
 },
@@ -4132,6 +4194,7 @@ null
 "Koala4Hrs|2026-12-20|giana erminio|arzignano valchiampo": "[\"20/12/2026\", \"\", \"GIANA Erminio\", \"FC Arzignano Valchiampo\", 3.5, 3.1, 1.93, \"1\", \"Koala4Hrs\", \"14:30\", 3.4, 3, 0, 250.0, \"Betrebels\", 600.0, 3.25, -250.0]",
 "Koala4Hrs|2026-12-21|maccabi haifa|maccabi tel aviv": "[\"21/12/2026\", \"IL1\", \"Maccabi Haifa\", \"Maccabi Tel Aviv\", 3.7, 3.75, 1.7, \"1\", \"Koala4Hrs\", \"19:30\", 3.4, 0, 1, 250.0, \"Betrebels\", -250.0, 3.75, -250.0]",
 "Koala4Hrs|2026-12-22|dewa united|bali united pusam": "[\"22/12/2026\", \"ID1\", \"Dewa United FC\", \"Bali United Pusam\", 1.71, 3.75, 3.7, \"2\", \"Koala4Hrs\", \"09:30\", 4.8, 1, 1, 250.0, \"Betrebels\", -250.0, 3.6, 650.0]",
+"Koala4Hrs|2026-12-26|dumbarton|clyde": "[\"26/12/2026\", \"SC4\", \"Dumbarton FC\", \"Clyde FC\", 3.8, 3.8, 1.7, \"1\", \"Koala4Hrs\", \"16:00\", 3.5, null, null, 250.0, \"Betrebels\", null, 4.0, null]",
 "Koala|2026-12-12|csc selimbar|acs bacau": "[\"12/12/2026\", \"RO2\", \"CSC 1599 Selimbar\", \"ACS FC Bacau\", 4.1, 3.6, 1.66, \"1\", \"Koala\", \"10:00\", 4.5, 0, 1, 250.0, \"Betrebels\", -250.0, 3.4, -250.0]",
 "Koala|2026-12-12|neom|al taawon": "[\"12/12/2026\", \"SA1\", \"NEOM SC\", \"Al Taawon\", 1.8, 3.5, 3.9, \"2\", \"Koala\", \"13:40\", 4.0, 0, 0, 250.0, \"Betrebels\", -250.0, 3.4, 600.0]",
 "Koala|2026-12-13|brann bergen|aalesunds": "[\"13/12/2026\", \"NO1\", \"SK Brann Bergen\", \"Aalesunds FK\", 1.55, 4.5, 5.0, \"2\", \"Koala\", \"17:00\", 4.75, 0, 2, 250.0, \"Betrebels\", 937.5, 5.0, -250.0]",
@@ -4143,6 +4206,7 @@ null
 "Koala|2026-12-20|aris saloniki|aek athens": "[\"20/12/2026\", \"GR1\", \"Aris Saloniki\", \"AEK Athens\", 4.2, 3.5, 1.79, \"1\", \"Koala\", \"18:30\", 4.0, 0, 0, 250.0, \"Betrebels\", -250.0, 3.66, 665.0]",
 "Koala|2026-12-21|maccabi haifa|maccabi tel aviv": "[\"21/12/2026\", \"IL1\", \"Maccabi Haifa\", \"Maccabi Tel Aviv\", 3.7, 3.75, 1.7, \"1\", \"Koala\", \"19:30\", 3.4, 0, 1, 250.0, \"Betrebels\", -250.0, 3.75, -250.0]",
 "Koala|2026-12-23|stranraer|annan": "[\"23/12/2026\", \"SC4\", \"Stranraer FC\", \"Annan Athletic\", 1.42, 4.1, 5.75, \"2\", \"Koala\", \"20:45\", 5.5, 2, 4, 250.0, \"Betrebels\", 1125.0, 4.2, -250.0]",
+"Koala|2026-12-26|dumbarton|clyde": "[\"26/12/2026\", \"SC4\", \"Dumbarton FC\", \"Clyde FC\", 3.8, 3.8, 1.7, \"1\", \"Koala\", \"16:00\", 3.5, null, null, 250.0, \"Betrebels\", null, 4.0, null]",
 "Mat|2026-12-12|neom|al taawon": "[\"12/12/2026\", \"SA1\", \"NEOM SC\", \"Al Taawon\", 1.82, 3.5, 4.0, \"2\", \"Mat\", \"13:40\", 4.0, 0, 0, 250.0, \"Betrebels\", -250.0, 3.4, 600.0]",
 "Mat|2026-12-12|thanh pho dong nai|ninh binh": "[\"12/12/2026\", \"VN1\", \"Thanh Pho Dong Nai\", \"Ninh Binh\", 4.2, 3.7, 1.65, \"1\", \"Mat\", \"12:00\", 5.0, 2, 3, 250.0, \"Palnetwin\", -250.0, 4.5, -250.0]",
 "Mat|2026-12-13|churchill brothers|goa": "[\"13/12/2026\", \"IN1\", \"Churchill Brothers\", \"FC Goa\", 3.5, 3.6, 1.85, \"1\", \"Mat\", \"15:00\", 3.5, 2, 2, 250.0, \"Betrebels\", -250.0, 3.4, 600.0]",
