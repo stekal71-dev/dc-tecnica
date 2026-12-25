@@ -723,6 +723,11 @@ null
 "/ZED-FC/5005/"
 ],
 "pick": "2",
+"res": {
+"a": 0,
+"h": 2,
+"src": "manuale"
+},
 "sr": [
 3.0,
 2.7,
@@ -2095,6 +2100,11 @@ null
 "/ZED-FC/5005/"
 ],
 "pick": "2",
+"res": {
+"a": 0,
+"h": 2,
+"src": "manuale"
+},
 "sr": [
 3.0,
 2.7,
@@ -4206,7 +4216,7 @@ null
 "CLR|2026-12-17|kongsvinger|ham kam": "[\"17/12/2026\", \"NO1\", \"Kongsvinger IL\", \"Ham-Kam\", 2.95, 3.5, 2.1, \"1\", \"CLR\", \"18:00\", 2.9, 1, 1, 250.0, \"Betrebels\", -250.0, 3.66, 665.0]",
 "CLR|2026-12-19|arba|usm blida": "[\"19/12/2026\", \"DZ2\", \"RC Arba\", \"USM Blida\", 3.5, 2.87, 2.05, \"1\", \"CLR\", \"14:00\", 3.33, 0, 2, 250.0, \"Betrebels\", -250.0, 2.83, -250.0]",
 "CLR|2026-12-23|durban city|chippa united": "[\"23/12/2026\", \"ZA1\", \"Durban City FC\", \"Chippa United\", 1.93, 3.0, 4.1, \"2\", \"CLR\", \"18:30\", 4.2, null, null, 250.0, \"Betrebels\", null, 3.1, null]",
-"CLR|2026-12-24|al ittihad alexandria|zed": "[\"24/12/2026\", \"EG1\", \"Al Ittihad Alexandria Club\", \"ZED FC\", 3.0, 2.7, 2.37, \"2\", \"CLR\", \"16:00\", 2.5, null, null, 250.0, \"Betrebels\", null, 2.5, null]",
+"CLR|2026-12-24|al ittihad alexandria|zed": "[\"24/12/2026\", \"EG1\", \"Al Ittihad Alexandria Club\", \"ZED FC\", 3.0, 2.7, 2.37, \"2\", \"CLR\", \"16:00\", 2.5, 2, 0, 250.0, \"Betrebels\", -250.0, 2.5, -250.0]",
 "ClarencitoStrategy4Hrs|2026-12-16|al shabab riyadh|neom": "[\"16/12/2026\", \"SA1\", \"Al Shabab Riyadh\", \"NEOM SC\", 2.0, 3.5, 3.25, \"2\", \"ClarencitoStrategy4Hrs\", \"15:45\", 3.4, 4, 2, 250.0, \"Betrebels\", -250.0, 3.5, -250.0]",
 "ClarencitoStrategy4Hrs|2026-12-17|kongsvinger|ham kam": "[\"17/12/2026\", \"NO1\", \"Kongsvinger IL\", \"Ham-Kam\", 3.0, 3.6, 2.15, \"1\", \"ClarencitoStrategy4Hrs\", \"18:00\", 2.9, 1, 1, 250.0, \"Betrebels\", -250.0, 3.66, 665.0]",
 "ClarencitoStrategy|2026-12-10|hajduk split|nordsjalland": "[\"10/12/2026\", \"ECLCU\", \"HNK Hajduk Split\", \"FC Nordsjälland\", 2.35, 3.4, 2.9, \"2\", \"ClarencitoStrategy\", \"21:00\", 2.7, 0, 4, 250.0, \"Bet365\", 425.0, 3.3, -250.0]",
@@ -4246,7 +4256,7 @@ null
 "Mat|2026-12-16|atromitos athinon|aek athens": "[\"16/12/2026\", \"GR1\", \"Atromitos Athinon\", \"AEK Athens\", 5.25, 4.1, 1.53, \"1\", \"Mat\", \"18:00\", 6.33, 0, 3, 250.0, \"Betrebels\", -250.0, 4.33, -250.0]",
 "Mat|2026-12-19|ad marco|sao jao ver": "[\"19/12/2026\", \"PT3\", \"AD Marco 09\", \"SC Sao Jao Ver\", 1.49, 3.75, 5.75, \"2\", \"Mat\", \"16:00\", 7.5, 2, 0, 250.0, \"Betrebels\", -250.0, 3.66, -250.0]",
 "Mat|2026-12-19|arba|usm blida": "[\"19/12/2026\", \"DZ2\", \"RC Arba\", \"USM Blida\", 3.5, 2.87, 2.05, \"1\", \"Mat\", \"14:00\", 3.33, 0, 2, 250.0, \"Betrebels\", -250.0, 2.83, -250.0]",
-"Mat|2026-12-24|al ittihad alexandria|zed": "[\"24/12/2026\", \"EG1\", \"Al Ittihad Alexandria Club\", \"ZED FC\", 3.0, 2.7, 2.37, \"2\", \"Mat\", \"16:00\", 2.5, null, null, 250.0, \"Betrebels\", null, 2.5, null]",
+"Mat|2026-12-24|al ittihad alexandria|zed": "[\"24/12/2026\", \"EG1\", \"Al Ittihad Alexandria Club\", \"ZED FC\", 3.0, 2.7, 2.37, \"2\", \"Mat\", \"16:00\", 2.5, 2, 0, 250.0, \"Betrebels\", -250.0, 2.5, -250.0]",
 "Toky2-4Hrs|2026-12-15|adelaide united|brisbane roar": "[\"15/12/2026\", \"AU1\", \"Adelaide United\", \"Brisbane Roar\", 2.0, 3.8, 3.2, \"2\", \"Toky2-4Hrs\", \"09:30\", 3.0, 0, 1, 250.0, \"Betrebels\", 500.0, 3.75, -250.0]",
 "Toky2-4Hrs|2026-12-16|al shabab riyadh|neom": "[\"16/12/2026\", \"SA1\", \"Al Shabab Riyadh\", \"NEOM SC\", 2.0, 3.5, 3.25, \"2\", \"Toky2-4Hrs\", \"15:45\", 3.4, 4, 2, 250.0, \"Betrebels\", -250.0, 3.5, -250.0]",
 "Toky2-4Hrs|2026-12-16|kashima antlers|machida zelvia": "[\"16/12/2026\", \"JP1\", \"Kashima Antlers\", \"FC Machida Zelvia\", 2.4, 3.3, 2.75, \"1\", \"Toky2-4Hrs\", \"11:00\", 2.4, 1, 0, 250.0, \"Betrebels\", 350.0, 3.2, -250.0]",
