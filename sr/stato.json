@@ -1010,6 +1010,37 @@ null
 ],
 "strategy": "ClarencitoStrategy"
 },
+"Ghiaccio Pareggi4Hrs|2026-12-26|oud heverlee leuven|kvc westerlo": {
+"away": "KVC Westerlo",
+"br": {
+"at": 1798249041554,
+"book": "Betrebels",
+"eventId": 17666580,
+"name": "OH Leuven vs. KVC Westerlo",
+"odds": [
+1.96,
+3.75,
+3.4
+],
+"start": "2026-12-26T17:15:00Z"
+},
+"day": "2026-12-26",
+"firstSeen": 1798249038709,
+"hk": "Ghiaccio Pareggi4Hrs|2026-12-26|oud heverlee leuven|kvc westerlo",
+"home": "Oud Heverlee Leuven",
+"league": "BE1",
+"links": [
+"/Oud-Heverlee-Leuven/1520/",
+"/KVC-Westerlo/908/"
+],
+"pick": "2",
+"sr": [
+1.91,
+3.8,
+3.4
+],
+"strategy": "Ghiaccio Pareggi4Hrs"
+},
 "Ghiaccio Pareggi|2026-12-12|austria wien|wacker innsbruck": {
 "apifTriedAt": 1797025033299,
 "away": "FC Wacker Innsbruck",
@@ -4225,6 +4256,7 @@ null
 "ClarencitoStrategy|2026-12-16|al shabab riyadh|neom": "[\"16/12/2026\", \"SA1\", \"Al Shabab Riyadh\", \"NEOM SC\", 2.0, 3.5, 3.25, \"2\", \"ClarencitoStrategy\", \"15:45\", 3.4, 4, 2, 250.0, \"Betrebels\", -250.0, 3.5, -250.0]",
 "ClarencitoStrategy|2026-12-17|kongsvinger|ham kam": "[\"17/12/2026\", \"NO1\", \"Kongsvinger IL\", \"Ham-Kam\", 3.0, 3.6, 2.15, \"1\", \"ClarencitoStrategy\", \"18:00\", 2.9, 1, 1, 250.0, \"Betrebels\", -250.0, 3.66, 665.0]",
 "ClarencitoStrategy|2026-12-23|ae kifisia|kalamata": "[\"23/12/2026\", \"GRCUP\", \"AE Kifisia FC\", \"Kalamata FC\", 2.2, 3.25, 2.85, \"1\", \"ClarencitoStrategy\", \"16:00\", 2.14, 0, 1, 250.0, \"Betrebels\", -250.0, 3.33, -250.0]",
+"Ghiaccio Pareggi4Hrs|2026-12-26|oud heverlee leuven|kvc westerlo": "[\"26/12/2026\", \"BE1\", \"Oud Heverlee Leuven\", \"KVC Westerlo\", 1.91, 3.8, 3.4, \"2\", \"Ghiaccio Pareggi4Hrs\", \"18:15\", 3.4, null, null, 250.0, \"Betrebels\", null, 3.75, null]",
 "Ghiaccio Pareggi|2026-12-12|austria wien|wacker innsbruck": "[\"12/12/2026\", \"AT2\", \"FK Austria Wien II\", \"FC Wacker Innsbruck\", 3.1, 3.5, 2.05, \"1\", \"Ghiaccio Pareggi\", \"15:30\", 3.1, 0, 0, 250.0, \"Betrebels\", -250.0, 3.5, 625.0]",
 "Koala4Hrs|2026-12-14|antigua gfc|xelaju mc": "[\"14/12/2026\", \"GT1\", \"Antigua GFC\", \"Xelaju MC\", 1.44, 4.1, 5.5, \"2\", \"Koala4Hrs\", \"01:00\", 5.33, 2, 1, 250.0, \"Betrebels\", -250.0, 3.8, -250.0]",
 "Koala4Hrs|2026-12-16|al shabab riyadh|neom": "[\"16/12/2026\", \"SA1\", \"Al Shabab Riyadh\", \"NEOM SC\", 2.0, 3.5, 3.25, \"2\", \"Koala4Hrs\", \"15:45\", 3.4, 4, 2, 250.0, \"Betrebels\", -250.0, 3.5, -250.0]",
