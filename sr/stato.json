@@ -735,6 +735,37 @@ null
 ],
 "strategy": "CLR"
 },
+"CLR|2026-12-26|union sportive bougouba|binga": {
+"away": "Binga FC",
+"br": {
+"at": 1798281450639,
+"book": "Betrebels",
+"eventId": 18804549,
+"name": "Bougouba vs. Binga FC",
+"odds": [
+2.7143,
+2.75,
+2.5715
+],
+"start": "2026-12-26T16:00:00Z"
+},
+"day": "2026-12-26",
+"firstSeen": 1798281448058,
+"hk": "CLR|2026-12-26|union sportive bougouba|binga",
+"home": "Union Sportive Bougouba",
+"league": "ML1",
+"links": [
+"/Union-Sportive-Bougouba/14315/",
+"/Binga-FC/14880/"
+],
+"pick": "2",
+"sr": [
+2.6,
+2.8,
+2.65
+],
+"strategy": "CLR"
+},
 "ClarencitoStrategy4Hrs|2026-12-16|al shabab riyadh|neom": {
 "away": "NEOM SC",
 "br": {
@@ -4279,6 +4310,7 @@ null
 "CLR|2026-12-19|arba|usm blida": "[\"19/12/2026\", \"DZ2\", \"RC Arba\", \"USM Blida\", 3.5, 2.87, 2.05, \"1\", \"CLR\", \"14:00\", 3.33, 0, 2, 250.0, \"Betrebels\", -250.0, 2.83, -250.0]",
 "CLR|2026-12-23|durban city|chippa united": "[\"23/12/2026\", \"ZA1\", \"Durban City FC\", \"Chippa United\", 1.93, 3.0, 4.1, \"2\", \"CLR\", \"18:30\", 4.2, null, null, 250.0, \"Betrebels\", null, 3.1, null]",
 "CLR|2026-12-24|al ittihad alexandria|zed": "[\"24/12/2026\", \"EG1\", \"Al Ittihad Alexandria Club\", \"ZED FC\", 3.0, 2.7, 2.37, \"2\", \"CLR\", \"16:00\", 2.5, 2, 0, 250.0, \"Betrebels\", -250.0, 2.5, -250.0]",
+"CLR|2026-12-26|union sportive bougouba|binga": "[\"26/12/2026\", \"ML1\", \"Union Sportive Bougouba\", \"Binga FC\", 2.6, 2.8, 2.65, \"2\", \"CLR\", \"17:00\", 2.57, null, null, 250.0, \"Betrebels\", null, 2.75, null]",
 "ClarencitoStrategy4Hrs|2026-12-16|al shabab riyadh|neom": "[\"16/12/2026\", \"SA1\", \"Al Shabab Riyadh\", \"NEOM SC\", 2.0, 3.5, 3.25, \"2\", \"ClarencitoStrategy4Hrs\", \"15:45\", 3.4, 4, 2, 250.0, \"Betrebels\", -250.0, 3.5, -250.0]",
 "ClarencitoStrategy4Hrs|2026-12-17|kongsvinger|ham kam": "[\"17/12/2026\", \"NO1\", \"Kongsvinger IL\", \"Ham-Kam\", 3.0, 3.6, 2.15, \"1\", \"ClarencitoStrategy4Hrs\", \"18:00\", 2.9, 1, 1, 250.0, \"Betrebels\", -250.0, 3.66, 665.0]",
 "ClarencitoStrategy|2026-12-10|hajduk split|nordsjalland": "[\"10/12/2026\", \"ECLCU\", \"HNK Hajduk Split\", \"FC Nordsjälland\", 2.35, 3.4, 2.9, \"2\", \"ClarencitoStrategy\", \"21:00\", 2.7, 0, 4, 250.0, \"Bet365\", 425.0, 3.3, -250.0]",
