@@ -1010,6 +1010,37 @@ null
 ],
 "strategy": "ClarencitoStrategy"
 },
+"FavValue2|2026-12-26|ihoud bnei sakhnin|hapoel beer sheva": {
+"away": "Hapoel Beer Sheva",
+"br": {
+"at": 1798267039059,
+"book": "Betrebels",
+"eventId": 18768429,
+"name": "Bnei Sakhnin FC vs. Hapoel Beer Sheva FC",
+"odds": [
+4.2,
+3.4,
+1.7
+],
+"start": "2026-12-26T13:00:00Z"
+},
+"day": "2026-12-26",
+"firstSeen": 1798267036859,
+"hk": "FavValue2|2026-12-26|ihoud bnei sakhnin|hapoel beer sheva",
+"home": "Ihoud Bnei Sakhnin",
+"league": "ILCUP",
+"links": [
+"/Ihoud-Bnei-Sakhnin/2077/",
+"/Hapoel-Beer-Sheva/2882/"
+],
+"pick": "2",
+"sr": [
+3.4,
+3.4,
+1.88
+],
+"strategy": "FavValue2"
+},
 "Ghiaccio Pareggi4Hrs|2026-12-26|oud heverlee leuven|kvc westerlo": {
 "away": "KVC Westerlo",
 "br": {
@@ -4256,6 +4287,7 @@ null
 "ClarencitoStrategy|2026-12-16|al shabab riyadh|neom": "[\"16/12/2026\", \"SA1\", \"Al Shabab Riyadh\", \"NEOM SC\", 2.0, 3.5, 3.25, \"2\", \"ClarencitoStrategy\", \"15:45\", 3.4, 4, 2, 250.0, \"Betrebels\", -250.0, 3.5, -250.0]",
 "ClarencitoStrategy|2026-12-17|kongsvinger|ham kam": "[\"17/12/2026\", \"NO1\", \"Kongsvinger IL\", \"Ham-Kam\", 3.0, 3.6, 2.15, \"1\", \"ClarencitoStrategy\", \"18:00\", 2.9, 1, 1, 250.0, \"Betrebels\", -250.0, 3.66, 665.0]",
 "ClarencitoStrategy|2026-12-23|ae kifisia|kalamata": "[\"23/12/2026\", \"GRCUP\", \"AE Kifisia FC\", \"Kalamata FC\", 2.2, 3.25, 2.85, \"1\", \"ClarencitoStrategy\", \"16:00\", 2.14, 0, 1, 250.0, \"Betrebels\", -250.0, 3.33, -250.0]",
+"FavValue2|2026-12-26|ihoud bnei sakhnin|hapoel beer sheva": "[\"26/12/2026\", \"ILCUP\", \"Ihoud Bnei Sakhnin\", \"Hapoel Beer Sheva\", 3.4, 3.4, 1.88, \"2\", \"FavValue2\", \"14:00\", 1.7, null, null, 250.0, \"Betrebels\", null, 3.4, null]",
 "Ghiaccio Pareggi4Hrs|2026-12-26|oud heverlee leuven|kvc westerlo": "[\"26/12/2026\", \"BE1\", \"Oud Heverlee Leuven\", \"KVC Westerlo\", 1.91, 3.8, 3.4, \"2\", \"Ghiaccio Pareggi4Hrs\", \"18:15\", 3.4, null, null, 250.0, \"Betrebels\", null, 3.75, null]",
 "Ghiaccio Pareggi|2026-12-12|austria wien|wacker innsbruck": "[\"12/12/2026\", \"AT2\", \"FK Austria Wien II\", \"FC Wacker Innsbruck\", 3.1, 3.5, 2.05, \"1\", \"Ghiaccio Pareggi\", \"15:30\", 3.1, 0, 0, 250.0, \"Betrebels\", -250.0, 3.5, 625.0]",
 "Koala4Hrs|2026-12-14|antigua gfc|xelaju mc": "[\"14/12/2026\", \"GT1\", \"Antigua GFC\", \"Xelaju MC\", 1.44, 4.1, 5.5, \"2\", \"Koala4Hrs\", \"01:00\", 5.33, 2, 1, 250.0, \"Betrebels\", -250.0, 3.8, -250.0]",
