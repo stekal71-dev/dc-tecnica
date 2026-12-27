@@ -4229,6 +4229,37 @@ null
 4.4
 ],
 "strategy": "World"
+},
+"World|2026-12-27|visakha|moi kompong dewa": {
+"away": "MOI Kompong Dewa FC",
+"br": {
+"at": 1798353429701,
+"book": "Betrebels",
+"eventId": 18831424,
+"name": "Visakha vs. Police Commissary",
+"odds": [
+1.4167,
+4.2,
+5.6667
+],
+"start": "2026-12-27T11:00:00Z"
+},
+"day": "2026-12-27",
+"firstSeen": 1798353427137,
+"hk": "World|2026-12-27|visakha|moi kompong dewa",
+"home": "Visakha FC",
+"league": "KH1",
+"links": [
+"/Visakha-FC/10115/",
+"/MOI-Kompong-Dewa-FC/18070/"
+],
+"pick": "2",
+"sr": [
+1.4,
+4.5,
+5.5
+],
+"strategy": "World"
 }
 },
 "segnali": {
@@ -4440,6 +4471,7 @@ null
 "World|2026-12-19|arba|usm blida": "[\"19/12/2026\", \"DZ2\", \"RC Arba\", \"USM Blida\", 3.5, 2.87, 2.05, \"1\", \"World\", \"14:00\", 3.33, 0, 2, 250.0, \"Betrebels\", -250.0, 2.83, -250.0]",
 "World|2026-12-19|rsb berkane|simba": "[\"19/12/2026\", \"CAFCUP\", \"RSB Berkane\", \"Simba SC\", 1.44, 3.5, 7.5, \"2\", \"World\", \"20:00\", 7.0, 1, 0, 250.0, \"Betrebels\", -250.0, 3.66, -250.0]",
 "World|2026-12-19|zamalek|young africans": "[\"19/12/2026\", \"CAFCUP\", \"Zamalek\", \"Young Africans\", 1.75, 3.0, 4.5, \"2\", \"World\", \"17:00\", 4.33, 3, 1, 250.0, \"Betrebels\", -250.0, 3.1, -250.0]",
-"World|2026-12-20|wiliete|nouadhibou": "[\"20/12/2026\", \"CAFCUP\", \"Wiliete SC\", \"FC Nouadhibou\", 1.75, 3.1, 4.4, \"2\", \"World\", \"17:00\", 4.2, 1, 0, 250.0, \"Betrebels\", -250.0, 3.0, -250.0]"
+"World|2026-12-20|wiliete|nouadhibou": "[\"20/12/2026\", \"CAFCUP\", \"Wiliete SC\", \"FC Nouadhibou\", 1.75, 3.1, 4.4, \"2\", \"World\", \"17:00\", 4.2, 1, 0, 250.0, \"Betrebels\", -250.0, 3.0, -250.0]",
+"World|2026-12-27|visakha|moi kompong dewa": "[\"27/12/2026\", \"KH1\", \"Visakha FC\", \"MOI Kompong Dewa FC\", 1.4, 4.5, 5.5, \"2\", \"World\", \"12:00\", 5.66, null, null, 250.0, \"Betrebels\", null, 4.2, null]"
 }
 }
