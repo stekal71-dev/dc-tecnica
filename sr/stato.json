@@ -1567,6 +1567,11 @@ null
 "/US-Chaouia/w3819/"
 ],
 "pick": "2",
+"res": {
+"a": 0,
+"h": 1,
+"src": "soccer-rating squadra"
+},
 "sr": [
 1.83,
 2.9,
@@ -2491,6 +2496,11 @@ null
 "/JSM-Skikda/w4788/"
 ],
 "pick": "1",
+"res": {
+"a": 3,
+"h": 0,
+"src": "soccer-rating"
+},
 "sr": [
 3.0,
 2.95,
@@ -2702,6 +2712,11 @@ null
 "/JSM-Skikda/w4788/"
 ],
 "pick": "1",
+"res": {
+"a": 3,
+"h": 0,
+"src": "soccer-rating"
+},
 "sr": [
 3.0,
 2.95,
@@ -4679,7 +4694,7 @@ null
 "Koala4Hrs|2026-12-22|dewa united|bali united pusam": "[\"22/12/2026\", \"ID1\", \"Dewa United FC\", \"Bali United Pusam\", 1.71, 3.75, 3.7, \"2\", \"Koala4Hrs\", \"09:30\", 4.8, 1, 1, 250.0, \"Betrebels\", -250.0, 3.6, 650.0]",
 "Koala4Hrs|2026-12-26|dumbarton|clyde": "[\"26/12/2026\", \"SC4\", \"Dumbarton FC\", \"Clyde FC\", 3.8, 3.8, 1.7, \"1\", \"Koala4Hrs\", \"16:00\", 3.5, 1, 1, 250.0, \"Betrebels\", -250.0, 4.0, 750.0]",
 "Koala4Hrs|2026-12-29|hull city|leeds united": "[\"29/12/2026\", \"UK1\", \"Hull City\", \"Leeds United\", 4.75, 3.5, 1.8, \"1\", \"Koala4Hrs\", \"20:30\", 4.5, null, null, 250.0, \"Betrebels\", null, 3.6, null]",
-"Koala4Hrs|2026-12-29|msp batna|chaouia": "[\"29/12/2026\", \"DZ2\", \"MSP Batna\", \"US Chaouia\", 1.83, 2.9, 4.33, \"2\", \"Koala4Hrs\", \"14:00\", 4.5, null, null, 250.0, \"Betrebels\", null, 3.14, null]",
+"Koala4Hrs|2026-12-29|msp batna|chaouia": "[\"29/12/2026\", \"DZ2\", \"MSP Batna\", \"US Chaouia\", 1.83, 2.9, 4.33, \"2\", \"Koala4Hrs\", \"14:00\", 4.5, 1, 0, 250.0, \"Betrebels\", -250.0, 3.14, -250.0]",
 "Koala|2026-12-12|csc selimbar|acs bacau": "[\"12/12/2026\", \"RO2\", \"CSC 1599 Selimbar\", \"ACS FC Bacau\", 4.1, 3.6, 1.66, \"1\", \"Koala\", \"10:00\", 4.5, 0, 1, 250.0, \"Betrebels\", -250.0, 3.4, -250.0]",
 "Koala|2026-12-12|neom|al taawon": "[\"12/12/2026\", \"SA1\", \"NEOM SC\", \"Al Taawon\", 1.8, 3.5, 3.9, \"2\", \"Koala\", \"13:40\", 4.0, 0, 0, 250.0, \"Betrebels\", -250.0, 3.4, 600.0]",
 "Koala|2026-12-13|brann bergen|aalesunds": "[\"13/12/2026\", \"NO1\", \"SK Brann Bergen\", \"Aalesunds FK\", 1.55, 4.5, 5.0, \"2\", \"Koala\", \"17:00\", 4.75, 0, 2, 250.0, \"Betrebels\", 937.5, 5.0, -250.0]",
@@ -4706,13 +4721,13 @@ null
 "Toky2-4Hrs|2026-12-16|al shabab riyadh|neom": "[\"16/12/2026\", \"SA1\", \"Al Shabab Riyadh\", \"NEOM SC\", 2.0, 3.5, 3.25, \"2\", \"Toky2-4Hrs\", \"15:45\", 3.4, 4, 2, 250.0, \"Betrebels\", -250.0, 3.5, -250.0]",
 "Toky2-4Hrs|2026-12-16|kashima antlers|machida zelvia": "[\"16/12/2026\", \"JP1\", \"Kashima Antlers\", \"FC Machida Zelvia\", 2.4, 3.3, 2.75, \"1\", \"Toky2-4Hrs\", \"11:00\", 2.4, 1, 0, 250.0, \"Betrebels\", 350.0, 3.2, -250.0]",
 "Toky2-4Hrs|2026-12-20|richards bay|siwelele": "[\"20/12/2026\", \"ZA1\", \"Richards Bay FC\", \"Siwelele FC\", 2.65, 2.75, 2.75, \"1\", \"Toky2-4Hrs\", \"14:30\", 2.71, 2, 0, 250.0, \"Betrebels\", 427.5, 2.71, -250.0]",
-"Toky2-4Hrs|2026-12-29|cr beni thour|jsm skikda": "[\"29/12/2026\", \"DZ2\", \"CR Beni Thour\", \"JSM Skikda\", 3.0, 2.95, 2.2, \"1\", \"Toky2-4Hrs\", \"14:00\", 3.25, null, null, 250.0, \"Betrebels\", null, 3.0, null]",
+"Toky2-4Hrs|2026-12-29|cr beni thour|jsm skikda": "[\"29/12/2026\", \"DZ2\", \"CR Beni Thour\", \"JSM Skikda\", 3.0, 2.95, 2.2, \"1\", \"Toky2-4Hrs\", \"14:00\", 3.25, 0, 3, 250.0, \"Betrebels\", -250.0, 3.0, -250.0]",
 "Toky2|2026-12-15|adelaide united|brisbane roar": "[\"15/12/2026\", \"AU1\", \"Adelaide United\", \"Brisbane Roar\", 2.0, 3.8, 3.2, \"2\", \"Toky2\", \"09:30\", 3.0, 0, 1, 250.0, \"Betrebels\", 500.0, 3.75, -250.0]",
 "Toky2|2026-12-16|al shabab riyadh|neom": "[\"16/12/2026\", \"SA1\", \"Al Shabab Riyadh\", \"NEOM SC\", 2.0, 3.5, 3.25, \"2\", \"Toky2\", \"15:45\", 3.4, 4, 2, 250.0, \"Betrebels\", -250.0, 3.5, -250.0]",
 "Toky2|2026-12-16|kashima antlers|machida zelvia": "[\"16/12/2026\", \"JP1\", \"Kashima Antlers\", \"FC Machida Zelvia\", 2.4, 3.3, 2.75, \"1\", \"Toky2\", \"11:00\", 2.4, 1, 0, 250.0, \"Betrebels\", 350.0, 3.2, -250.0]",
 "Toky2|2026-12-20|odisha|kerala blasters": "[\"20/12/2026\", \"IN1\", \"Odisha FC\", \"Kerala Blasters\", 2.9, 3.25, 2.15, \"1\", \"Toky2\", \"15:00\", 3.0, 0, 0, 250.0, \"Betrebels\", -250.0, 3.2, 550.0]",
 "Toky2|2026-12-20|richards bay|siwelele": "[\"20/12/2026\", \"ZA1\", \"Richards Bay FC\", \"Siwelele FC\", 2.65, 2.75, 2.75, \"1\", \"Toky2\", \"14:30\", 2.71, 2, 0, 250.0, \"Betrebels\", 427.5, 2.71, -250.0]",
-"Toky2|2026-12-29|cr beni thour|jsm skikda": "[\"29/12/2026\", \"DZ2\", \"CR Beni Thour\", \"JSM Skikda\", 3.0, 2.95, 2.2, \"1\", \"Toky2\", \"14:00\", 3.25, null, null, 250.0, \"Betrebels\", null, 3.0, null]",
+"Toky2|2026-12-29|cr beni thour|jsm skikda": "[\"29/12/2026\", \"DZ2\", \"CR Beni Thour\", \"JSM Skikda\", 3.0, 2.95, 2.2, \"1\", \"Toky2\", \"14:00\", 3.25, 0, 3, 250.0, \"Betrebels\", -250.0, 3.0, -250.0]",
 "Tre4Hrs|2026-12-16|al shabab riyadh|neom": "[\"16/12/2026\", \"SA1\", \"Al Shabab Riyadh\", \"NEOM SC\", 2.0, 3.5, 3.25, \"2\", \"Tre4Hrs\", \"15:45\", 3.4, 4, 2, 250.0, \"Betrebels\", -250.0, 3.5, -250.0]",
 "Tre|2026-12-12|neom|al taawon": "[\"12/12/2026\", \"SA1\", \"NEOM SC\", \"Al Taawon\", 1.8, 3.5, 3.9, \"2\", \"Tre\", \"13:40\", 4.0, 0, 0, 250.0, \"Betrebels\", -250.0, 3.4, 600.0]",
 "Tre|2026-12-13|churchill brothers|goa": "[\"13/12/2026\", \"IN1\", \"Churchill Brothers\", \"FC Goa\", 3.7, 3.5, 1.8, \"1\", \"Tre\", \"15:00\", 3.4, 2, 2, 250.0, \"Betrebels\", -250.0, 3.5, 625.0]",
