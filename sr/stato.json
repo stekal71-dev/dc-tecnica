@@ -3892,6 +3892,11 @@ null
 "/Brentford-FC/862/"
 ],
 "pick": "2",
+"res": {
+"a": 3,
+"h": 1,
+"src": "soccer-rating squadra"
+},
 "sr": [
 4.2,
 3.9,
@@ -4786,7 +4791,7 @@ null
 "VIPTurkey|2026-12-28|woking|yeovil town": "[\"28/12/2026\", \"UK5\", \"Woking FC\", \"Yeovil Town FC\", 2.2, 3.5, 2.65, \"2\", \"VIPTurkey\", \"16:00\", 2.71, 2, 1, 250.0, \"Betrebels\", -250.0, 3.75, -250.0]",
 "VIPTurkey|2026-12-29|port vale|bristol rovers": "[\"29/12/2026\", \"UK4\", \"Port Vale\", \"Bristol Rovers\", 1.78, 3.3, 3.9, \"2\", \"VIPTurkey\", \"20:45\", 4.2, 1, 0, 250.0, \"Betrebels\", -250.0, 3.5, -250.0]",
 "VIPTurkey|2026-12-29|york city|fleetwood town": "[\"29/12/2026\", \"UK4\", \"York City\", \"Fleetwood Town\", 1.95, 3.3, 3.2, \"2\", \"VIPTurkey\", \"20:45\", 3.25, 2, 2, 250.0, \"Betrebels\", -250.0, 3.5, 625.0]",
-"VIPTurkey|2026-12-30|coventry city|brentford": "[\"30/12/2026\", \"UK1\", \"Coventry City\", \"Brentford FC\", 4.2, 3.9, 1.77, \"2\", \"VIPTurkey\", \"20:30\", 1.75, null, null, 250.0, \"Betrebels\", null, 4.2, null]",
+"VIPTurkey|2026-12-30|coventry city|brentford": "[\"30/12/2026\", \"UK1\", \"Coventry City\", \"Brentford FC\", 4.2, 3.9, 1.77, \"2\", \"VIPTurkey\", \"20:30\", 1.75, 1, 3, 250.0, \"Betrebels\", 187.5, 4.2, -250.0]",
 "Vincente4Hrs|2026-12-16|al shabab riyadh|neom": "[\"16/12/2026\", \"SA1\", \"Al Shabab Riyadh\", \"NEOM SC\", 2.0, 3.5, 3.25, \"2\", \"Vincente4Hrs\", \"15:45\", 3.4, 4, 2, 250.0, \"Betrebels\", -250.0, 3.5, -250.0]",
 "Vincente4Hrs|2026-12-17|kongsvinger|ham kam": "[\"17/12/2026\", \"NO1\", \"Kongsvinger IL\", \"Ham-Kam\", 3.0, 3.6, 2.15, \"1\", \"Vincente4Hrs\", \"18:00\", 2.9, 1, 1, 250.0, \"Betrebels\", -250.0, 3.66, 665.0]",
 "Vincente|2026-12-12|neom|al taawon": "[\"12/12/2026\", \"SA1\", \"NEOM SC\", \"Al Taawon\", 1.8, 3.5, 3.9, \"2\", \"Vincente\", \"13:40\", 4.0, 0, 0, 250.0, \"Betrebels\", -250.0, 3.4, 600.0]",
