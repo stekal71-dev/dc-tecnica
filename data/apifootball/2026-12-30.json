@@ -1,5 +1,5 @@
 {
-"scaricato": "2026-12-30T21:05:15",
+"scaricato": "2026-12-31T01:25:21",
 "partite": [
 {
 "casa": "Point Fortin",
@@ -200,17 +200,6 @@
 "gf": 1,
 "htc": 0,
 "htf": 0
-},
-{
-"casa": "Damac",
-"fuori": "Al Jabalain",
-"paese": "Saudi-Arabia",
-"lega": "Division 1",
-"gc": null,
-"gf": null,
-"htc": null,
-"htf": null,
-"stato": "PST"
 },
 {
 "casa": "Oman Club",
@@ -456,6 +445,16 @@
 "htf": 1
 },
 {
+"casa": "Club America",
+"fuori": "Santos Laguna",
+"paese": "World",
+"lega": "Friendlies Clubs",
+"gc": 4,
+"gf": 1,
+"htc": null,
+"htf": null
+},
+{
 "casa": "Al Seeb",
 "fuori": "Al-Shabab",
 "paese": "Oman",
@@ -473,6 +472,16 @@
 "gc": 4,
 "gf": 1,
 "htc": 2,
+"htf": 0
+},
+{
+"casa": "Tigres UANL",
+"fuori": "CDS Tampico Madero",
+"paese": "World",
+"lega": "Friendlies Clubs",
+"gc": 2,
+"gf": 0,
+"htc": 1,
 "htf": 0
 },
 {
@@ -596,6 +605,16 @@
 "htf": 2
 },
 {
+"casa": "Unisport Bafang",
+"fuori": "Colombe",
+"paese": "Cameroon",
+"lega": "Elite One",
+"gc": 1,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
 "casa": "Wydad AC",
 "fuori": "FAR Rabat",
 "paese": "Morocco",
@@ -603,6 +622,326 @@
 "gc": 1,
 "gf": 0,
 "htc": 1,
+"htf": 0
+},
+{
+"casa": "Treze",
+"fuori": "Palmeira",
+"paese": "World",
+"lega": "Friendlies Clubs",
+"gc": 0,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Club Tijuana",
+"fuori": "FC Juarez",
+"paese": "World",
+"lega": "Friendlies Clubs",
+"gc": 2,
+"gf": 2,
+"htc": null,
+"htf": null
+},
+{
+"casa": "CSA",
+"fuori": "América SE",
+"paese": "World",
+"lega": "Friendlies Clubs",
+"gc": 1,
+"gf": 0,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Maccabi Tel Aviv",
+"fuori": "Hapoel Beer Sheva",
+"paese": "Israel",
+"lega": "Ligat Ha'al",
+"gc": 3,
+"gf": 1,
+"htc": 2,
+"htf": 1
+},
+{
+"casa": "Botafogo PB",
+"fuori": "Santa Cruz RN",
+"paese": "World",
+"lega": "Friendlies Clubs",
+"gc": 1,
+"gf": 1,
+"htc": null,
+"htf": null
+},
+{
+"casa": "CR Belouizdad",
+"fuori": "CS Constantine",
+"paese": "Algeria",
+"lega": "Ligue 1",
+"gc": 1,
+"gf": 1,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Bezana",
+"fuori": "Castro",
+"paese": "Spain",
+"lega": "Tercera División RFEF - Group 3",
+"gc": 1,
+"gf": 1,
+"htc": 0,
+"htf": 1
+},
+{
+"casa": "Caxias",
+"fuori": "Passo Fundo",
+"paese": "World",
+"lega": "Friendlies Clubs",
+"gc": 0,
+"gf": 1,
+"htc": null,
+"htf": null
+},
+{
+"casa": "Sampaio Correa",
+"fuori": "Maranhão",
+"paese": "World",
+"lega": "Friendlies Clubs",
+"gc": 0,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Coventry",
+"fuori": "Brentford",
+"paese": "England",
+"lega": "Premier League",
+"gc": 1,
+"gf": 3,
+"htc": 1,
+"htf": 2
+},
+{
+"casa": "Crystal Palace",
+"fuori": "Bournemouth",
+"paese": "England",
+"lega": "Premier League",
+"gc": 0,
+"gf": 2,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Fulham",
+"fuori": "Arsenal",
+"paese": "England",
+"lega": "Premier League",
+"gc": 1,
+"gf": 2,
+"htc": 1,
+"htf": 2
+},
+{
+"casa": "Manchester United",
+"fuori": "Sunderland",
+"paese": "England",
+"lega": "Premier League",
+"gc": 2,
+"gf": 0,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Newcastle",
+"fuori": "Nottingham Forest",
+"paese": "England",
+"lega": "Premier League",
+"gc": 2,
+"gf": 2,
+"htc": 2,
+"htf": 0
+},
+{
+"casa": "Aberdeen",
+"fuori": "Motherwell",
+"paese": "Scotland",
+"lega": "Premiership",
+"gc": 1,
+"gf": 1,
+"htc": 1,
+"htf": 1
+},
+{
+"casa": "Dundee Utd",
+"fuori": "Celtic",
+"paese": "Scotland",
+"lega": "Premiership",
+"gc": 1,
+"gf": 2,
+"htc": 1,
+"htf": 1
+},
+{
+"casa": "Hibernian",
+"fuori": "ST Mirren",
+"paese": "Scotland",
+"lega": "Premiership",
+"gc": 1,
+"gf": 0,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Kilmarnock",
+"fuori": "Falkirk",
+"paese": "Scotland",
+"lega": "Premiership",
+"gc": 2,
+"gf": 1,
+"htc": 2,
+"htf": 0
+},
+{
+"casa": "Rangers",
+"fuori": "Dundee",
+"paese": "Scotland",
+"lega": "Premiership",
+"gc": 3,
+"gf": 0,
+"htc": 2,
+"htf": 0
+},
+{
+"casa": "ST Johnstone",
+"fuori": "Heart Of Midlothian",
+"paese": "Scotland",
+"lega": "Premiership",
+"gc": 0,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Carrick Rangers",
+"fuori": "Glentoran",
+"paese": "Northern-Ireland",
+"lega": "Premiership",
+"gc": 2,
+"gf": 2,
+"htc": 2,
+"htf": 2
+},
+{
+"casa": "Police",
+"fuori": "Nouadhibou",
+"paese": "Mauritania",
+"lega": "Premier League",
+"gc": 1,
+"gf": 1,
+"htc": 1,
+"htf": 1
+},
+{
+"casa": "Renaissance Berkane",
+"fuori": "FUS Rabat",
+"paese": "Morocco",
+"lega": "Botola Pro",
+"gc": 1,
+"gf": 0,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Difaa EL Jadida",
+"fuori": "Maghreb Fès",
+"paese": "Morocco",
+"lega": "Botola Pro",
+"gc": 0,
+"gf": 0,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "Dunbeholden",
+"fuori": "Montego Bay United",
+"paese": "Jamaica",
+"lega": "Premier League",
+"gc": 2,
+"gf": 2,
+"htc": 2,
+"htf": 0
+},
+{
+"casa": "Humble Lions",
+"fuori": "Treasure Beach",
+"paese": "Jamaica",
+"lega": "Premier League",
+"gc": 1,
+"gf": 1,
+"htc": 1,
+"htf": 1
+},
+{
+"casa": "Aston Villa",
+"fuori": "Liverpool",
+"paese": "England",
+"lega": "Premier League",
+"gc": 2,
+"gf": 5,
+"htc": 2,
+"htf": 1
+},
+{
+"casa": "Ipswich",
+"fuori": "Chelsea",
+"paese": "England",
+"lega": "Premier League",
+"gc": 0,
+"gf": 4,
+"htc": 0,
+"htf": 1
+},
+{
+"casa": "Estoril",
+"fuori": "Alverca",
+"paese": "Portugal",
+"lega": "Primeira Liga",
+"gc": 1,
+"gf": 1,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Lusitânia Lourosa",
+"fuori": "União de Leiria",
+"paese": "Portugal",
+"lega": "Segunda Liga",
+"gc": 3,
+"gf": 3,
+"htc": 0,
+"htf": 1
+},
+{
+"casa": "Ypiranga-RS",
+"fuori": "São Luiz",
+"paese": "World",
+"lega": "Friendlies Clubs",
+"gc": 2,
+"gf": 1,
+"htc": 0,
+"htf": 0
+},
+{
+"casa": "ABC",
+"fuori": "Campinense",
+"paese": "World",
+"lega": "Friendlies Clubs",
+"gc": 2,
+"gf": 0,
+"htc": 2,
 "htf": 0
 }
 ]
