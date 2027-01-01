@@ -397,6 +397,37 @@
 ],
 "strategy": "50Percent"
 },
+"50Percent|2027-01-02|stirling albion|dumbarton": {
+"away": "Dumbarton FC",
+"br": {
+"at": 1798803437751,
+"book": "Betrebels",
+"eventId": 18871192,
+"name": "Stirling vs. Dumbarton",
+"odds": [
+2.1667,
+3.4,
+2.75
+],
+"start": "2027-01-02T15:00:00Z"
+},
+"day": "2027-01-02",
+"firstSeen": 1798803434479,
+"hk": "50Percent|2027-01-02|stirling albion|dumbarton",
+"home": "Stirling Albion",
+"league": "SC4",
+"links": [
+"/Stirling-Albion/1708/",
+"/Dumbarton-FC/1719/"
+],
+"pick": "1",
+"sr": [
+2.15,
+3.6,
+2.7
+],
+"strategy": "50Percent"
+},
 "Baba Altay|2026-12-12|thanh pho dong nai|ninh binh": {
 "apifTriedAt": 1797185762545,
 "away": "Ninh Binh",
@@ -4987,6 +5018,7 @@ null
 "50Percent|2026-12-10|olympique marseille|celta vigo": "[\"10/12/2026\", \"ELCUP\", \"Olympique Marseille\", \"Celta de Vigo\", 2.2, 3.7, 3.1, \"1\", \"50Percent\", \"18:45\", 2.3, 1, 1, 250.0, \"Bet365\", -250.0, 3.5, 625.0]",
 "50Percent|2026-12-14|chrobry glogow|stal rzeszow": "[\"14/12/2026\", \"PL2\", \"Chrobry Glogow\", \"Stal Rzeszow\", 2.2, 3.25, 2.8, \"1\", \"50Percent\", \"18:00\", 2.3, 0, 0, 250.0, \"Betrebels\", -250.0, 3.33, 582.5]",
 "50Percent|2027-01-02|mb rouisset|mc oran": "[\"02/01/2027\", \"DZ1\", \"MB Rouisset\", \"MC Oran\", 2.35, 2.7, 3.1, \"1\", \"50Percent\", \"14:00\", 2.5, null, null, 250.0, \"Betrebels\", null, 2.54, null]",
+"50Percent|2027-01-02|stirling albion|dumbarton": "[\"02/01/2027\", \"SC4\", \"Stirling Albion\", \"Dumbarton FC\", 2.15, 3.6, 2.7, \"1\", \"50Percent\", \"16:00\", 2.16, null, null, 250.0, \"Betrebels\", null, 3.4, null]",
 "Baba Altay|2026-12-12|thanh pho dong nai|ninh binh": "[\"12/12/2026\", \"VN1\", \"Thanh Pho Dong Nai\", \"Ninh Binh\", 4.2, 3.7, 1.65, \"1\", \"Baba Altay\", \"12:00\", 5.0, 2, 3, 250.0, \"Palnetwin\", -250.0, 4.5, -250.0]",
 "Baba Altay|2026-12-16|atromitos athinon|aek athens": "[\"16/12/2026\", \"GR1\", \"Atromitos Athinon\", \"AEK Athens\", 5.25, 4.1, 1.53, \"1\", \"Baba Altay\", \"18:00\", 6.33, 0, 3, 250.0, \"Betrebels\", -250.0, 4.33, -250.0]",
 "Baba Altay|2026-12-19|arba|usm blida": "[\"19/12/2026\", \"DZ2\", \"RC Arba\", \"USM Blida\", 3.5, 2.87, 2.05, \"1\", \"Baba Altay\", \"14:00\", 3.33, 0, 2, 250.0, \"Betrebels\", -250.0, 2.83, -250.0]",
