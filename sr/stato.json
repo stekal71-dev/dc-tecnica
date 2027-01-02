@@ -4198,6 +4198,37 @@ null
 ],
 "strategy": "VIPTurkey"
 },
+"VIPTurkey|2027-01-02|crusaders|linfield": {
+"away": "Linfield FC",
+"br": {
+"at": 1798886242127,
+"book": "Betrebels",
+"eventId": 17666492,
+"name": "Crusaders FC vs. Linfield FC",
+"odds": [
+7.0,
+4.75,
+1.3334
+],
+"start": "2027-01-02T15:00:00Z"
+},
+"day": "2027-01-02",
+"firstSeen": 1798886239792,
+"hk": "VIPTurkey|2027-01-02|crusaders|linfield",
+"home": "Crusaders FC",
+"league": "NI1",
+"links": [
+"/Crusaders-FC/1871/",
+"/Linfield-FC/485/"
+],
+"pick": "2",
+"sr": [
+7.25,
+5.0,
+1.34
+],
+"strategy": "VIPTurkey"
+},
 "VIPTurkey|2027-01-02|dungannon swifts|limavady united": {
 "away": "Limavady United FC",
 "br": {
@@ -5236,6 +5267,7 @@ null
 "VIPTurkey|2027-01-01|crewe alexandra|oldham": "[\"01/01/2027\", \"UK4\", \"Crewe Alexandra\", \"Oldham Athletic\", 2.55, 3.3, 2.35, \"2\", \"VIPTurkey\", \"16:00\", 2.5, 1, 2, 250.0, \"Betrebels\", 375.0, 3.33, -250.0]",
 "VIPTurkey|2027-01-01|millwall|wolverhampton wanderers": "[\"01/01/2027\", \"UK2\", \"Millwall FC\", \"Wolverhampton Wanderers\", 3.25, 3.4, 2.0, \"1\", \"VIPTurkey\", \"13:30\", 3.5, 2, 0, 250.0, \"Betrebels\", 625.0, 3.6, -250.0]",
 "VIPTurkey|2027-01-01|watford|queens park rangers": "[\"01/01/2027\", \"UK2\", \"Watford FC\", \"Queens Park Rangers\", 2.75, 3.4, 2.3, \"1\", \"VIPTurkey\", \"16:00\", 2.9, 0, 1, 250.0, \"Betrebels\", -250.0, 3.6, -250.0]",
+"VIPTurkey|2027-01-02|crusaders|linfield": "[\"02/01/2027\", \"NI1\", \"Crusaders FC\", \"Linfield FC\", 7.25, 5.0, 1.34, \"2\", \"VIPTurkey\", \"16:00\", 1.33, null, null, 250.0, \"Betrebels\", null, 4.75, null]",
 "VIPTurkey|2027-01-02|dungannon swifts|limavady united": "[\"02/01/2027\", \"NI1\", \"Dungannon Swifts FC\", \"Limavady United FC\", 1.41, 4.6, 6.0, \"1\", \"VIPTurkey\", \"16:00\", 1.38, null, null, 250.0, \"Betrebels\", null, 4.5, null]",
 "VIPTurkey|2027-01-02|sassari torres|livorno": "[\"02/01/2027\", \"IT3B\", \"Sassari Torres 1903\", \"US Livorno 1915\", 2.1, 3.1, 3.0, \"2\", \"VIPTurkey\", \"14:30\", 3.25, null, null, 250.0, \"Betrebels\", null, 3.2, null]",
 "VIPTurkey|2027-01-03|renate|alcione milano": "[\"03/01/2027\", \"IT3A\", \"AC Renate\", \"Alcione Milano\", 1.9, 3.25, 3.4, \"2\", \"VIPTurkey\", \"17:30\", 3.75, null, null, 250.0, \"Betrebels\", null, 3.4, null]",
