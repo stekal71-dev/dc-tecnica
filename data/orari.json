@@ -1862,6 +1862,7 @@
 "2027-01-03|/AS-Gubbio-1910/2916/|/Guidonia-Montecelio/12369/": "14:30",
 "2027-01-03|/Algeciras-CF/2351/|/Real-Zaragoza/1070/": "16:00",
 "2027-01-03|/Apollon-Limassol/2173/|/Omonia-Nikosia/533/": "18:00",
+"2027-01-03|/Barakaldo-CF/2320/|/Merida-AD/2365/": "20:30",
 "2027-01-03|/Bologna-FC/1525/|/Juventus-Torino/1593/": "20:45",
 "2027-01-03|/CD-Coria/14897/|/Racing-Club-Ferrol/1047/": "16:00",
 "2027-01-03|/CD-Extremadura/18655/|/UD-Ourense/19068/": "18:15",
@@ -1902,5 +1903,18 @@
 "2027-01-03|/Udinese-Calcio/1592/|/Atalanta-Bergamo/1599/": "15:00",
 "2027-01-03|/Villarreal-CF/1074/|/Sevilla-FC/1061/": "14:00",
 "2027-01-03|/Vitoria-Guimaraes/1089/|/Rio-Ave/1100/": "21:30",
-"2027-01-03|/Zamora-CF/2329/|/Real-Union-Club-de-Irun/2324/": "18:15"
+"2027-01-03|/Zamora-CF/2329/|/Real-Union-Club-de-Irun/2324/": "18:15",
+"2027-01-04|/Annecy-FC/10353/|/AS-Saint-Etienne/246/": "20:45",
+"2027-01-04|/Barletta-Calcio/4358/|/Casertana-FC/7360/": "20:30",
+"2027-01-04|/Betis-Sevilla/1072/|/CD-Alaves/2111/": "21:00",
+"2027-01-04|/CD-Eldense/9365/|/AD-Ceuta/2354/": "21:00",
+"2027-01-04|/CD-Leganes/2298/|/Celta-de-Vigo-II/2302/": "19:00",
+"2027-01-04|/Estoril-Praia/1098/|/Maritimo-Funchal/1077/": "21:15",
+"2027-01-04|/FC-Metz/250/|/AS-Nancy-Lorraine/262/": "20:45",
+"2027-01-04|/FC-Vizela/1105/|/Leixoes-Matosinhos/1075/": "19:00",
+"2027-01-04|/Hapoel-Tel-Aviv/1763/|/Maccabi-Tel-Aviv/527/": "19:30",
+"2027-01-04|/SSD-Casarano-Calcio/14722/|/Potenza-SC/2754/": "20:30",
+"2027-01-04|/SSD-Vis-Pesaro/19259/|/Pescara-Calcio/2763/": "20:30",
+"2027-01-04|/Scafatese-Calcio-1922/19230/|/Giugliano-Calcio/16976/": "20:30",
+"2027-01-04|/Stade-Reims/897/|/Stade-Lavallois/1393/": "20:45"
 }

@@ -1,5 +1,5 @@
 {
-"scaricato": "2027-01-01T21:05:44",
+"scaricato": "2027-01-02T01:34:42",
 "partite": [
 {
 "casa": "Auckland",
@@ -901,6 +901,26 @@
 "gc": 0,
 "gf": 1,
 "htc": 0,
+"htf": 0
+},
+{
+"casa": "Loughgall",
+"fuori": "Queen's University",
+"paese": "Northern-Ireland",
+"lega": "Championship",
+"gc": 2,
+"gf": 0,
+"htc": 1,
+"htf": 0
+},
+{
+"casa": "Leeds",
+"fuori": "Everton",
+"paese": "England",
+"lega": "Premier League",
+"gc": 3,
+"gf": 1,
+"htc": 3,
 "htf": 0
 }
 ]
